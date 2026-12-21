@@ -107,7 +107,7 @@ Both are complete options for the client to choose between. Keep each one consis
 | Main action | Quote form | WhatsApp message builder |
 
 - v1 now uses photos for products. In v2, product pictures are SVG drawings inside `index.html` (`<symbol id="p-...">`). Recolour them with `--a` (main), `--b` (dark part) and `--m` (logo or name).
-- Photos are free stock from Burst by Shopify, plus AI-generated images in v1 (hero, the two audience panels, the four gift sets, the six product groups and the four finishes). They set the mood only and should be replaced with the client's own.
+- All v1 photos are AI-generated. v2 uses free stock photos from Burst by Shopify. Both set the mood only and should be replaced with the client's own.
 - The wordmark is plain type, a stand-in until there is a logo.
 
 ## Open questions for the client
@@ -141,3 +141,5 @@ Both are complete options for the client to choose between. Keep each one consis
 | 21 Dec 2026 | Home v1 | Gift sets now use AI-generated photos in white cards instead of drawings. |
 | 21 Dec 2026 | Home v1 | Product list replaced by six photo cards, one per product group. All product drawings removed from v1. |
 | 21 Dec 2026 | Home v1 | "One logo, four finishes" now uses four AI-generated close-ups in one joined strip. No drawn artwork is left in v1. |
+| 21 Dec 2026 | Home v1 | "From enquiry to delivery" is now one ivory panel with an AI-generated packing photo. The four steps are a suggestion for the client to confirm. |
+| 21 Dec 2026 | Home v1 | "Companies we have made gifts for" removed. It can come back once the client sends real logos and a Google rating. |
