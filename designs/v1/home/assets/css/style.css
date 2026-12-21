@@ -133,16 +133,40 @@ a { color: inherit; }
 @keyframes shine { from { background-position: 100% 0; } }
 @keyframes sweep { 0% { left: 28%; opacity: 0; } 20%, 80% { opacity: .95; } 100% { left: 82%; opacity: 0; } }
 
-/* Two audiences */
-.paths { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 4vw, 56px); align-items: end; padding-block: clamp(64px, 8vw, 116px); }
-.path { display: grid; gap: 24px; }
-.path img { width: 100%; object-fit: cover; }
-.path-main img { aspect-ratio: 16 / 10; }
-.path-side img { aspect-ratio: 5 / 4; }
-.path div { display: grid; gap: 10px; justify-items: start; }
-.path p { color: var(--muted); max-width: 34em; }
-.path-side h2 { font-size: clamp(26px, 2.6vw, 34px); }
-.path-main h2 { font-size: clamp(32px, 3.4vw, 46px); }
+/* Two audiences: a photo over a panel of ideas. The heading and both panels fill about one screen below the
+   header, and the white space around them (--pad) runs past it. --photo is the height left for the photos after
+   the heading, the text (--text) and the spacing, and never less than 340px. */
+.paths { --pad: clamp(52px, 9vh, 116px); --h: clamp(32px, 5.6vh, 48px); --gap: clamp(22px, 4.2vh, 44px); --text: 226px;
+  --photo: max(340px, 100vh - var(--top-h) + 20px - 1.15 * var(--h) - var(--gap) - var(--text)); padding-block: var(--pad); }
+@supports (height: 100svh) { .paths { --photo: max(340px, 100svh - var(--top-h) + 20px - 1.15 * var(--h) - var(--gap) - var(--text)); } }
+.paths h2 { margin-bottom: var(--gap); font-size: var(--h); line-height: 1.15; text-align: center; }
+.path-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.6vw, 40px); }
+.path { container-type: inline-size; display: flex; flex-direction: column; border-radius: 6px; overflow: hidden; }
+.path-photo { width: 100%; aspect-ratio: 3 / 2; max-height: var(--photo); object-fit: cover; object-position: 50% 55%; }
+.path-personal .path-photo { object-position: 50% 80%; }
+.path-personal { scroll-margin-top: calc(1.15 * var(--h) + var(--gap) + 10px); }
+.path-text { position: relative; isolation: isolate; flex: 1; display: grid; grid-template: "head button" auto "ideas ideas" 1fr / 1fr auto; align-items: center; gap: 20px 16px; padding: 28px clamp(24px, 2.2vw, 34px) 26px; }
+.path-text::before { content: ""; position: absolute; z-index: -1; inset: 0; background: var(--lattice) right -20px bottom -20px; -webkit-mask-image: linear-gradient(300deg, #000, transparent 62%); mask-image: linear-gradient(300deg, #000, transparent 62%); }
+.path-company .path-text { --lattice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76'%3E%3Cg fill='none' stroke='%23e6ab86' stroke-opacity='.42'%3E%3Ccircle r='53.7'/%3E%3Ccircle cx='76' r='53.7'/%3E%3Ccircle cy='76' r='53.7'/%3E%3Ccircle cx='76' cy='76' r='53.7'/%3E%3C/g%3E%3C/svg%3E"); background: var(--petrol-deep); color: var(--white); }
+.path-personal .path-text { --lattice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76'%3E%3Cg fill='none' stroke='%2394492a' stroke-opacity='.34'%3E%3Ccircle r='53.7'/%3E%3Ccircle cx='76' r='53.7'/%3E%3Ccircle cy='76' r='53.7'/%3E%3Ccircle cx='76' cy='76' r='53.7'/%3E%3C/g%3E%3C/svg%3E"); background: var(--ivory); }
+.path h3 { grid-area: head; font-size: clamp(24px, 2.1vw, 32px); }
+.path-text .btn { grid-area: button; min-height: 48px; padding: 0 20px; font-size: 16px; }
+.uses { grid-area: ideas; align-self: end; display: grid; grid-template-columns: auto auto; column-gap: clamp(16px, 2vw, 32px); width: 100%; }
+.uses li { display: flex; align-items: baseline; gap: 8px; padding-block: 13px 12px; border-top: 1px solid var(--rule); white-space: nowrap; }
+.uses b { font: 400 18px/1.25 var(--head); }
+.uses span { font-size: 15px; line-height: 1.4; }
+.path-company { --rule: rgb(230 171 134 / .34); }
+.path-company .uses span { color: #c9dad9; }
+.path-company :focus-visible { outline-color: var(--foil); }
+.path-personal { --rule: rgb(148 73 42 / .3); }
+.path-personal .uses span { color: #4d5a57; }
+/* narrow panels: the button goes last and each idea takes two short lines */
+@container (max-width: 504px) {
+  .path-text { grid-template: "head" auto "ideas" 1fr "button" auto / 1fr; justify-items: start; }
+  .uses { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; }
+  .uses li { display: grid; align-content: start; gap: 3px; padding-block: 13px; white-space: normal; }
+}
+
 .more, .set a { display: inline-flex; align-items: center; min-height: 44px; color: var(--copper); font-weight: 600; text-underline-offset: 6px; text-decoration-thickness: 1.5px; }
 .more:hover, .set a:hover { color: var(--petrol); }
 
@@ -240,6 +264,10 @@ address { font-style: normal; line-height: 2; }
 .wa-float.away { visibility: hidden; opacity: 0; }
 .toast { position: fixed; left: 50%; bottom: 96px; translate: -50% 0; z-index: 26; width: max-content; max-width: calc(100% - 36px); padding: 14px 20px; border-radius: 4px; background: var(--ink); color: var(--white); font-size: 16px; }
 
+@media (max-width: 1140px) {
+  .paths { --text: 322px; }
+}
+
 @media (max-width: 1080px) {
   .in-set, .in-set ul { column-gap: 12px; }
   .menu-btn { display: block; margin-left: auto; }
@@ -256,7 +284,7 @@ address { font-style: normal; line-height: 2; }
 }
 
 @media (max-width: 860px) {
-  .paths, .how-grid, .quote-grid { grid-template-columns: minmax(0, 1fr); }
+  .how-grid, .quote-grid { grid-template-columns: minmax(0, 1fr); }
   .how img { aspect-ratio: 4 / 3; }
   .foot { grid-template-columns: minmax(0, 1fr); padding-block: 48px 110px; }
 }
@@ -294,6 +322,14 @@ address { font-style: normal; line-height: 2; }
   .hero-text > p { font-size: 17px; line-height: 1.55; }
   .actions { gap: 10px; }
   .actions .btn { flex: 1 1 auto; min-height: 50px; padding: 0 12px; gap: 8px; font-size: 16px; }
+  .path-text .btn { width: 100%; }
+  /* one panel per screen */
+  .paths { --pad: 56px; --h: 30px; --gap: 24px; --text: 308px; --photo: max(200px, 100svh - var(--top-h) - var(--text) - 16px); }
+  .path-grid { grid-template-columns: minmax(0, 1fr); }
+  .paths h2 { text-align: left; }
+  .path-photo { aspect-ratio: 11 / 10; object-position: 56% 50%; }
+  .path-personal .path-photo { object-position: 88% 50%; }
+  .path-personal { scroll-margin-top: 0; }
   .set-grid { gap: 30px 16px; }
   .set h3 { font-size: 20px; }
   .set p { font-size: 15px; }
@@ -314,6 +350,7 @@ address { font-style: normal; line-height: 2; }
 }
 
 @media (max-width: 350px) {
+  .paths { --text: 318px; }
   .top-row { gap: 8px; }
   .wordmark { font-size: 17px; }
   .top-cta, .menu-btn { padding: 0 8px; }
