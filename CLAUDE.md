@@ -144,3 +144,4 @@ The client approved v1. Use it for every page.
 | 21 Dec 2026 | Home v1 | "Get a quote" is now one panel: contact details over an AI-generated photo of a notebook and material samples on the left, the form on the right. Same form fields as before. |
 | 21 Dec 2026 | Home v1 | Footer redesigned: tagline, WhatsApp button and grouped links over the petal pattern. A very large brand name was tried and removed. |
 | 21 Dec 2026 | Home | **Client approved v1.** v2 deleted; it is still in git at commit `4d2f6fd`. The choice suggests corporate customers come first. |
+| 21 Dec 2026 | Home v1 | Mobile header and menu redesigned after approval, at our request: menu icon instead of two boxed buttons, and a full-screen petrol menu. Desktop is unchanged. Show the client this update. |

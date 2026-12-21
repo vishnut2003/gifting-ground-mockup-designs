@@ -7,12 +7,12 @@
   const menuBtn = $(".menu-btn");
   const menu = $("#menu");
 
-  // The header is transparent over the hero, and white once the heading reaches it or the menu is open
+  // The header is transparent over the hero and over the open menu, and white once the heading reaches it
   const header = $(".top");
   const heading = $(".hero h1");
   const paintHeader = () => {
     const reached = window.scrollY > 0 && heading.getBoundingClientRect().top < header.offsetHeight + 12;
-    header.classList.toggle("clear", !reached && !menu.classList.contains("open"));
+    header.classList.toggle("clear", !reached || menu.classList.contains("open"));
   };
   window.addEventListener("scroll", paintHeader, { passive: true });
   window.addEventListener("resize", paintHeader);
@@ -20,15 +20,18 @@
 
   const setMenu = (open) => {
     menu.classList.toggle("open", open);
+    document.documentElement.classList.toggle("menu-open", open);
+    $$("main, footer, .wa-float").forEach((el) => { el.inert = open; });
     paintHeader();
     menuBtn.setAttribute("aria-expanded", open);
-    menuBtn.textContent = open ? "Close" : "Menu";
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   };
   menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
   menu.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(false); });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && menu.classList.contains("open")) { setMenu(false); menuBtn.focus(); }
   });
+  matchMedia("(min-width: 1081px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
 
   // WhatsApp buttons show what will happen on the real site
   const toast = $(".toast");
@@ -47,7 +50,7 @@
     entries.forEach((e) => (e.isIntersecting ? inView.add(e.target) : inView.delete(e.target)));
     float.classList.toggle("away", inView.size > 0);
   });
-  $$("[data-wa]:not(.wa-float)").forEach((b) => watch.observe(b));
+  $$("main [data-wa], footer [data-wa]").forEach((b) => watch.observe(b));
 
   // Choosing a product or set fills in the quote form
   const product = $("#q-product");

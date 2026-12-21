@@ -63,16 +63,16 @@ a { color: inherit; }
 .wordmark { font: 400 26px/1 var(--head); text-decoration: none; color: var(--petrol); white-space: nowrap; }
 .top .wordmark { display: inline-flex; align-items: center; min-height: 44px; }
 .top nav { display: flex; gap: 6px; margin-left: auto; }
-.top nav a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; text-decoration: none; font-weight: 500; font-size: 16px; }
-.top nav a:hover { color: var(--copper); text-decoration: underline; text-underline-offset: 6px; }
+.top nav > a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; text-decoration: none; font-weight: 500; font-size: 16px; }
+.top nav > a:hover { color: var(--copper); text-decoration: underline; text-underline-offset: 6px; }
 .top-cta { min-height: 46px; padding: 0 20px; font-size: 16px; }
-.menu-btn { display: none; min-height: 46px; padding: 0 16px; border: 1.5px solid var(--petrol); border-radius: 4px; background: none; color: var(--petrol); font: 600 16px/1 var(--body); cursor: pointer; }
+.menu-btn, .menu-more { display: none; }
 
 /* Transparent header while it sits over the hero. main.js removes "clear" once content scrolls under it. */
 .top.clear { background: transparent; border-color: transparent; }
-.top.clear :is(.wordmark, nav a, .menu-btn, .top-cta) { color: var(--white); }
-.top.clear nav a:hover { color: var(--foil); }
-.top.clear :is(.menu-btn, .top-cta) { background: transparent; border-color: rgb(255 255 255 / .6); }
+.top.clear :is(.wordmark, nav > a, .menu-btn, .top-cta) { color: var(--white); }
+.top.clear nav > a:hover { color: var(--foil); }
+.top.clear .top-cta { background: transparent; border-color: rgb(255 255 255 / .6); }
 .top.clear .top-cta:hover { background: var(--white); color: var(--petrol-deep); }
 .top.clear :focus-visible { outline-color: var(--foil); }
 
@@ -116,6 +116,12 @@ a { color: inherit; }
 .spot.on { z-index: 1; }
 
 @media (prefers-reduced-motion: no-preference) {
+  .menu-open .top nav > * { animation: rise .5s calc(var(--n, 0) * 45ms + 60ms) cubic-bezier(.2, .7, .2, 1) backwards; }
+  .top nav > :nth-child(2) { --n: 1; }
+  .top nav > :nth-child(3) { --n: 2; }
+  .top nav > :nth-child(4) { --n: 3; }
+  .top nav > :nth-child(5) { --n: 4; }
+  .top nav > .menu-more { --n: 6; }
   .hero h1, .hero-text > p, .actions, .in-set { animation: rise .8s cubic-bezier(.2, .7, .2, 1) backwards; }
   .hero-text > p { animation-delay: .1s; }
   .actions { animation-delay: .18s; }
@@ -274,11 +280,35 @@ address { font-style: normal; }
 
 @media (max-width: 1080px) {
   .in-set, .in-set ul { column-gap: 12px; }
-  .menu-btn { display: block; margin-left: auto; }
-  .top nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; gap: 0; background: var(--white); border-bottom: 1px solid var(--line); padding: 8px clamp(18px, 5vw, 72px) 18px; }
-  .top nav.open { display: flex; }
-  .top nav a { min-height: 52px; padding: 0; font-size: 18px; border-bottom: 1px solid var(--line); }
+  /* header: name on the left, menu icon on the right */
+  .top .wordmark { margin-right: auto; }
+  .top.clear { border-color: rgb(230 171 134 / .3); }
+  .top-cta { order: 1; transition: opacity .2s, visibility .2s, background-color .2s, color .2s; }
+  .menu-btn { order: 2; position: relative; display: block; width: 48px; height: 48px; margin-right: -9px; padding: 0; border: 0; background: none; color: var(--petrol); cursor: pointer; }
+  .menu-btn::before, .menu-btn::after { content: ""; position: absolute; right: 9px; height: 2px; border-radius: 1px; background: currentColor; transition: translate .3s, rotate .3s, width .3s; }
+  .menu-btn::before { top: 18px; width: 30px; }
+  .menu-btn::after { top: 28px; width: 20px; }
+  .menu-btn[aria-expanded="true"]::before { translate: 0 5px; rotate: 45deg; }
+  .menu-btn[aria-expanded="true"]::after { width: 30px; translate: 0 -5px; rotate: -45deg; }
+
+  /* menu: a full screen behind the header row */
+  .menu-open { overflow: hidden; }
+  .menu-open :is(.top-cta, .wa-float) { opacity: 0; visibility: hidden; }
+  .menu-open .toast { bottom: 18px; }
+  .top nav { position: fixed; z-index: -1; inset: 0; flex-direction: column; gap: 0; margin: 0; overflow-y: auto; overscroll-behavior: contain; padding: calc(var(--top-h) + clamp(10px, 2.4vh, 26px)) clamp(18px, 5vw, 72px) 0; background: linear-gradient(235deg, rgb(9 43 48 / .25), var(--petrol-deep) 52%), var(--lattice-foil) right -20px top -20px, var(--petrol-deep); opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; }
+  .top nav.open { opacity: 1; visibility: visible; }
+  .top nav > a { flex: none; justify-content: space-between; min-height: 48px; padding: clamp(10px, 1.75vh, 18px) 0; border-bottom: 1px solid rgb(230 171 134 / .28); color: var(--white); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='14'%3E%3Cpath d='M1 7h19M14.5 1.5 20 7l-5.5 5.5' fill='none' stroke='%23e6ab86' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 2px center; font: 400 clamp(25px, 3.7vh, 32px)/1.2 var(--head); }
+  .top nav > a:hover { text-decoration: none; }
+  .menu-more { isolation: isolate; flex: 1 0 auto; overflow: clip; margin-inline: calc(-1 * clamp(18px, 5vw, 72px)); padding-inline: clamp(18px, 5vw, 72px); display: grid; grid-template-columns: auto auto minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 12px; padding-top: clamp(18px, 3.2vh, 32px); }
+  .menu-more .btn { min-height: 52px; }
+  .menu-more img { --s: min(.42px, (60svh - 200px) / 685); display: none; }
   .set-grid { gap: 16px; }
+}
+
+/* Tall enough for the notebook photo under the menu buttons. It is sized to the height left below them (60svh - 200px).
+   The top fifth of the photo is empty, so it is faded out and sits behind the buttons. */
+@media (max-width: 1080px) and (min-height: 740px), (max-width: 560px) and (min-height: 620px) {
+  .menu-more img { position: relative; z-index: -1; display: block; grid-column: 1 / -1; align-self: end; justify-self: center; max-width: none; width: calc(1962 * var(--s)); height: auto; margin-top: calc(-120 * var(--s)); -webkit-mask: linear-gradient(transparent 6%, #000 21%), linear-gradient(90deg, transparent 3%, #000 21% 79%, transparent 97%); -webkit-mask-composite: source-in; mask: linear-gradient(transparent 6%, #000 21%), linear-gradient(90deg, transparent 3%, #000 21% 79%, transparent 97%); mask-composite: intersect; pointer-events: none; }
 }
 
 @media (max-width: 860px) {
@@ -326,9 +356,13 @@ address { font-style: normal; }
   :root { --top-h: 66px; }
   body { font-size: 16px; }
   .top-row { gap: 12px; }
-  .wordmark { font-size: 21px; }
-  .top-cta { padding: 0 12px; font-size: 15px; }
-  .menu-btn { padding: 0 11px; font-size: 15px; }
+  .wordmark { font-size: clamp(20px, 6.1vw, 25px); }
+  .top-cta { min-height: 44px; padding: 0 13px; font-size: 15px; }
+  /* the hero has its own button, so this one waits until you scroll */
+  .top.clear .top-cta { opacity: 0; visibility: hidden; }
+  .menu-more { grid-template-columns: auto minmax(0, 1fr); gap: 0 10px; }
+  .menu-more .btn { padding: 0 14px; gap: 8px; font-size: 16px; }
+  .menu-more img { --s: min(.0787vw, (60svh - 200px) / 685); }
   .hero h1 { font-size: clamp(28px, 9.6vw, 48px); }
   .hero-text > p { font-size: 17px; line-height: 1.55; }
   .actions { gap: 10px; }
@@ -366,8 +400,8 @@ address { font-style: normal; }
 @media (max-width: 350px) {
   .paths { --text: 318px; }
   .top-row { gap: 8px; }
-  .wordmark { font-size: 17px; }
-  .top-cta, .menu-btn { padding: 0 8px; }
+  .top-cta { display: none; }
+  .menu-more .btn { padding: 0 9px; gap: 6px; font-size: 15px; }
   .actions .btn { padding: 0 8px; gap: 6px; font-size: 15px; }
 }
 
