@@ -106,8 +106,8 @@ Both are complete options for the client to choose between. Keep each one consis
 | Key idea | One logo across a boxed set and four finishes | Type a name and see it on four gifts |
 | Main action | Quote form | WhatsApp message builder |
 
-- Product pictures are SVG drawings inside each `index.html` (`<symbol id="p-...">`). Recolour them with `--a` (main), `--b` (dark part) and `--m` (logo or name).
-- Photos are free stock from Burst by Shopify, plus AI-generated images in v1 (hero, the two audience panels and the four gift sets). They set the mood only and should be replaced with the client's own.
+- v1 now uses photos for products. In v2, product pictures are SVG drawings inside `index.html` (`<symbol id="p-...">`). Recolour them with `--a` (main), `--b` (dark part) and `--m` (logo or name).
+- Photos are free stock from Burst by Shopify, plus AI-generated images in v1 (hero, the two audience panels, the four gift sets and the six product groups). They set the mood only and should be replaced with the client's own.
 - The wordmark is plain type, a stand-in until there is a logo.
 
 ## Open questions for the client
@@ -139,3 +139,4 @@ Both are complete options for the client to choose between. Keep each one consis
 | 21 Dec 2026 | Home v1 | "Who is the gift for?" section rebuilt as two panels. AI-generated photos show a branded office gift box and a plaque with sample names. Four gift ideas in each panel as plain text: no icons, switches or animation in this section. |
 | 21 Dec 2026 | Home v1 | "Who is the gift for?" fits about one screen on desktop and tablet, and may run slightly past it. Generous spacing matters more than an exact fit. On phones, each panel fits about one screen. |
 | 21 Dec 2026 | Home v1 | Gift sets now use AI-generated photos in white cards instead of drawings. |
+| 21 Dec 2026 | Home v1 | Product list replaced by six photo cards, one per product group. All product drawings removed from v1. |
