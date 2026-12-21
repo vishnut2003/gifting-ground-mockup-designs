@@ -49,7 +49,7 @@ Statuses: Not started → Draft → Sent to client → Changes requested → App
 
 | # | Page | Purpose | Status |
 |---|---|---|---|
-| 1 | Home | Explain the offer, split companies and individuals, show categories and proof | Draft (v1 and v2) |
+| 1 | Home | Explain the offer, split companies and individuals, show categories and proof | Approved (v1) |
 | 2 | Category listing | Browse one category; one template serves all categories | Not started |
 | 3 | Product detail | Photos, customisation options, enquire on WhatsApp | Not started |
 | 4 | Corporate gifting | Landing page for companies: combos, process, bulk enquiry | Not started |
@@ -57,7 +57,7 @@ Statuses: Not started → Draft → Sent to client → Changes requested → App
 | 6 | About | Story, workshop, customisation methods | Not started |
 | 7 | Contact | WhatsApp, phone, map, hours | Not started |
 
-Start with Home. It sets the header, footer, colours and type for the rest, so get it approved before designing the other pages.
+Home is approved. Its header, footer, colours, type and components are the standard for every other page.
 
 ## Design rules
 
@@ -84,7 +84,6 @@ Default until the user says otherwise: static HTML and CSS with no build step, s
   ```
   designs/v1/home/index.html
   designs/v1/home/assets/{css,js,images,fonts}/
-  designs/v2/home/...
   ```
 - Every page folder is self-contained: relative paths, fonts stored locally, nothing loaded from other folders or websites. Copy shared parts (header, footer, tokens) into each new page of the same version.
 - Pages must work when `index.html` is opened by double-click, so no external SVG `<use>` files and no JavaScript modules
@@ -93,21 +92,20 @@ Default until the user says otherwise: static HTML and CSS with no build step, s
 - Do not change an approved page without the user's agreement
 - Record client feedback and decisions in the log below
 
-## Design versions
+## Approved design (v1)
 
-Both are complete options for the client to choose between. Keep each one consistent with itself, and do not mix them.
+The client approved v1. Use it for every page.
 
-| | v1 | v2 |
-|---|---|---|
-| Leads with | Corporate gifting | Personal gifts |
-| Feel | Premium, calm | Bright, playful |
-| Colours | White, petrol `#0e3f45` / `#092b30`, copper `#94492a` / `#e6ab86`, ivory `#f1e6d4` (main button on petrol) | Rani pink `#d6116b`, marigold `#ffb81c`, plum `#2b0a2e` |
-| Fonts | Marcellus, Hanken Grotesk | Baloo 2, Mukta, Kalam for names (all support Hindi) |
-| Key idea | One logo across a boxed set and four finishes | Type a name and see it on four gifts |
-| Main action | Quote form | WhatsApp message builder |
+| | |
+|---|---|
+| Leads with | Corporate gifting |
+| Feel | Premium, calm |
+| Colours | White, petrol `#0e3f45` / `#092b30`, copper `#94492a` / `#e6ab86`, ivory `#f1e6d4` (main button on petrol) |
+| Fonts | Marcellus, Hanken Grotesk |
+| Key idea | One logo across a boxed set and four finishes |
+| Main action | Quote form |
 
-- v1 now uses photos for products. In v2, product pictures are SVG drawings inside `index.html` (`<symbol id="p-...">`). Recolour them with `--a` (main), `--b` (dark part) and `--m` (logo or name).
-- All v1 photos are AI-generated. v2 uses free stock photos from Burst by Shopify. Both set the mood only and should be replaced with the client's own.
+- All photos are AI-generated. They set the mood only and should be replaced with the client's own.
 - The wordmark is plain type, a stand-in until there is a logo.
 
 ## Open questions for the client
@@ -145,3 +143,4 @@ Both are complete options for the client to choose between. Keep each one consis
 | 21 Dec 2026 | Home v1 | "Companies we have made gifts for" removed. It can come back once the client sends real logos and a Google rating. |
 | 21 Dec 2026 | Home v1 | "Get a quote" is now one panel: contact details over an AI-generated photo of a notebook and material samples on the left, the form on the right. Same form fields as before. |
 | 21 Dec 2026 | Home v1 | Footer redesigned: tagline, WhatsApp button and grouped links over the petal pattern. A very large brand name was tried and removed. |
+| 21 Dec 2026 | Home | **Client approved v1.** v2 deleted; it is still in git at commit `4d2f6fd`. The choice suggests corporate customers come first. |
