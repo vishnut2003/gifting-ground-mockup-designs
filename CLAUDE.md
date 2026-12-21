@@ -144,3 +144,4 @@ Both are complete options for the client to choose between. Keep each one consis
 | 21 Dec 2026 | Home v1 | "From enquiry to delivery" is now one ivory panel with an AI-generated packing photo. The four steps are a suggestion for the client to confirm. |
 | 21 Dec 2026 | Home v1 | "Companies we have made gifts for" removed. It can come back once the client sends real logos and a Google rating. |
 | 21 Dec 2026 | Home v1 | "Get a quote" is now one panel: contact details over an AI-generated photo of a notebook and material samples on the left, the form on the right. Same form fields as before. |
+| 21 Dec 2026 | Home v1 | Footer redesigned: tagline, WhatsApp button and grouped links over the petal pattern. A very large brand name was tried and removed. |

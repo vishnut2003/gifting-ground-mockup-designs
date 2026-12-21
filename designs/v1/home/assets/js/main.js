@@ -40,10 +40,14 @@
     timer = setTimeout(() => { toast.hidden = true; }, 5000);
   }));
 
-  // The floating WhatsApp button steps aside while the hero's own one is on screen
+  // The floating WhatsApp button steps aside while one of the page's own WhatsApp buttons is on screen
   const float = $(".wa-float");
-  const heroWa = $(".hero [data-wa]");
-  new IntersectionObserver(([e]) => float.classList.toggle("away", e.isIntersecting)).observe(heroWa);
+  const inView = new Set();
+  const watch = new IntersectionObserver((entries) => {
+    entries.forEach((e) => (e.isIntersecting ? inView.add(e.target) : inView.delete(e.target)));
+    float.classList.toggle("away", inView.size > 0);
+  });
+  $$("[data-wa]:not(.wa-float)").forEach((b) => watch.observe(b));
 
   // Choosing a product or set fills in the quote form
   const product = $("#q-product");
