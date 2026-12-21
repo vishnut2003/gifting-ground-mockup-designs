@@ -49,7 +49,7 @@ Statuses: Not started → Draft → Sent to client → Changes requested → App
 
 | # | Page | Purpose | Status |
 |---|---|---|---|
-| 1 | Home | Explain the offer, split companies and individuals, show categories and proof | Not started |
+| 1 | Home | Explain the offer, split companies and individuals, show categories and proof | Draft (v1 and v2) |
 | 2 | Category listing | Browse one category; one template serves all categories | Not started |
 | 3 | Product detail | Photos, customisation options, enquire on WhatsApp | Not started |
 | 4 | Corporate gifting | Landing page for companies: combos, process, bulk enquiry | Not started |
@@ -79,12 +79,36 @@ Start with Home. It sets the header, footer, colours and type for the rest, so g
 
 Default until the user says otherwise: static HTML and CSS with no build step, so the client can open designs in a browser.
 
-- One file per page, named after it: `home.html`, `category.html`, `product.html`
-- Shared styles in `assets/css/`, images in `assets/images/`
-- `index.html` lists every design with its status, as the client's starting point
+- Folder structure: `designs/<version>/<page>/index.html`, with that page's own `assets/` folder beside it
+
+  ```
+  designs/v1/home/index.html
+  designs/v1/home/assets/{css,js,images,fonts}/
+  designs/v2/home/...
+  ```
+- Every page folder is self-contained: relative paths, fonts stored locally, nothing loaded from other folders or websites. Copy shared parts (header, footer, tokens) into each new page of the same version.
+- Pages must work when `index.html` is opened by double-click, so no external SVG `<use>` files and no JavaScript modules
+- Record the source and licence of every photo in `assets/images/credits.txt`
 - Check each page in a browser at both widths before calling it ready
 - Do not change an approved page without the user's agreement
 - Record client feedback and decisions in the log below
+
+## Design versions
+
+Both are complete options for the client to choose between. Keep each one consistent with itself, and do not mix them.
+
+| | v1 | v2 |
+|---|---|---|
+| Leads with | Corporate gifting | Personal gifts |
+| Feel | Premium, calm | Bright, playful |
+| Colours | White, petrol `#0e3f45`, copper `#94492a` / `#e6ab86` | Rani pink `#d6116b`, marigold `#ffb81c`, plum `#2b0a2e` |
+| Fonts | Marcellus, Hanken Grotesk | Baloo 2, Mukta, Kalam for names (all support Hindi) |
+| Key idea | One logo across a boxed set and four finishes | Type a name and see it on four gifts |
+| Main action | Quote form | WhatsApp message builder |
+
+- Product pictures are SVG drawings inside each `index.html` (`<symbol id="p-...">`). Recolour them with `--a` (main), `--b` (dark part) and `--m` (logo or name).
+- Photos are free stock from Burst by Shopify. They set the mood only and should be replaced with the client's own.
+- The wordmark is plain type, a stand-in until there is a logo.
 
 ## Open questions for the client
 
@@ -103,3 +127,5 @@ Default until the user says otherwise: static HTML and CSS with no build step, s
 | Date | Page | Decision or feedback |
 |---|---|---|
 | 21 Dec 2026 | All | Business model follows thecustomizers.in. This project covers page designs and client approval only. |
+| 21 Dec 2026 | Home | Two versions: v1 company-led and premium, v2 personal-led and playful. The client's choice also tells us which customer matters more. |
+| 21 Dec 2026 | Home | No prices shown. Free stock photos plus drawn products. No existing logo, so each version proposes its own palette. |

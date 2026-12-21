@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gifting Ground: gifts with their name on them (design v2)</title>
+<meta name="description" content="Home page design v2 for Gifting Ground. Personal-led, with a live name preview, gifts by occasion and a WhatsApp message builder.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Product drawings. Each <symbol> is reused below with <use>. Colours come from --a (main), --b (dark part) and --m (name). -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs><linearGradient id="cyl"><stop offset=".1" stop-color="#fff" stop-opacity="0"/><stop offset=".1" stop-color="#fff" stop-opacity=".45"/><stop offset=".19" stop-color="#fff" stop-opacity=".45"/><stop offset=".19" stop-color="#fff" stop-opacity="0"/><stop offset=".76" stop-color="#000" stop-opacity="0"/><stop offset=".76" stop-color="#000" stop-opacity=".16"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="1" y2=".9"><stop offset=".22" stop-color="#fff" stop-opacity=".2"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#000" stop-opacity="0"/><stop offset=".8" stop-color="#000" stop-opacity=".1"/></linearGradient><linearGradient id="steel"><stop offset="0" stop-color="#7f888c"/><stop offset=".35" stop-color="#f4f6f7"/><stop offset=".6" stop-color="#c3c9cc"/><stop offset="1" stop-color="#737c80"/></linearGradient><linearGradient id="wood" x1="0" y1="0" x2="1" y2=".35"><stop offset="0" stop-color="#d9a56b"/><stop offset=".3" stop-color="#c88f55"/><stop offset=".52" stop-color="#dcab74"/><stop offset=".76" stop-color="#bf844a"/><stop offset="1" stop-color="#d3a067"/></linearGradient><linearGradient id="brass"><stop offset="0" stop-color="#b9791b"/><stop offset=".35" stop-color="#ffd878"/><stop offset="1" stop-color="#a5670f"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf8f8"/><stop offset=".5" stop-color="#a9d3d4"/><stop offset="1" stop-color="#d9eff0"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs>
+<symbol id="p-bottle" viewBox="0 0 200 200"><path d="M86 20C80 2 120 2 114 20" fill="none" stroke="var(--b)" stroke-width="7"/><path d="M87 16H113Q120 16 120 23V35Q120 42 113 42H87Q80 42 80 35V23Q80 16 87 16Z" fill="var(--b)"/><path d="M87 16H113Q120 16 120 23V35Q120 42 113 42H87Q80 42 80 35V23Q80 16 87 16Z" fill="url(#cyl)"/><path d="M85 40H115Q117 40 117 42V46Q117 48 115 48H85Q83 48 83 46V42Q83 40 85 40Z" fill="url(#steel)"/><path d="M85 40H115Q117 40 117 42V46Q117 48 115 48H85Q83 48 83 46V42Q83 40 85 40Z" fill="url(#cyl)"/><path d="M68 72Q68 50 86 47H114Q132 50 132 72V176Q132 190 118 190H82Q68 190 68 176Z" fill="var(--a)"/><path d="M68 72Q68 50 86 47H114Q132 50 132 72V176Q132 190 118 190H82Q68 190 68 176Z" fill="url(#cyl)"/><text transform="translate(100 120) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="32.4" fill="var(--m)">Simran</text></symbol>
+<symbol id="p-mug" viewBox="0 0 200 200"><path d="M134 82C176 76 176 142 132 138" fill="none" stroke="var(--b)" stroke-width="13"/><path d="M44 54H136V148Q136 170 114 170H66Q44 170 44 148Z" fill="var(--a)"/><path d="M44 54H136V148Q136 170 114 170H66Q44 170 44 148Z" fill="url(#cyl)"/><ellipse cx="90" cy="54" rx="46" ry="9.5" fill="var(--b)"/><ellipse cx="90" cy="55.5" rx="40" ry="6.5" fill="#000" opacity=".28"/><text transform="translate(90 114) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="28.8" fill="var(--m)">Papa</text></symbol>
+<symbol id="p-diary" viewBox="0 0 200 200"><path d="M56 30H158V178H56Z" fill="#fff"/><path d="M56 172H158V178H56ZM152 30H158V178H152Z" fill="#000" opacity=".14"/><path d="M53 22H145Q152 22 152 29V165Q152 172 145 172H53Q46 172 46 165V29Q46 22 53 22Z" fill="var(--a)"/><path d="M53 22H145Q152 22 152 29V165Q152 172 145 172H53Q46 172 46 165V29Q46 22 53 22Z" fill="url(#sheen)"/><path d="M53 22H60V172H53Q46 172 46 165V29Q46 22 53 22Z" fill="#000" opacity=".22"/><path d="M131 84H157Q162 84 162 89V103Q162 108 157 108H131Q126 108 126 103V89Q126 84 131 84Z" fill="var(--b)"/><path d="M131 84H157Q162 84 162 89V103Q162 108 157 108H131Q126 108 126 103V89Q126 84 131 84Z" fill="url(#sheen)"/><rect x="132" y="90" width="18" height="12" rx="2" fill="var(--m)"/><text transform="translate(98 56) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="27.6" fill="var(--m)">Varun</text></symbol>
+<symbol id="p-pen" viewBox="0 0 200 200"><g transform="rotate(38 100 100)"><path d="M98.5 8H101.5Q104.5 8 104.5 11V21Q104.5 24 101.5 24H98.5Q95.5 24 95.5 21V11Q95.5 8 98.5 8Z" fill="url(#steel)"/><path d="M98.5 8H101.5Q104.5 8 104.5 11V21Q104.5 24 101.5 24H98.5Q95.5 24 95.5 21V11Q95.5 8 98.5 8Z" fill="url(#cyl)"/><path d="M96 22H104Q109 22 109 27V95Q109 100 104 100H96Q91 100 91 95V27Q91 22 96 22Z" fill="var(--a)"/><path d="M96 22H104Q109 22 109 27V95Q109 100 104 100H96Q91 100 91 95V27Q91 22 96 22Z" fill="url(#cyl)"/><path d="M94 104H106Q109 104 109 107V157Q109 160 106 160H94Q91 160 91 157V107Q91 104 94 104Z" fill="var(--a)"/><path d="M94 104H106Q109 104 109 107V157Q109 160 106 160H94Q91 160 91 157V107Q91 104 94 104Z" fill="url(#cyl)"/><path d="M92 98H108Q110 98 110 100V104Q110 106 108 106H92Q90 106 90 104V100Q90 98 92 98Z" fill="url(#steel)"/><path d="M92 98H108Q110 98 110 100V104Q110 106 108 106H92Q90 106 90 104V100Q90 98 92 98Z" fill="url(#cyl)"/><path d="M91 160H109L103 184H97Z" fill="url(#steel)"/><path d="M91 160H109L103 184H97Z" fill="url(#cyl)"/><path d="M98.4 184H101.6L100 194Z" fill="#333"/><path d="M109.5 28H109.5Q112 28 112 30.5V71.5Q112 74 109.5 74H109.5Q107 74 107 71.5V30.5Q107 28 109.5 28Z" fill="url(#steel)"/><path d="M109.5 28H109.5Q112 28 112 30.5V71.5Q112 74 109.5 74H109.5Q107 74 107 71.5V30.5Q107 28 109.5 28Z" fill="url(#cyl)"/><text transform="translate(99.5 132) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-size="14" font-weight="700" fill="var(--m)">Diya</text></g></symbol>
+<symbol id="p-keychain" viewBox="0 0 200 200"><circle cx="100" cy="46" r="30" fill="none" stroke="url(#steel)" stroke-width="7"/><path d="M100 74V92" stroke="#8b9296" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 9"/><path d="M80 94H120Q136 94 136 110V170Q136 186 120 186H80Q64 186 64 170V110Q64 94 80 94Z" fill="var(--a)"/><path d="M80 94H120Q136 94 136 110V170Q136 186 120 186H80Q64 186 64 170V110Q64 94 80 94Z" fill="url(#cyl)"/><circle cx="100" cy="106" r="5" fill="#fff"/><text transform="translate(100 148) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="21.6" fill="var(--m)">Meher</text></symbol>
+<symbol id="p-card" viewBox="0 0 200 200"><g transform="rotate(-6 100 100)"><rect x="42" y="42" width="116" height="64" rx="6" fill="#fff"/><rect x="42" y="42" width="116" height="64" rx="6" fill="#000" opacity=".06"/><path d="M54 56H104M54 66H88" stroke="var(--b)" stroke-width="4" opacity=".5"/><path d="M38 74H80Q84 90 100 90T120 74H162Q170 74 170 82V154Q170 162 162 162H38Q30 162 30 154V82Q30 74 38 74Z" fill="var(--a)"/><path d="M38 74H80Q84 90 100 90T120 74H162Q170 74 170 82V154Q170 162 162 162H38Q30 162 30 154V82Q30 74 38 74Z" fill="url(#sheen)"/><text transform="translate(100 122) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="26.4" fill="var(--m)">Rohan</text></g></symbol>
+<symbol id="p-trophy" viewBox="0 0 200 200"><path d="M64 26L142 14L132 142H72Z" fill="url(#glass)"/><path d="M64 26L84 34L88 142H72Z" fill="#fff" opacity=".5"/><path d="M142 14L126 30L120 142H132Z" fill="#0b3338" opacity=".18"/><path d="M64 26L142 14L126 30L84 34Z" fill="#fff" opacity=".65"/><path d="M55 142H149Q152 142 152 145V153Q152 156 149 156H55Q52 156 52 153V145Q52 142 55 142Z" fill="url(#steel)"/><path d="M55 142H149Q152 142 152 145V153Q152 156 149 156H55Q52 156 52 153V145Q52 142 55 142Z" fill="url(#sheen)"/><path d="M46 156H158Q162 156 162 160V178Q162 182 158 182H46Q42 182 42 178V160Q42 156 46 156Z" fill="var(--b)"/><path d="M46 156H158Q162 156 162 160V178Q162 182 158 182H46Q42 182 42 178V160Q42 156 46 156Z" fill="url(#sheen)"/><text transform="translate(103 82) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="18.7" fill="var(--k,#0a2f34)">Winner</text></symbol>
+<symbol id="p-badge" viewBox="0 0 200 200"><path d="M38 58H162Q176 58 176 72V128Q176 142 162 142H38Q24 142 24 128V72Q24 58 38 58Z" fill="var(--a)"/><path d="M38 58H162Q176 58 176 72V128Q176 142 162 142H38Q24 142 24 128V72Q24 58 38 58Z" fill="url(#sheen)"/><rect x="31" y="65" width="138" height="70" rx="9" fill="none" stroke="var(--m)" stroke-width="2.5"/><text transform="translate(100 100) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="36.0" fill="var(--m)">Kabir</text></symbol>
+<symbol id="p-organiser" viewBox="0 0 200 200"><g><path d="M44 92L38 34" stroke="var(--a)" stroke-width="8" stroke-linecap="round"/><path d="M58 92L60 22" stroke="var(--m)" stroke-width="8" stroke-linecap="round"/><path d="M72 92L82 38" stroke="var(--b)" stroke-width="8" stroke-linecap="round"/></g><path d="M34 84H84Q88 84 88 88V152Q88 156 84 156H34Q30 156 30 152V88Q30 84 34 84Z" fill="url(#wood)"/><path d="M34 84H84Q88 84 88 88V152Q88 156 84 156H34Q30 156 30 152V88Q30 84 34 84Z" fill="url(#sheen)"/><circle cx="134" cy="112" r="38" fill="var(--b)"/><circle cx="134" cy="112" r="31" fill="#fff"/><path d="M134 92V112L148 120" fill="none" stroke="var(--b)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 152H177Q182 152 182 157V171Q182 176 177 176H23Q18 176 18 171V157Q18 152 23 152Z" fill="url(#wood)"/><path d="M23 152H177Q182 152 182 157V171Q182 176 177 176H23Q18 176 18 171V157Q18 152 23 152Z" fill="url(#sheen)"/><text transform="translate(59 120) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="20.4" fill="#5b2f12">Dev</text></symbol>
+<symbol id="p-wallet" viewBox="0 0 200 200"><path d="M38 58H162Q174 58 174 70V144Q174 156 162 156H38Q26 156 26 144V70Q26 58 38 58Z" fill="var(--a)"/><path d="M38 58H162Q174 58 174 70V144Q174 156 162 156H38Q26 156 26 144V70Q26 58 38 58Z" fill="url(#sheen)"/><rect x="33" y="65" width="134" height="84" rx="8" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 5"/><path d="M144 92H174Q182 92 182 100V114Q182 122 174 122H144Q136 122 136 114V100Q136 92 144 92Z" fill="var(--b)"/><path d="M144 92H174Q182 92 182 100V114Q182 122 174 122H144Q136 122 136 114V100Q136 92 144 92Z" fill="url(#sheen)"/><circle cx="150" cy="107" r="5" fill="var(--m)"/><text transform="translate(82 108) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="28.8" fill="var(--m)">Arjun</text></symbol>
+<symbol id="p-speaker" viewBox="0 0 200 200"><path d="M74 28H126Q152 28 152 54V154Q152 180 126 180H74Q48 180 48 154V54Q48 28 74 28Z" fill="var(--a)"/><path d="M74 28H126Q152 28 152 54V154Q152 180 126 180H74Q48 180 48 154V54Q48 28 74 28Z" fill="url(#cyl)"/><circle cx="100" cy="124" r="36" fill="#000" opacity=".3"/><circle cx="100" cy="124" r="29" fill="none" stroke="var(--m)" stroke-width="4"/><circle cx="100" cy="124" r="13" fill="var(--m)"/><text transform="translate(100 62) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="25.2" fill="var(--m)">Zoya</text></symbol>
+<symbol id="p-tee" viewBox="0 0 200 200"><path d="M72 28C80 44 120 44 128 28L166 46L188 92L158 106L150 92V178H50V92L42 106L12 92L34 46Z" fill="var(--a)"/><path d="M72 28C80 44 120 44 128 28L166 46L188 92L158 106L150 92V178H50V92L42 106L12 92L34 46Z" fill="url(#sheen)"/><path d="M72 28C80 44 120 44 128 28L122 25C116 36 84 36 78 25Z" fill="var(--b)"/><path d="M150 92V178H134Q146 130 138 78ZM50 92V120Q58 100 56 82Z" fill="#000" opacity=".1"/><text transform="translate(100 102) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="36.0" fill="var(--m)">Riya</text></symbol>
+<symbol id="p-tote" viewBox="0 0 200 200"><path d="M72 80C70 14 130 14 128 80" fill="none" stroke="var(--b)" stroke-width="9"/><path d="M44 72H156L166 182H34Z" fill="var(--a)"/><path d="M44 72H156L166 182H34Z" fill="url(#sheen)"/><path d="M44 72H156L157 82H43Z" fill="#000" opacity=".12"/><text transform="translate(100 130) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="36.0" fill="var(--m)">Tara</text></symbol>
+<symbol id="p-pendant" viewBox="0 0 200 200"><path d="M34 10C44 78 80 96 100 98C120 96 156 78 166 10" fill="none" stroke="url(#steel)" stroke-width="4" stroke-dasharray="5 2.5"/><path d="M91 98H109Q113 98 113 102V184Q113 188 109 188H91Q87 188 87 184V102Q87 98 91 98Z" fill="var(--a)"/><path d="M91 98H109Q113 98 113 102V184Q113 188 109 188H91Q87 188 87 184V102Q87 98 91 98Z" fill="url(#cyl)"/><circle cx="100" cy="106" r="3.5" fill="#fff"/><text transform="translate(100 148) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="24" fill="var(--m)">Ananya</text></symbol>
+<symbol id="p-houseplate" viewBox="0 0 200 200"><path d="M28 44H172Q184 44 184 56V144Q184 156 172 156H28Q16 156 16 144V56Q16 44 28 44Z" fill="var(--a)"/><path d="M28 44H172Q184 44 184 56V144Q184 156 172 156H28Q16 156 16 144V56Q16 44 28 44Z" fill="url(#sheen)"/><circle cx="32" cy="60" r="6" fill="url(#steel)"/><circle cx="32" cy="140" r="6" fill="url(#steel)"/><circle cx="168" cy="60" r="6" fill="url(#steel)"/><circle cx="168" cy="140" r="6" fill="url(#steel)"/><text x="100" y="92" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="36" fill="var(--m)">B-204</text><text transform="translate(100 122) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="24" fill="var(--m)">The Mehras</text></symbol>
+<symbol id="p-frame" viewBox="0 0 200 200"><path d="M35 18H165Q170 18 170 23V177Q170 182 165 182H35Q30 182 30 177V23Q30 18 35 18Z" fill="url(#wood)"/><path d="M35 18H165Q170 18 170 23V177Q170 182 165 182H35Q30 182 30 177V23Q30 18 35 18Z" fill="url(#sheen)"/><rect x="46" y="34" width="108" height="132" fill="#fff"/><rect x="54" y="42" width="92" height="88" fill="#BFE3EC"/><circle cx="120.24" cy="68.4" r="10.12" fill="#FFD25E"/><path d="M54 130V101.84Q81.6 78.96000000000001 104.6 103.6T146 94.8V130Z" fill="#4C9A8A"/><g fill="#fff"><circle cx="88.96000000000001" cy="90.4" r="7.82"/><path d="M77.92 130V110.64Q88.96000000000001 93.03999999999999 100.0 110.64V130Z"/><circle cx="109.19999999999999" cy="94.8" r="6.8999999999999995"/><path d="M100.0 130V112.4Q109.19999999999999 97.44 118.39999999999999 112.4V130Z"/></g><text transform="translate(100 148) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="20.4" fill="var(--k,#2b0a2e)">Ira &amp; Neil</text></symbol>
+<symbol id="p-led" viewBox="0 0 200 200"><circle cx="100" cy="92" r="86" fill="url(#glow)"/><path d="M50 154V84a50 50 0 0 1 100 0V154Z" fill="#fff" fill-opacity=".16" stroke="var(--g,#FFD98A)" stroke-width="4"/><path d="M100 82C78 64 84 48 94 50C98 51 100 55 100 58C100 55 102 51 106 50C116 48 122 64 100 82Z" fill="none" stroke="var(--g,#FFD98A)" stroke-width="4"/><text transform="translate(100 116) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="28.8" fill="var(--g,#FFD98A)">Nisha</text><path d="M38 152H162Q168 152 168 158V170Q168 176 162 176H38Q32 176 32 170V158Q32 152 38 152Z" fill="url(#wood)"/><path d="M38 152H162Q168 152 168 158V170Q168 176 162 176H38Q32 176 32 170V158Q32 152 38 152Z" fill="url(#sheen)"/></symbol>
+<symbol id="p-engraving" viewBox="0 0 200 200"><path d="M100 182C14 122 18 32 66 28C88 27 98 44 100 56C102 44 112 27 134 28C182 32 186 122 100 182Z" fill="url(#wood)"/><path d="M100 182C14 122 18 32 66 28C88 27 98 44 100 56C102 44 112 27 134 28C182 32 186 122 100 182Z" fill="url(#sheen)"/><path d="M100 164C32 114 34 44 68 42C88 42 98 58 100 72C102 58 112 42 132 42C166 44 168 114 100 164Z" fill="none" stroke="#5b2f12" stroke-opacity=".55" stroke-width="2.5"/><text transform="translate(100 96) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="27.6" fill="#5b2f12">Maa</text></symbol>
+<symbol id="p-cutout" viewBox="0 0 200 200"><path d="M52 156C36 110 48 84 60 78C46 56 60 32 80 32C98 32 104 46 102 56C108 44 120 42 128 46C146 52 146 74 136 84C156 92 160 120 150 156Z" fill="#fff" stroke="#000" stroke-opacity=".12" stroke-width="2"/><circle cx="80" cy="57" r="17" fill="#8a4b2a"/><path d="M62 52C62 34 98 34 98 52C88 44 72 44 62 52Z" fill="#231018"/><path d="M58 150C52 104 66 86 80 86S104 100 104 150Z" fill="var(--a)"/><circle cx="123" cy="67" r="14" fill="#a8623a"/><path d="M108 70C104 48 142 46 138 70C132 56 116 56 108 70Z" fill="#231018"/><path d="M104 150C102 108 112 92 124 92S146 110 144 150Z" fill="var(--m)"/><path d="M40 152H162Q168 152 168 158V168Q168 174 162 174H40Q34 174 34 168V158Q34 152 40 152Z" fill="url(#wood)"/><path d="M40 152H162Q168 152 168 158V168Q168 174 162 174H40Q34 174 34 168V158Q34 152 40 152Z" fill="url(#sheen)"/></symbol>
+<symbol id="p-cushion" viewBox="0 0 200 200"><path d="M26 34Q100 54 174 34Q156 100 174 168Q100 148 26 168Q44 100 26 34Z" fill="var(--a)"/><path d="M26 34Q100 54 174 34Q156 100 174 168Q100 148 26 168Q44 100 26 34Z" fill="url(#sheen)"/><path d="M44 52Q100 66 156 52Q144 100 156 150Q100 136 44 150Q56 100 44 52Z" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.5" stroke-dasharray="7 6"/><text transform="translate(100 102) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="38.4" fill="var(--m)">Nani</text></symbol>
+<symbol id="p-magnet" viewBox="0 0 200 200"><g transform="rotate(-9 70 90)"><path d="M34 42H100Q112 42 112 54V128Q112 140 100 140H34Q22 140 22 128V54Q22 42 34 42Z" fill="#fff"/><path d="M34 42H100Q112 42 112 54V128Q112 140 100 140H34Q22 140 22 128V54Q22 42 34 42Z" fill="url(#sheen)"/><rect x="30" y="50" width="74" height="64" fill="#BFE3EC"/><circle cx="83.28" cy="69.2" r="8.14" fill="#FFD25E"/><path d="M30 114V93.52000000000001Q52.2 76.88 70.7 94.8T104 88.4V114Z" fill="#4C9A8A"/><g fill="#fff"><circle cx="58.120000000000005" cy="85.2" r="6.29"/><path d="M49.24 114V99.92Q58.120000000000005 87.12 67.0 99.92V114Z"/><circle cx="74.4" cy="88.4" r="5.55"/><path d="M67.0 114V101.2Q74.4 90.32 81.8 101.2V114Z"/></g></g><g transform="rotate(10 140 120)"><path d="M112 82H154Q174 82 174 102V144Q174 164 154 164H112Q92 164 92 144V102Q92 82 112 82Z" fill="var(--a)"/><path d="M112 82H154Q174 82 174 102V144Q174 164 154 164H112Q92 164 92 144V102Q92 82 112 82Z" fill="url(#sheen)"/><text x="133" y="126" text-anchor="middle" dominant-baseline="central" font-family="Baloo 2" font-weight="800" font-size="58" fill="var(--m)">A</text></g></symbol>
+<symbol id="p-diya" viewBox="0 0 200 200"><path d="M100 26C126 62 118 90 100 92C82 90 74 62 100 26Z" fill="#FF9F1C"/><path d="M100 50C113 70 109 86 100 87C91 86 87 70 100 50Z" fill="#FFE08A"/><path d="M24 98Q100 120 176 98Q172 146 120 154V168H140Q146 168 146 176V182H54V176Q54 168 60 168H80V154Q28 146 24 98Z" fill="url(#brass)"/><path d="M24 98Q100 120 176 98Q172 146 120 154V168H140Q146 168 146 176V182H54V176Q54 168 60 168H80V154Q28 146 24 98Z" fill="url(#sheen)"/><ellipse cx="100" cy="102" rx="66" ry="9" fill="#5b2f12" opacity=".45"/></symbol>
+<symbol id="p-lunch" viewBox="0 0 200 200"><path d="M72 62C72 34 128 34 128 62" fill="none" stroke="var(--b)" stroke-width="10"/><path d="M46 58H154Q178 58 178 82V146Q178 170 154 170H46Q22 170 22 146V82Q22 58 46 58Z" fill="var(--a)"/><path d="M46 58H154Q178 58 178 82V146Q178 170 154 170H46Q22 170 22 146V82Q22 58 46 58Z" fill="url(#sheen)"/><path d="M22 96H178" stroke="#000" stroke-opacity=".22" stroke-width="4"/><path d="M90 86H110Q116 86 116 92V102Q116 108 110 108H90Q84 108 84 102V92Q84 86 90 86Z" fill="var(--b)"/><path d="M90 86H110Q116 86 116 92V102Q116 108 110 108H90Q84 108 84 102V92Q84 86 90 86Z" fill="url(#sheen)"/><path d="M50 70l3.5 7.5 8 .9-6 5.5 1.7 8-7.2-4-7.2 4 1.7-8-6-5.5 8-.9Z" fill="var(--m)"/><text transform="translate(100 136) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="33.6" fill="var(--m)">Kiara</text></symbol>
+<symbol id="p-box" viewBox="0 0 200 200"><path d="M42 86H158Q162 86 162 90V178Q162 182 158 182H42Q38 182 38 178V90Q38 86 42 86Z" fill="var(--a)"/><path d="M42 86H158Q162 86 162 90V178Q162 182 158 182H42Q38 182 38 178V90Q38 86 42 86Z" fill="url(#sheen)"/><rect x="90" y="86" width="20" height="96" fill="var(--m)"/><path d="M33 62H167Q172 62 172 67V89Q172 94 167 94H33Q28 94 28 89V67Q28 62 33 62Z" fill="var(--a)"/><path d="M33 62H167Q172 62 172 67V89Q172 94 167 94H33Q28 94 28 89V67Q28 62 33 62Z" fill="url(#sheen)"/><rect x="28" y="88" width="144" height="6" fill="#000" opacity=".16"/><rect x="90" y="62" width="20" height="32" fill="var(--m)"/><path d="M100 62C60 60 48 24 72 20C90 18 98 44 100 62ZM100 62C140 60 152 24 128 20C110 18 102 44 100 62Z" fill="var(--m)"/><path d="M100 60C80 54 68 34 76 32C86 30 96 48 100 60ZM100 60C120 54 132 34 124 32C114 30 104 48 100 60Z" fill="#000" opacity=".2"/><circle cx="100" cy="60" r="9" fill="var(--m)"/></symbol>
+<symbol id="p-combo" viewBox="0 0 200 200"><path d="M17 30H183Q190 30 190 37V165Q190 172 183 172H17Q10 172 10 165V37Q10 30 17 30Z" fill="var(--b)"/><path d="M17 30H183Q190 30 190 37V165Q190 172 183 172H17Q10 172 10 165V37Q10 30 17 30Z" fill="url(#sheen)"/><path d="M21 37H179Q183 37 183 41V161Q183 165 179 165H21Q17 165 17 161V41Q17 37 21 37Z" fill="var(--t,#e9e4dc)"/><use href="#p-diary" x="4" y="36" width="130" height="130" /><use href="#p-bottle" x="92" y="36" width="130" height="130" /></symbol>
+<symbol id="p-diarypen" viewBox="0 0 200 200"><use href="#p-diary" x="-14" y="2" width="190" height="190" /><use href="#p-pen" x="74" y="28" width="150" height="150" /></symbol>
+<symbol id="p-penkey" viewBox="0 0 200 200"><use href="#p-pen" x="-18" y="2" width="178" height="178" /><use href="#p-keychain" x="78" y="50" width="138" height="138" /></symbol>
+<symbol id="p-sleek" viewBox="0 0 200 200"><path d="M37 14H163Q170 14 170 21V179Q170 186 163 186H37Q30 186 30 179V21Q30 14 37 14Z" fill="var(--b)"/><path d="M37 14H163Q170 14 170 21V179Q170 186 163 186H37Q30 186 30 179V21Q30 14 37 14Z" fill="url(#sheen)"/><path d="M41 21H159Q163 21 163 25V175Q163 179 159 179H41Q37 179 37 175V25Q37 21 41 21Z" fill="var(--t,#e9e4dc)"/><use href="#p-bottle" x="8" y="24" width="152" height="152" /><use href="#p-pen" x="86" y="22" width="100" height="100" /><use href="#p-keychain" x="92" y="108" width="74" height="74" /></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="#main">Gifting Ground</a>
+    <form class="search" role="search">
+      <label class="hide" for="search">Search gifts</label>
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500" fill="none" stroke="currentColor" stroke-width="2.400"/><path d="M15.500 15.500L21 21" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></svg>
+      <input id="search" type="search" placeholder="Search mugs, frames, bottles" autocomplete="off">
+    </form>
+    <button class="btn btn-wa" type="button" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500a9.400 9.400 0 0 0-8.100 14.200L2.600 21.400l4.800-1.300A9.400 9.400 0 1 0 12 2.500Z" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round"/><path d="M8.700 7.400c-.4 0-1.400.6-1.400 2 0 3.300 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero scallop">
+    <div class="wrap">
+      <h1>Put their name on it</h1>
+      <p class="lead">Type a name and see it on the gift. Then send it to us on WhatsApp.</p>
+      <div class="name-row">
+        <label for="name">Who is it for?</label>
+        <input id="name" type="text" maxlength="16" value="Aarav" autocomplete="off" spellcheck="false">
+        <button class="btn btn-wa" type="button" data-wa="message"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500a9.400 9.400 0 0 0-8.100 14.200L2.600 21.400l4.800-1.300A9.400 9.400 0 1 0 12 2.500Z" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round"/><path d="M8.700 7.400c-.4 0-1.400.6-1.400 2 0 3.300 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Send on WhatsApp</button>
+      </div>
+      <div class="stage" role="group" aria-label="Choose a gift">
+        <button class="arch" type="button" data-gift="Custom bottles" aria-pressed="true">
+          <svg viewBox="0 0 200 200" style="--a:#4a1350;--b:#2b0a2e;--m:#ffd25e" aria-hidden="true"><path d="M86 20C80 2 120 2 114 20" fill="none" stroke="var(--b)" stroke-width="7"/><path d="M87 16H113Q120 16 120 23V35Q120 42 113 42H87Q80 42 80 35V23Q80 16 87 16Z" fill="var(--b)"/><path d="M87 16H113Q120 16 120 23V35Q120 42 113 42H87Q80 42 80 35V23Q80 16 87 16Z" fill="url(#cyl)"/><path d="M85 40H115Q117 40 117 42V46Q117 48 115 48H85Q83 48 83 46V42Q83 40 85 40Z" fill="url(#steel)"/><path d="M85 40H115Q117 40 117 42V46Q117 48 115 48H85Q83 48 83 46V42Q83 40 85 40Z" fill="url(#cyl)"/><path d="M68 72Q68 50 86 47H114Q132 50 132 72V176Q132 190 118 190H82Q68 190 68 176Z" fill="var(--a)"/><path d="M68 72Q68 50 86 47H114Q132 50 132 72V176Q132 190 118 190H82Q68 190 68 176Z" fill="url(#cyl)"/><text transform="translate(100 120) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="36" fill="var(--m)" data-live data-size="36" data-max="108">Aarav</text></svg>
+          <span>Bottle</span>
+        </button>
+        <button class="arch" type="button" data-gift="Mugs" aria-pressed="false">
+          <svg viewBox="0 0 200 200" style="--a:#ffffff;--b:#ff8fc0;--m:#c40e61" aria-hidden="true"><path d="M134 82C176 76 176 142 132 138" fill="none" stroke="var(--b)" stroke-width="13"/><path d="M44 54H136V148Q136 170 114 170H66Q44 170 44 148Z" fill="var(--a)"/><path d="M44 54H136V148Q136 170 114 170H66Q44 170 44 148Z" fill="url(#cyl)"/><ellipse cx="90" cy="54" rx="46" ry="9.5" fill="var(--b)"/><ellipse cx="90" cy="55.5" rx="40" ry="6.5" fill="#000" opacity=".28"/><text transform="translate(90 114) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="32" fill="var(--m)" data-live data-size="32" data-max="74">Aarav</text></svg>
+          <span>Mug</span>
+        </button>
+        <button class="arch" type="button" data-gift="Wooden frames" aria-pressed="false">
+          <svg viewBox="0 0 200 200" style="--k:#2b0a2e" aria-hidden="true"><path d="M35 18H165Q170 18 170 23V177Q170 182 165 182H35Q30 182 30 177V23Q30 18 35 18Z" fill="url(#wood)"/><path d="M35 18H165Q170 18 170 23V177Q170 182 165 182H35Q30 182 30 177V23Q30 18 35 18Z" fill="url(#sheen)"/><rect x="46" y="34" width="108" height="132" fill="#fff"/><rect x="54" y="42" width="92" height="88" fill="#BFE3EC"/><circle cx="120.24" cy="68.4" r="10.12" fill="#FFD25E"/><path d="M54 130V101.84Q81.6 78.96000000000001 104.6 103.6T146 94.8V130Z" fill="#4C9A8A"/><g fill="#fff"><circle cx="88.96000000000001" cy="90.4" r="7.82"/><path d="M77.92 130V110.64Q88.96000000000001 93.03999999999999 100.0 110.64V130Z"/><circle cx="109.19999999999999" cy="94.8" r="6.8999999999999995"/><path d="M100.0 130V112.4Q109.19999999999999 97.44 118.39999999999999 112.4V130Z"/></g><text transform="translate(100 148) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="22" fill="var(--k,#2b0a2e)" data-live data-size="22" data-max="98">Aarav</text></svg>
+          <span>Photo frame</span>
+        </button>
+        <button class="arch" type="button" data-gift="House plates" aria-pressed="false">
+          <svg viewBox="0 0 200 200" style="--a:#4a1350;--b:#2b0a2e;--m:#ffd25e" aria-hidden="true"><path d="M28 44H172Q184 44 184 56V144Q184 156 172 156H28Q16 156 16 144V56Q16 44 28 44Z" fill="var(--a)"/><path d="M28 44H172Q184 44 184 56V144Q184 156 172 156H28Q16 156 16 144V56Q16 44 28 44Z" fill="url(#sheen)"/><circle cx="32" cy="60" r="6" fill="url(#steel)"/><circle cx="32" cy="140" r="6" fill="url(#steel)"/><circle cx="168" cy="60" r="6" fill="url(#steel)"/><circle cx="168" cy="140" r="6" fill="url(#steel)"/><text x="100" y="92" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="36" fill="var(--m)">B-204</text><text transform="translate(100 122) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="25" fill="var(--m)" data-live data-size="25" data-max="138">Aarav</text></svg>
+          <span>Name plate</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band occasions" id="occasions">
+    <div class="wrap">
+      <h2>What are you celebrating?</h2>
+      <ul class="occ">
+        <li><a href="#enquiry" data-occasion="Birthday"><img src="assets/images/birthday.webp" width="900" height="600" alt="Lit candles on a birthday cake" loading="lazy"><span>Birthday</span></a></li>
+        <li><a href="#enquiry" data-occasion="Wedding"><img src="assets/images/wedding.webp" width="900" height="600" alt="A bride and groom standing together with a bouquet" loading="lazy"><span>Wedding</span></a></li>
+        <li><a href="#enquiry" data-occasion="Rakhi"><img src="assets/images/rakhi.webp" width="900" height="600" alt="A brother pushing his sister on a swing" loading="lazy"><span>Rakhi</span></a></li>
+        <li><a href="#enquiry" data-occasion="Diwali"><img src="assets/images/diwali.webp" width="900" height="600" alt="A sparkler burning against a dark background" loading="lazy"><span>Diwali</span></a></li>
+        <li><a href="#enquiry" data-occasion="Housewarming"><img src="assets/images/housewarming.webp" width="900" height="600" alt="Hands holding a small white model house and a heart" loading="lazy"><span>Housewarming</span></a></li>
+        <li><a href="#enquiry" data-occasion="Work anniversary"><img src="assets/images/work-anniversary.webp" width="900" height="600" alt="Two colleagues shaking hands" loading="lazy"><span>Work anniversary</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band cats" id="gifts">
+    <div class="wrap">
+      <div class="cats-head">
+        <h2>28 kinds of gifts, all made personal</h2>
+        <p id="found" role="status"></p>
+        <button class="clear" type="button" hidden>Show all gifts</button>
+      </div>
+      <ul class="tiles">
+        <li><a class="tile t1" href="#enquiry" data-gift="Custom bottles" data-find="custom bottles flask sipper tumbler water steel"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-bottle"/></svg><span>Custom bottles</span></a></li>
+        <li><a class="tile t2" href="#enquiry" data-gift="Mugs" data-find="mugs cup coffee tea photo magic"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-mug"/></svg><span>Mugs</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Clothing" data-find="clothing t-shirt tshirt shirt cap uniform apron couple"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-tee"/></svg><span>Clothing</span></a></li>
+        <li><a class="tile t4" href="#enquiry" data-gift="LED frames" data-find="led frames light lamp night photo"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-led"/></svg><span>LED frames</span></a></li>
+        <li><a class="tile t1" href="#enquiry" data-gift="Wooden frames" data-find="wooden frames photo wood picture"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-frame"/></svg><span>Wooden frames</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Keychains" data-find="keychains key ring"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-keychain"/></svg><span>Keychains</span></a></li>
+        <li><a class="tile t1" href="#enquiry" data-gift="House plates" data-find="house plates name plate nameplate door home"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-houseplate"/></svg><span>House plates</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Cushions" data-find="cushions pillow photo"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-cushion"/></svg><span>Cushions</span></a></li>
+        <li><a class="tile t1" href="#enquiry" data-gift="Kids products" data-find="kids products children school lunch box baby"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-lunch"/></svg><span>Kids products</span></a></li>
+        <li><a class="tile t2" href="#enquiry" data-gift="Magnets" data-find="magnets fridge photo letter"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-magnet"/></svg><span>Magnets</span></a></li>
+        <li><a class="tile t1" href="#enquiry" data-gift="Engraving" data-find="engraving wood wooden heart coaster"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-engraving"/></svg><span>Engraving</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Cutouts" data-find="cutouts photo standee wood"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-cutout"/></svg><span>Cutouts</span></a></li>
+        <li><a class="tile t2" href="#enquiry" data-gift="Accessories" data-find="accessories necklace jewellery pendant bracelet"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-pendant"/></svg><span>Accessories</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Bags" data-find="bags tote handbag purse"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-tote"/></svg><span>Bags</span></a></li>
+        <li><a class="tile t2" href="#enquiry" data-gift="Diaries" data-find="diaries notebook journal book"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-diary"/></svg><span>Diaries</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Pens" data-find="pens writing"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-pen"/></svg><span>Pens</span></a></li>
+        <li><a class="tile t1" href="#enquiry" data-gift="Diary and pen" data-find="diary and pen combo set notebook"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-diarypen"/></svg><span>Diary and pen</span></a></li>
+        <li><a class="tile t2" href="#enquiry" data-gift="Pen and keychain" data-find="pen and keychain combo set key ring"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-penkey"/></svg><span>Pen and keychain</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Leather gifts" data-find="leather gifts wallet passport"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-wallet"/></svg><span>Leather gifts</span></a></li>
+        <li><a class="tile t1" href="#enquiry" data-gift="Card holders" data-find="card holders visiting wallet"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-card"/></svg><span>Card holders</span></a></li>
+        <li><a class="tile t2" href="#enquiry" data-gift="Gadgets" data-find="gadgets speaker clock charger electronics tech"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-speaker"/></svg><span>Gadgets</span></a></li>
+        <li><a class="tile t1" href="#enquiry" data-gift="Desk organisers" data-find="desk organisers clock stand office pen"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-organiser"/></svg><span>Desk organisers</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Show pieces" data-find="show pieces decor diya puja diwali idol lamp"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-diya"/></svg><span>Show pieces</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Badges" data-find="badges name tag pin"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-badge"/></svg><span>Badges</span></a></li>
+        <li><a class="tile t1" href="#enquiry" data-gift="Trophies" data-find="trophies award winner sports"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-trophy"/></svg><span>Trophies</span></a></li>
+        <li><a class="tile t2" href="#enquiry" data-gift="Corporate combo" data-find="corporate combo gift set office box bottle diary"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-combo"/></svg><span>Corporate combo</span></a></li>
+        <li><a class="tile t3" href="#enquiry" data-gift="Sleek combo" data-find="sleek combo gift set box bottle pen"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-sleek"/></svg><span>Sleek combo</span></a></li>
+        <li><a class="tile t1" href="#enquiry" data-gift="Gift boxes" data-find="gift boxes packaging wrap pouch"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#p-box"/></svg><span>Gift boxes</span></a></li>
+      </ul>
+      <div class="none" hidden>
+        <h3>No gift matches that yet</h3>
+        <p>Ask us anyway. Tell us what you have in mind and we will say if we can make it.</p>
+        <button class="btn btn-wa" type="button" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500a9.400 9.400 0 0 0-8.100 14.200L2.600 21.400l4.800-1.300A9.400 9.400 0 1 0 12 2.500Z" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round"/><path d="M8.700 7.400c-.4 0-1.400.6-1.400 2 0 3.300 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band how scallop" id="how">
+    <div class="wrap how-grid">
+      <div>
+        <h2>It takes one chat</h2>
+        <ol class="steps">
+          <li><h3>Pick a gift</h3><p>Send us a picture or just the name of the product.</p></li>
+          <li><h3>Share the details</h3><p>A name, a date, a message or your favourite photo.</p></li>
+          <li><h3>Say yes to the design</h3><p>We show you how it will look, then make it.</p></li>
+        </ol>
+        <p class="note">Design note: these steps are a suggestion. Please confirm how you work.</p>
+      </div>
+      <figure class="chat">
+        <figcaption>Sample chat</figcaption>
+        <p class="me">Hi! I want a mug for my sister's birthday. Her name is Meher.</p>
+        <div class="us"><svg viewBox="30 30 150 150" role="img" aria-label="A pink mug with the name Meher on it" style="--a:#d6116b;--b:#8f0a4c;--m:#ffd25e"><path d="M134 82C176 76 176 142 132 138" fill="none" stroke="var(--b)" stroke-width="13"/><path d="M44 54H136V148Q136 170 114 170H66Q44 170 44 148Z" fill="var(--a)"/><path d="M44 54H136V148Q136 170 114 170H66Q44 170 44 148Z" fill="url(#cyl)"/><ellipse cx="90" cy="54" rx="46" ry="9.5" fill="var(--b)"/><ellipse cx="90" cy="55.5" rx="40" ry="6.5" fill="#000" opacity=".28"/><text transform="translate(90 114) rotate(0)" text-anchor="middle" dominant-baseline="central" font-family="Kalam,cursive" font-weight="700" font-size="25" fill="var(--m)">Meher</text></svg><p>Here is how it will look. Shall we make it?</p></div>
+        <p class="me">Yes please, she will love it!</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band made">
+    <div class="wrap made-grid">
+      <img src="assets/images/family.webp" width="1200" height="800" alt="Smiling parents holding their young daughter" loading="lazy">
+      <div>
+        <h2>Gifts that found a home</h2>
+        <p>Design note: this space is for real photos of finished gifts, with the customer's permission.</p>
+        <ul class="slots"><li>[Customer photo]</li><li>[Customer photo]</li><li>[Customer photo]</li><li>[Google rating]</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="company">
+    <div class="company-text">
+      <h2>Buying for a company?</h2>
+      <p>We add your logo to diaries, bottles, pens, T-shirts and boxed sets, for teams, clients and events.</p>
+      <a class="btn btn-gold" href="#enquiry" data-gift="Corporate combo" data-occasion="Company gift">Ask about bulk orders</a>
+    </div>
+    <img src="assets/images/team.webp" width="1200" height="800" alt="A row of colleagues standing together with notebooks and cups" loading="lazy">
+  </section>
+
+  <section class="band enquiry" id="enquiry">
+    <div class="wrap enquiry-grid">
+      <form id="builder">
+        <h2>Tell us about the gift</h2>
+        <p>Fill in what you know. We will write the message for you.</p>
+        <div class="field"><label for="e-gift">Gift</label>
+          <select id="e-gift">
+            <option value="">I need ideas</option>
+            <option>Custom bottles</option>
+            <option>Mugs</option>
+            <option>Clothing</option>
+            <option>LED frames</option>
+            <option>Wooden frames</option>
+            <option>Keychains</option>
+            <option>House plates</option>
+            <option>Cushions</option>
+            <option>Kids products</option>
+            <option>Magnets</option>
+            <option>Engraving</option>
+            <option>Cutouts</option>
+            <option>Accessories</option>
+            <option>Bags</option>
+            <option>Diaries</option>
+            <option>Pens</option>
+            <option>Diary and pen</option>
+            <option>Pen and keychain</option>
+            <option>Leather gifts</option>
+            <option>Card holders</option>
+            <option>Gadgets</option>
+            <option>Desk organisers</option>
+            <option>Show pieces</option>
+            <option>Badges</option>
+            <option>Trophies</option>
+            <option>Corporate combo</option>
+            <option>Sleek combo</option>
+            <option>Gift boxes</option>
+          </select></div>
+        <div class="field"><label for="e-name">Name to put on it</label><input id="e-name" type="text" maxlength="40" value="Aarav" autocomplete="off"></div>
+        <div class="field"><label for="e-occ">Occasion</label><select id="e-occ"><option value="">Just because</option><option>Birthday</option><option>Wedding</option><option>Rakhi</option><option>Diwali</option><option>Housewarming</option><option>Work anniversary</option><option>Company gift</option></select></div>
+        <div class="field"><label for="e-date">Needed by</label><input id="e-date" type="date"></div>
+      </form>
+      <div class="preview">
+        <h3>Your message</h3>
+        <p class="bubble" id="message" aria-live="polite"></p>
+        <div class="actions">
+          <button class="btn btn-wa" type="button" data-wa="message"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500a9.400 9.400 0 0 0-8.100 14.200L2.600 21.400l4.800-1.300A9.400 9.400 0 1 0 12 2.500Z" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round"/><path d="M8.700 7.400c-.4 0-1.400.6-1.400 2 0 3.300 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Open WhatsApp</button>
+          <button class="btn btn-ghost" type="button" id="copy">Copy message</button>
+        </div>
+        <p class="note">Design preview: nothing is sent from this page.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><p class="wordmark">Gifting Ground</p><p>Personalised gifts for the people you love, and for the people you work with.</p></div>
+    <nav aria-label="Footer"><a href="#occasions">Occasions</a><a href="#gifts">All gifts</a><a href="#how">How it works</a><a href="#enquiry">Send an enquiry</a></nav>
+    <address>[Address]<br>[Phone number]<br>[Email address]<br>[Social media links]</address>
+  </div>
+</footer>
+
+<button class="wa-float" type="button" data-wa aria-label="Chat on WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500a9.400 9.400 0 0 0-8.100 14.200L2.600 21.400l4.800-1.300A9.400 9.400 0 1 0 12 2.500Z" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round"/><path d="M8.700 7.400c-.4 0-1.400.6-1.400 2 0 3.300 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg></button>
+<p class="toast" role="status" hidden></p>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

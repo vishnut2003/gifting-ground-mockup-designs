@@ -1,0 +1,52 @@
+PHOTO CREDITS
+
+All photos are from Burst by Shopify: https://burst.shopify.com
+The product pictures are drawings made for this project and are part of index.html.
+
+birthday.webp
+  Photographer: Matthew Henry
+  Source: https://www.shopify.com/stock-photos/photos/candles-on-an-illuminated-chocolate-cake
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
+
+wedding.webp
+  Photographer: Brodie
+  Source: https://www.shopify.com/stock-photos/photos/bride-groom-in-love
+  Licence: Creative Commons Zero (CC0). Free to use and adapt, including commercially. No credit required.
+  Terms: https://www.shopify.com/stock-photos/licenses/creative-commons
+
+rakhi.webp
+  Photographer: Matthew Henry
+  Source: https://www.shopify.com/stock-photos/photos/young-boy-pushes-sister-on-swing
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
+
+diwali.webp
+  Photographer: Shopify Photos
+  Source: https://www.shopify.com/stock-photos/photos/sparkler-lit-and-burning
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
+
+housewarming.webp
+  Photographer: Shopify Partners
+  Source: https://www.shopify.com/stock-photos/photos/hands-heart-house
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
+
+work-anniversary.webp
+  Photographer: Matthew Henry
+  Source: https://www.shopify.com/stock-photos/photos/business-women-shaking-hands
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
+
+family.webp
+  Photographer: Matthew Henry
+  Source: https://www.shopify.com/stock-photos/photos/south-asian-family-portrait
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
+
+team.webp
+  Photographer: Matthew Henry
+  Source: https://www.shopify.com/stock-photos/photos/row-of-young-adults-at-work
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved

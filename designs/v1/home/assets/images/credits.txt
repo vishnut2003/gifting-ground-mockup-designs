@@ -1,0 +1,22 @@
+PHOTO CREDITS
+
+All photos are from Burst by Shopify: https://burst.shopify.com
+The product pictures are drawings made for this project and are part of index.html.
+
+team-table.webp
+  Photographer: Sarah Pflug
+  Source: https://www.shopify.com/stock-photos/photos/hands-on-desk-at-meeting
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
+
+couple-at-home.webp
+  Photographer: Sarah Pflug
+  Source: https://www.shopify.com/stock-photos/photos/indian-couple-christmas-morning-portrait
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
+
+packing-a-gift.webp
+  Photographer: Sarah Pflug
+  Source: https://www.shopify.com/stock-photos/photos/brown-packing-being-shipped
+  Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
+  Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
