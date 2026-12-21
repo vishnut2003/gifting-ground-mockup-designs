@@ -1,7 +1,6 @@
 PHOTO CREDITS
 
 All photos are from Burst by Shopify (https://burst.shopify.com), except the AI-generated images listed at the end.
-The sample logo is a drawing made for this project and is part of index.html.
 
 packing-a-gift.webp
   Photographer: Sarah Pflug
@@ -26,6 +25,10 @@ group-drinkware.webp
 group-clothing.webp
 group-home.webp
 group-kids.webp
+finish-printed.webp
+finish-uv-dtf.webp
+finish-engraved.webp
+finish-wood-led.webp
   AI-generated images, supplied for this project on 21 Dec 2026. The people, names and emblem are samples.
   Tool and licence: [to be confirmed]
   They do not show real Gifting Ground products or customers. Replace them with the client's own photos on the live site.

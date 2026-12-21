@@ -19,7 +19,6 @@
   --head: "Marcellus", Georgia, serif;
   --body: "Hanken Grotesk", "Segoe UI", Arial, sans-serif;
 
-  --m: var(--foil);        /* colour of the sample logo */
 }
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
@@ -34,7 +33,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 img, svg { display: block; max-width: 100%; }
 img { height: auto; }
 a { color: inherit; }
-.sprite { position: absolute; }
 .wrap { width: min(1240px, 100% - 2 * clamp(18px, 5vw, 72px)); margin-inline: auto; }
 .band { padding-block: clamp(64px, 8vw, 116px); }
 .head { display: grid; gap: 14px; max-width: 640px; margin-bottom: clamp(32px, 4vw, 56px); }
@@ -190,26 +188,14 @@ a { color: inherit; }
 @media (hover: hover) and (pointer: fine) { .group a { min-height: 38px; } }
 
 /* Finishes */
-.methods { background: var(--petrol); color: var(--white); padding-bottom: 0; }
+.methods { padding-block: clamp(56px, 9vh, 116px); background: var(--petrol); color: var(--white); }
+.methods .head { max-width: 860px; margin-bottom: clamp(28px, 4.6vh, 48px); }
 .methods .head p { color: #d8e6e5; }
-.swatches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.swatches li { display: grid; grid-template-rows: auto 1fr; }
-.swatch { position: relative; aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; }
-.swatch > svg:not(.grain) { position: relative; width: 72%; overflow: visible; }
-.swatch text { font: 400 11px var(--head); letter-spacing: 1.2px; fill: currentColor; }
-.swatch svg { fill: currentColor; --m: currentColor; }
-.grain { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
-.cotton { color: var(--petrol); background: repeating-linear-gradient(0deg, rgb(120 105 80 / .13) 0 1px, transparent 1px 4px), repeating-linear-gradient(90deg, rgb(120 105 80 / .13) 0 1px, transparent 1px 4px), #f5f1e8; }
-.gloss { color: #fff; background: linear-gradient(100deg, transparent 18%, rgb(255 255 255 / .28) 22% 29%, transparent 33%), linear-gradient(90deg, #0b4a78, #1a77b5 45%, #0a3f67); }
-.gloss > svg { filter: drop-shadow(0 2px 1px rgb(0 0 0 / .45)); }
-.steel { color: #e9eef0; background: linear-gradient(105deg, #1b2022, #3a4245 48%, #161a1c); }
-.steel .grain { opacity: .5; }
-.steel > svg:not(.grain) { filter: drop-shadow(0 1px 0 #000); }
-.wood { color: #fff3d2; background: linear-gradient(100deg, #7a4826, #a0663a 45%, #6d3f20); }
-.wood .grain { opacity: .55; }
-.wood > svg:not(.grain) { filter: drop-shadow(0 0 7px #ffc766) drop-shadow(0 0 20px #ffb03b); }
-.swatch-text { padding: 26px clamp(18px, 2.2vw, 34px) 44px; background: var(--petrol-deep); }
-.swatch-text p { margin-top: 8px; color: #c9dad9; font-size: 16px; }
+/* one joined strip, like a book of samples */
+.swatches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-radius: 6px; overflow: hidden; background: var(--petrol-deep); }
+.swatches img { width: 100%; }
+.swatches div { padding: 24px clamp(18px, 1.9vw, 28px) 28px; }
+.swatches p { margin-top: 8px; color: #c9dad9; font-size: 16px; }
 
 /* Steps */
 .how-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 6vw, 96px); align-items: center; }
@@ -276,12 +262,11 @@ address { font-style: normal; line-height: 2; }
   .top nav.open { display: flex; }
   .top nav a { min-height: 52px; padding: 0; font-size: 18px; border-bottom: 1px solid var(--line); }
   .set-grid { gap: 16px; }
-  .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .logos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 860px) {
-  .set-grid, .groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .set-grid, .groups, .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .how-grid, .quote-grid { grid-template-columns: minmax(0, 1fr); }
   .how img { aspect-ratio: 4 / 3; }
   .foot { grid-template-columns: minmax(0, 1fr); padding-block: 48px 110px; }
@@ -339,8 +324,8 @@ address { font-style: normal; line-height: 2; }
   .group img { grid-area: photo; }
   .group h3 { grid-area: name; padding: 0 16px; font-size: 22px; }
   .group ul { grid-area: links; padding: 8px 16px 10px; }
-  .swatch-text { padding: 18px 16px 28px; }
-  .swatch-text p { font-size: 15px; }
+  .swatches div { padding: 16px 14px 24px; }
+  .swatches p { font-size: 15px; }
   .logos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   form { grid-template-columns: minmax(0, 1fr); }
 }
