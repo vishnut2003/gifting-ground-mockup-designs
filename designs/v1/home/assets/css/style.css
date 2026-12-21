@@ -214,19 +214,18 @@ a { color: inherit; }
 /* links to #quote stop with the panel, not the space above it, just under the header */
 .quote { --pad: clamp(56px, 9vh, 116px); padding-block: var(--pad); scroll-margin-top: calc(18px - var(--pad)); background: var(--mist); }
 .quote-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); border-radius: 6px; overflow: hidden; background: var(--white); color: var(--white); }
-.quote-side { position: relative; background: var(--petrol-deep); display: grid; grid-template-rows: auto auto minmax(190px, 1fr); overflow: hidden; }
+.quote-side { position: relative; background: var(--petrol-deep); display: grid; grid-template-rows: auto auto 1fr; overflow: hidden; }
 .quote-head, .quote-contact { position: relative; z-index: 1; padding-inline: var(--side); --side: clamp(24px, 3vw, 44px); }
 .quote-head { padding-top: clamp(28px, 3vw, 44px); }
 .quote-head p { margin-top: 12px; color: #d8e6e5; font-size: 18px; max-width: 24em; }
 .quote-contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; margin: 26px 0 0; scroll-margin-top: 210px; }
-/* calms the pattern behind the contact details */
-.quote-contact::before { content: ""; position: absolute; z-index: -1; inset: 0 0 -70px; background: linear-gradient(var(--petrol-deep) 55%, rgb(9 43 48 / 0)); }
 .quote-contact div { padding-block: 13px; border-top: 1px solid rgb(230 171 134 / .34); }
 .quote-contact dt { font-size: 15px; color: #b9cccb; }
 .quote-contact dd { margin: 0; font-weight: 600; line-height: 1.4; }
-/* the hero's gift box again, rising from the bottom edge. --s is the size of one photo pixel (see .scene). */
-.quote-art { position: relative; --s: clamp(.4px, .036vw, .54px); }
-.quote-art img { position: absolute; max-width: none; width: calc(2022 * var(--s)); left: calc(50% - 1224 * var(--s)); top: calc(18px - 335 * var(--s)); }
+/* notebook and samples along the bottom edge. The photo fades into the panel colour on its other sides.
+   It is 1962 units wide; its products are 1043 wide and start 685 above the bottom. --s is the size of one unit. */
+.quote-art { --s: clamp(.3px, .0315vw, .35px); position: relative; min-height: calc(685 * var(--s) + 16px); }
+.quote-art img { position: absolute; bottom: 0; left: 50%; translate: -50%; max-width: none; width: calc(1962 * var(--s)); }
 form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; background: var(--white); color: var(--ink); padding: clamp(24px, 3vw, 44px) clamp(22px, 3.6vw, 52px); }
 .wide { grid-column: 1 / -1; }
 .field { display: grid; align-content: start; gap: 8px; }
@@ -280,13 +279,13 @@ address { font-style: normal; line-height: 2; }
 @media (max-width: 860px) {
   .set-grid, .groups, .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .how-grid, .quote-grid { grid-template-columns: minmax(0, 1fr); }
-  /* heading, then the form, then contact details over the gift box */
+  /* heading, then the form, then contact details over the photo */
   .quote-grid { background: var(--petrol-deep); }
   .quote-side { display: contents; }
   .quote-head { padding-bottom: 26px; }
   .quote form { order: 1; }
   .quote-contact { order: 2; scroll-margin-top: 0; }
-  .quote-art { order: 3; height: 230px; --s: .5px; }
+  .quote-art { order: 3; --s: .42px; min-height: calc(685 * var(--s) + 28px); }
   .how img { height: auto; aspect-ratio: 4 / 3; }
   .foot { grid-template-columns: minmax(0, 1fr); padding-block: 48px 110px; }
 }
@@ -346,7 +345,7 @@ address { font-style: normal; line-height: 2; }
   .swatches div { padding: 16px 14px 24px; }
   .swatches p { font-size: 15px; }
   form { grid-template-columns: minmax(0, 1fr); }
-  .quote-art { height: 220px; --s: .102vw; }
+  .quote-art { --s: .0787vw; }
 }
 
 /* Short phone screens: the second sentence gives way to the gift box */

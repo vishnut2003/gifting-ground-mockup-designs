@@ -24,6 +24,7 @@ finish-uv-dtf.webp
 finish-engraved.webp
 finish-wood-led.webp
 enquiry-to-delivery.webp
+get-a-quote.webp (edges faded into the panel colour for the page layout)
   AI-generated images, supplied for this project on 21 Dec 2026. The people, names and emblem are samples.
   Tool and licence: [to be confirmed]
   They do not show real Gifting Ground products or customers. Replace them with the client's own photos on the live site.
