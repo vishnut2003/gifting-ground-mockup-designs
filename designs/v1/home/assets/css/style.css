@@ -211,25 +211,39 @@ a { color: inherit; }
 .steps p { margin-top: 3px; }
 
 /* Quote form */
-.quote { background: var(--mist); }
-.quote-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
-.quote-side > p { margin-top: 14px; color: var(--muted); font-size: 18px; }
-.quote dl { margin: 32px 0 0; }
-.quote dl div { padding-block: 14px; border-top: 1px solid #b4c6c5; }
-.quote dt { font-size: 15px; color: var(--muted); }
-.quote dd { margin: 0; font-weight: 600; }
-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; background: var(--white); padding: clamp(22px, 3.4vw, 48px); }
+/* links to #quote stop with the panel, not the space above it, just under the header */
+.quote { --pad: clamp(56px, 9vh, 116px); padding-block: var(--pad); scroll-margin-top: calc(18px - var(--pad)); background: var(--mist); }
+.quote-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); border-radius: 6px; overflow: hidden; background: var(--white); color: var(--white); }
+.quote-side { position: relative; background: var(--petrol-deep); display: grid; grid-template-rows: auto auto minmax(190px, 1fr); overflow: hidden; }
+.quote-head, .quote-contact { position: relative; z-index: 1; padding-inline: var(--side); --side: clamp(24px, 3vw, 44px); }
+.quote-head { padding-top: clamp(28px, 3vw, 44px); }
+.quote-head p { margin-top: 12px; color: #d8e6e5; font-size: 18px; max-width: 24em; }
+.quote-contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; margin: 26px 0 0; scroll-margin-top: 210px; }
+/* calms the pattern behind the contact details */
+.quote-contact::before { content: ""; position: absolute; z-index: -1; inset: 0 0 -70px; background: linear-gradient(var(--petrol-deep) 55%, rgb(9 43 48 / 0)); }
+.quote-contact div { padding-block: 13px; border-top: 1px solid rgb(230 171 134 / .34); }
+.quote-contact dt { font-size: 15px; color: #b9cccb; }
+.quote-contact dd { margin: 0; font-weight: 600; line-height: 1.4; }
+/* the hero's gift box again, rising from the bottom edge. --s is the size of one photo pixel (see .scene). */
+.quote-art { position: relative; --s: clamp(.4px, .036vw, .54px); }
+.quote-art img { position: absolute; max-width: none; width: calc(2022 * var(--s)); left: calc(50% - 1224 * var(--s)); top: calc(18px - 335 * var(--s)); }
+form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; background: var(--white); color: var(--ink); padding: clamp(24px, 3vw, 44px) clamp(22px, 3.6vw, 52px); }
 .wide { grid-column: 1 / -1; }
 .field { display: grid; align-content: start; gap: 8px; }
 label { font-weight: 600; font-size: 16px; }
 label span { font-weight: 400; color: var(--muted); }
-input, select { width: 100%; min-height: 52px; padding: 0 14px; border: 1.5px solid #7f9696; border-radius: 4px; background: var(--white); color: var(--ink); font: 400 17px var(--body); }
+input, select { width: 100%; min-height: 52px; padding: 0 16px; border: 1.5px solid #7f9696; border-radius: 4px; background: #f8faf9; color: var(--ink); font: 400 17px var(--body); transition: border-color .2s, background-color .2s; }
+select { appearance: none; padding-right: 44px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5' fill='none' stroke='%230e3f45' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 17px center #f8faf9; text-overflow: ellipsis; cursor: pointer; }
+input:hover, select:hover { border-color: var(--petrol); }
+input:focus, select:focus { border-color: var(--petrol); background-color: var(--white); }
 input::placeholder { color: #5f7376; }
-input[type="file"] { padding: 10px; border-style: dashed; }
-input[type="file"]::file-selector-button { min-height: 30px; margin-right: 14px; padding: 4px 14px; border: 0; border-radius: 3px; background: var(--mist); color: var(--petrol); font: 600 15px var(--body); cursor: pointer; }
+input[type="file"] { padding: 9px 10px; border-style: dashed; cursor: pointer; }
+input[type="file"]::file-selector-button { min-height: 32px; margin-right: 14px; padding: 4px 16px; border: 0; border-radius: 3px; background: var(--ivory); color: var(--petrol-deep); font: 600 15px var(--body); cursor: pointer; }
 [aria-invalid="true"] { border-color: #b3261e; }
 .err { color: #a3201a; font-size: 15px; }
-.submit { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; }
+.submit { display: grid; gap: 12px; margin-top: 4px; }
+.submit .btn { min-height: 56px; }
+.submit .note { text-align: center; }
 .done:empty { display: none; }
 .done { padding: 16px 18px; background: var(--mist); font-weight: 600; }
 
@@ -266,6 +280,13 @@ address { font-style: normal; line-height: 2; }
 @media (max-width: 860px) {
   .set-grid, .groups, .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .how-grid, .quote-grid { grid-template-columns: minmax(0, 1fr); }
+  /* heading, then the form, then contact details over the gift box */
+  .quote-grid { background: var(--petrol-deep); }
+  .quote-side { display: contents; }
+  .quote-head { padding-bottom: 26px; }
+  .quote form { order: 1; }
+  .quote-contact { order: 2; scroll-margin-top: 0; }
+  .quote-art { order: 3; height: 230px; --s: .5px; }
   .how img { height: auto; aspect-ratio: 4 / 3; }
   .foot { grid-template-columns: minmax(0, 1fr); padding-block: 48px 110px; }
 }
@@ -325,6 +346,7 @@ address { font-style: normal; line-height: 2; }
   .swatches div { padding: 16px 14px 24px; }
   .swatches p { font-size: 15px; }
   form { grid-template-columns: minmax(0, 1fr); }
+  .quote-art { height: 220px; --s: .102vw; }
 }
 
 /* Short phone screens: the second sentence gives way to the gift box */
