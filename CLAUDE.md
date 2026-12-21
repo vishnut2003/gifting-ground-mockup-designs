@@ -107,7 +107,7 @@ Both are complete options for the client to choose between. Keep each one consis
 | Main action | Quote form | WhatsApp message builder |
 
 - Product pictures are SVG drawings inside each `index.html` (`<symbol id="p-...">`). Recolour them with `--a` (main), `--b` (dark part) and `--m` (logo or name).
-- Photos are free stock from Burst by Shopify, plus AI-generated images in v1 (hero and the two audience panels). They set the mood only and should be replaced with the client's own.
+- Photos are free stock from Burst by Shopify, plus AI-generated images in v1 (hero, the two audience panels and the four gift sets). They set the mood only and should be replaced with the client's own.
 - The wordmark is plain type, a stand-in until there is a logo.
 
 ## Open questions for the client
@@ -138,3 +138,4 @@ Both are complete options for the client to choose between. Keep each one consis
 | 21 Dec 2026 | Home v1 | Main hero button changed from copper to ivory, taken from the box lining. |
 | 21 Dec 2026 | Home v1 | "Who is the gift for?" section rebuilt as two panels. AI-generated photos show a branded office gift box and a plaque with sample names. Four gift ideas in each panel as plain text: no icons, switches or animation in this section. |
 | 21 Dec 2026 | Home v1 | "Who is the gift for?" fits about one screen on desktop and tablet, and may run slightly past it. Generous spacing matters more than an exact fit. On phones, each panel fits about one screen. |
+| 21 Dec 2026 | Home v1 | Gift sets now use AI-generated photos in white cards instead of drawings. |
