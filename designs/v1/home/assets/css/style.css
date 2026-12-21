@@ -60,8 +60,9 @@ a { color: inherit; }
 /* Header */
 .top { position: sticky; top: 0; z-index: 20; margin-bottom: calc(-1 * var(--top-h) - 1px); background: var(--white); border-bottom: 1px solid var(--line); transition: background-color .2s, border-color .2s; }
 .top-row { display: flex; align-items: center; gap: 28px; min-height: var(--top-h); }
-.wordmark { font: 400 26px/1 var(--head); text-decoration: none; color: var(--petrol); white-space: nowrap; }
-.top .wordmark { display: inline-flex; align-items: center; min-height: 44px; }
+.logo { flex: none; display: inline-flex; align-items: center; min-height: 44px; }
+.logo img { width: auto; height: 42px; }
+.top.clear .on-white, .top:not(.clear) .on-petrol { display: none; }
 .top nav { display: flex; gap: 6px; margin-left: auto; }
 .top nav > a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; text-decoration: none; font-weight: 500; font-size: 16px; }
 .top nav > a:hover { color: var(--copper); text-decoration: underline; text-underline-offset: 6px; }
@@ -70,7 +71,7 @@ a { color: inherit; }
 
 /* Transparent header while it sits over the hero. main.js removes "clear" once content scrolls under it. */
 .top.clear { background: transparent; border-color: transparent; }
-.top.clear :is(.wordmark, nav > a, .menu-btn, .top-cta) { color: var(--white); }
+.top.clear :is(nav > a, .menu-btn, .top-cta) { color: var(--white); }
 .top.clear nav > a:hover { color: var(--foil); }
 .top.clear .top-cta { background: transparent; border-color: rgb(255 255 255 / .6); }
 .top.clear .top-cta:hover { background: var(--white); color: var(--petrol-deep); }
@@ -258,6 +259,7 @@ footer { position: relative; isolation: isolate; overflow: clip; background: var
 footer::before { content: ""; position: absolute; z-index: -1; inset: 0; background: var(--lattice-foil) right -20px top -20px; -webkit-mask-image: linear-gradient(235deg, rgb(0 0 0 / .75), transparent 46%); mask-image: linear-gradient(235deg, rgb(0 0 0 / .75), transparent 46%); }
 .foot { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 2.4fr) minmax(0, 2.2fr) minmax(0, 2.4fr); gap: 40px clamp(24px, 3.4vw, 52px); padding-top: clamp(52px, 8vh, 92px); }
 .foot-lead { display: grid; align-content: start; justify-items: start; gap: 28px; }
+.foot-logo { width: auto; height: 54px; }
 .foot-lead p { max-width: 15em; color: var(--white); font: 400 clamp(25px, 2.3vw, 32px)/1.28 var(--head); text-wrap: balance; }
 .foot h2 { margin-bottom: 10px; color: var(--foil); font-size: 21px; }
 .foot nav, address { display: grid; align-content: start; justify-items: start; }
@@ -275,13 +277,15 @@ address { font-style: normal; }
 .toast { position: fixed; left: 50%; bottom: 96px; translate: -50% 0; z-index: 26; width: max-content; max-width: calc(100% - 36px); padding: 14px 20px; border-radius: 4px; background: var(--ink); color: var(--white); font-size: 16px; }
 
 @media (max-width: 1140px) {
+  .top-row { gap: 20px; }
+  .top nav { gap: 0; }
   .paths { --text: 322px; }
 }
 
 @media (max-width: 1080px) {
   .in-set, .in-set ul { column-gap: 12px; }
-  /* header: name on the left, menu icon on the right */
-  .top .wordmark { margin-right: auto; }
+  /* header: logo on the left, menu icon on the right */
+  .logo { margin-right: auto; }
   .top.clear { border-color: rgb(230 171 134 / .3); }
   .top-cta { order: 1; transition: opacity .2s, visibility .2s, background-color .2s, color .2s; }
   .menu-btn { order: 2; position: relative; display: block; width: 48px; height: 48px; margin-right: -9px; padding: 0; border: 0; background: none; color: var(--petrol); cursor: pointer; }
@@ -341,6 +345,7 @@ address { font-style: normal; }
 /* Phones on their side */
 @media (max-height: 480px) and (orientation: landscape) {
   :root { --top-h: 56px; }
+  .top-cta { display: none; }
   .hero-text { padding-block: 16px; }
   .hero h1 { font-size: 32px; }
   .hero-text > p { font-size: 17px; line-height: 1.45; }
@@ -355,11 +360,9 @@ address { font-style: normal; }
   .foot-end { display: grid; padding-bottom: 28px; }
   :root { --top-h: 66px; }
   body { font-size: 16px; }
-  .top-row { gap: 12px; }
-  .wordmark { font-size: clamp(20px, 6.1vw, 25px); }
-  .top-cta { min-height: 44px; padding: 0 13px; font-size: 15px; }
-  /* the hero has its own button, so this one waits until you scroll */
-  .top.clear .top-cta { opacity: 0; visibility: hidden; }
+  .logo img { height: 38px; }
+  .foot-logo { height: 50px; }
+  .top-cta { display: none; }   /* phones: logo and menu icon only; the quote button is in the menu */
   .menu-more { grid-template-columns: auto minmax(0, 1fr); gap: 0 10px; }
   .menu-more .btn { padding: 0 14px; gap: 8px; font-size: 16px; }
   .menu-more img { --s: min(.0787vw, (60svh - 200px) / 685); }
@@ -399,8 +402,6 @@ address { font-style: normal; }
 
 @media (max-width: 350px) {
   .paths { --text: 318px; }
-  .top-row { gap: 8px; }
-  .top-cta { display: none; }
   .menu-more .btn { padding: 0 9px; gap: 6px; font-size: 15px; }
   .actions .btn { padding: 0 8px; gap: 6px; font-size: 15px; }
 }

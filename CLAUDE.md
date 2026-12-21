@@ -106,7 +106,7 @@ The client approved v1. Use it for every page.
 | Main action | Quote form |
 
 - All photos are AI-generated. They set the mood only and should be replaced with the client's own.
-- The wordmark is plain type, a stand-in until there is a logo.
+- Logo: a four-petal flower inside a G, with "The" set small above "Gifting Ground". Use `logo.svg` on white and `logo-on-petrol.svg` on petrol, both in `designs/v1/home/assets/images/`. We made it and the client has not approved it yet.
 
 ## Open questions for the client
 
@@ -145,3 +145,6 @@ The client approved v1. Use it for every page.
 | 21 Dec 2026 | Home v1 | Footer redesigned: tagline, WhatsApp button and grouped links over the petal pattern. A very large brand name was tried and removed. |
 | 21 Dec 2026 | Home | **Client approved v1.** v2 deleted; it is still in git at commit `4d2f6fd`. The choice suggests corporate customers come first. |
 | 21 Dec 2026 | Home v1 | Mobile header and menu redesigned after approval, at our request: menu icon instead of two boxed buttons, and a full-screen petrol menu. Desktop is unchanged. Show the client this update. |
+| 21 Dec 2026 | All | The full business name is **The Gifting Ground**. In the logo, "The" is set small above the name. The copyright line and browser tab title use the full name too. |
+| 21 Dec 2026 | Home v1 | Logo added to the header, phone menu, footer and browser tab after approval, at our request. Header spacing is slightly tighter on small laptops to make room. Show the client this update. |
+| 21 Dec 2026 | Home v1 | "Get a quote" button removed from the phone header, at our request. Phones show the logo and menu icon only; the button stays in the phone menu, and in the header on tablet and desktop. |
