@@ -30,7 +30,7 @@
 <symbol id="p-combo" viewBox="0 0 200 200"><path d="M17 30H183Q190 30 190 37V165Q190 172 183 172H17Q10 172 10 165V37Q10 30 17 30Z" fill="var(--b)"/><path d="M17 30H183Q190 30 190 37V165Q190 172 183 172H17Q10 172 10 165V37Q10 30 17 30Z" fill="url(#sheen)"/><path d="M21 37H179Q183 37 183 41V161Q183 165 179 165H21Q17 165 17 161V41Q17 37 21 37Z" fill="var(--t,#e9e4dc)"/><use href="#p-diary" x="4" y="36" width="130" height="130" /><use href="#p-bottle" x="92" y="36" width="130" height="130" /></symbol>
 </svg>
 
-<header class="top">
+<header class="top clear">
   <div class="wrap top-row">
     <a class="wordmark" href="#main">Gifting Ground</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -47,22 +47,36 @@
 
 <main id="main">
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-text">
-        <h1>Company gifts worth keeping on the desk</h1>
-        <p>Diaries, bottles, pens and boxed sets, engraved or printed with your logo. Tell us the occasion and the quantity, and we will send options and a quote.</p>
-        <div class="actions">
-          <a class="btn btn-foil" href="#quote">Get a quote</a>
-          <button class="btn btn-line" type="button" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</button>
+    <div class="wrap hero-text">
+      <h1>Company gifts <span class="foil">worth keeping</span> on the desk</h1>
+      <p>Diaries, bottles, pens and boxed sets, engraved or printed with your logo. <span class="extra">Tell us the occasion and the quantity, and we will send options and a quote.</span></p>
+      <div class="actions">
+        <a class="btn btn-ivory" href="#quote">Get a quote</a>
+        <button class="btn btn-line" type="button" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</button>
+      </div>
+      <div class="in-set">
+        <p id="in-set">In this set</p>
+        <ul aria-labelledby="in-set">
+          <li><a href="#quote" data-pick="Diaries and notebooks" data-item="diary">Diary</a></li>
+          <li><a href="#quote" data-pick="Pens" data-item="pen">Pen</a></li>
+          <li><a href="#quote" data-pick="Bottles" data-item="bottle">Bottle</a></li>
+          <li><a href="#quote" data-pick="Card holders" data-item="card">Card holder</a></li>
+          <li><a href="#quote" data-pick="Keychains" data-item="keychain">Keychain</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="scene">
+        <img src="assets/images/hero-gift-box.webp" width="2022" height="1541" fetchpriority="high" alt="An open gift box holding a diary, pen, bottle, card holder and keychain. The box and everything in it except the pen carry the same sample emblem in copper.">
+        <div class="sheen" aria-hidden="true"></div>
+        <div aria-hidden="true">
+        <a class="spot" href="#quote" tabindex="-1" data-pick="Diaries and notebooks" data-item="diary" style="left:60.63%;top:58.40%"><span><b>Diary</b> Get a quote</span></a>
+        <a class="spot" href="#quote" tabindex="-1" data-pick="Pens" data-item="pen" style="left:64.84%;top:51.91%"><span><b>Pen</b> Get a quote</span></a>
+        <a class="spot" href="#quote" tabindex="-1" data-pick="Bottles" data-item="bottle" style="left:70.47%;top:48.02%"><span><b>Bottle</b> Get a quote</span></a>
+        <a class="spot" href="#quote" tabindex="-1" data-pick="Card holders" data-item="card" style="left:57.62%;top:70.15%"><span><b>Card holder</b> Get a quote</span></a>
+        <a class="spot" href="#quote" tabindex="-1" data-pick="Keychains" data-item="keychain" style="left:67.90%;top:69.05%"><span><b>Keychain</b> Get a quote</span></a>
         </div>
       </div>
-      <svg class="hero-art" viewBox="0 -24 760 644" role="img" aria-label="An open gift box holding a diary, pen, card holder, keychain and bottle, each marked with a sample logo">
-        <g transform="rotate(5 470 150)"><rect x="196" y="12" width="540" height="300" rx="10" fill="#061d20"/><rect x="196" y="12" width="540" height="300" rx="10" fill="url(#sheen)"/><g transform="translate(610 74) scale(1.700)" fill="var(--m)"><use href="#mark" y="-9"/><text y="20" text-anchor="middle" font-family="Marcellus,Georgia,serif" font-size="11" letter-spacing="1.200">YOUR LOGO</text></g></g>
-        <rect x="30" y="150" width="704" height="460" rx="14" fill="#04181b" opacity=".45"/>
-        <rect x="20" y="128" width="704" height="460" rx="12" fill="#0a2f34"/><rect x="20" y="128" width="704" height="460" rx="12" fill="url(#sheen)"/>
-        <rect x="42" y="150" width="660" height="416" rx="6" fill="#ece7de"/><path d="M42 150H702V162H54V566H42Z" fill="#000" opacity=".17"/>
-        <g class="lift"><use href="#p-diary" x="-34" y="150" width="416" height="416" style="--a:#17626a;--b:#0a363b"/><use href="#p-pen" x="198" y="194" width="330" height="330" style="--a:#22292b;--b:#0e1213" transform="rotate(-38 363 359)"/><use href="#p-card" x="382" y="162" width="184" height="184" style="--a:#8a5232;--b:#51301d;--m:#f3cfae"/><use href="#p-keychain" x="374" y="342" width="202" height="202" style="--a:#22292b;--b:#0e1213"/><use href="#p-bottle" x="416" y="152" width="408" height="408" style="--a:#22292b;--b:#0e1213"/></g>
-      </svg>
     </div>
   </section>
 
@@ -252,7 +266,7 @@
   </div>
 </footer>
 
-<button class="wa-float" type="button" data-wa aria-label="Ask on WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg></button>
+<button class="wa-float away" type="button" data-wa aria-label="Ask on WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg></button>
 <p class="toast" role="status" hidden></p>
 <script src="assets/js/main.js"></script>
 </body>

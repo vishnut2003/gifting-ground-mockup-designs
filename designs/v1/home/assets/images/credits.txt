@@ -1,6 +1,6 @@
 PHOTO CREDITS
 
-All photos are from Burst by Shopify: https://burst.shopify.com
+All photos are from Burst by Shopify (https://burst.shopify.com), except hero-gift-box.webp.
 The product pictures are drawings made for this project and are part of index.html.
 
 team-table.webp
@@ -20,3 +20,8 @@ packing-a-gift.webp
   Source: https://www.shopify.com/stock-photos/photos/brown-packing-being-shipped
   Licence: Burst Some Rights Reserved. Free to use and adapt, including commercially. No credit required. May not be resold as a photo.
   Terms: https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved
+
+hero-gift-box.webp
+  AI-generated image, supplied for this project on 21 Dec 2026. The backdrop was extended, relit and given a pattern for the page layout. The box and products are unchanged.
+  Tool and licence: [to be confirmed]
+  It does not show real Gifting Ground products. Replace it with the client's own photo on the live site.

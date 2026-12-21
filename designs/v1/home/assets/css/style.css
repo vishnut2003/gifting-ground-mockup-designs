@@ -10,10 +10,12 @@
   --mist: #e6eeed;
   --copper: #94492a;      /* copper for text on white */
   --foil: #e6ab86;        /* copper for text and logos on petrol */
+  --ivory: #f1e6d4;       /* gift box lining; main button on petrol */
   --ink: #13262a;
   --muted: #47595d;
   --line: #c9d6d5;
   --white: #fff;
+  --top-h: 76px;          /* header height, without its 1px border */
   --head: "Marcellus", Georgia, serif;
   --body: "Hanken Grotesk", "Segoe UI", Arial, sans-serif;
 
@@ -53,15 +55,15 @@ a { color: inherit; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 26px; border: 1.5px solid transparent; border-radius: 4px; font: 600 17px/1 var(--body); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color .18s, color .18s, border-color .18s; }
 .btn-dark { background: var(--petrol); color: var(--white); }
 .btn-dark:hover { background: var(--petrol-mid); }
-.btn-foil { background: var(--foil); color: var(--petrol-deep); }
-.btn-foil:hover { background: #f3c3a4; }
+.btn-ivory { background: var(--ivory); color: var(--petrol-deep); }
+.btn-ivory:hover { background: var(--white); }
 .btn-line { background: transparent; color: var(--white); border-color: rgb(255 255 255 / .55); }
 .btn-line:hover { background: var(--white); color: var(--petrol-deep); }
 .ico { width: 22px; height: 22px; flex: none; }
 
 /* Header */
-.top { position: sticky; top: 0; z-index: 20; background: var(--white); border-bottom: 1px solid var(--line); }
-.top-row { display: flex; align-items: center; gap: 28px; min-height: 76px; }
+.top { position: sticky; top: 0; z-index: 20; margin-bottom: calc(-1 * var(--top-h) - 1px); background: var(--white); border-bottom: 1px solid var(--line); transition: background-color .2s, border-color .2s; }
+.top-row { display: flex; align-items: center; gap: 28px; min-height: var(--top-h); }
 .wordmark { font: 400 26px/1 var(--head); text-decoration: none; color: var(--petrol); white-space: nowrap; }
 .top .wordmark { display: inline-flex; align-items: center; min-height: 44px; }
 .top nav { display: flex; gap: 6px; margin-left: auto; }
@@ -70,14 +72,66 @@ a { color: inherit; }
 .top-cta { min-height: 46px; padding: 0 20px; font-size: 16px; }
 .menu-btn { display: none; min-height: 46px; padding: 0 16px; border: 1.5px solid var(--petrol); border-radius: 4px; background: none; color: var(--petrol); font: 600 16px/1 var(--body); cursor: pointer; }
 
-/* Hero */
-.hero { background: var(--petrol); color: var(--white); overflow: clip; }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 64px); align-items: center; padding-block: clamp(48px, 5vw, 76px); }
-.hero h1 { font-size: clamp(40px, 5vw, 68px); line-height: 1.04; }
-.hero-text p { margin-top: 24px; font-size: 19px; color: #d8e6e5; max-width: 30em; }
-.actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
-.hero-art { width: 112%; max-width: none; }
-.lift { filter: drop-shadow(5px 9px 7px rgb(20 30 30 / .38)); }
+/* Transparent header while it sits over the hero. main.js removes "clear" once content scrolls under it. */
+.top.clear { background: transparent; border-color: transparent; }
+.top.clear :is(.wordmark, nav a, .menu-btn, .top-cta) { color: var(--white); }
+.top.clear nav a:hover { color: var(--foil); }
+.top.clear :is(.menu-btn, .top-cta) { background: transparent; border-color: rgb(255 255 255 / .6); }
+.top.clear .top-cta:hover { background: var(--white); color: var(--petrol-deep); }
+.top.clear :focus-visible { outline-color: var(--foil); }
+
+/* Hero: text over a photo. Fills the screen and runs up behind the header.
+   Text sizes also follow the screen height, so nothing is pushed off the bottom. */
+.hero { position: relative; display: grid; align-items: center; overflow: clip; min-height: 100vh; min-height: 100svh; padding-top: calc(var(--top-h) + 1px); background: var(--petrol-deep); color: var(--white); }
+/* keeps the menu easy to read over the patterned table */
+.hero::before { content: ""; position: absolute; inset: 0 0 auto; z-index: 1; height: 190px; background: linear-gradient(rgb(9 43 48 / .88) 30%, rgb(9 43 48 / 0)); pointer-events: none; }
+/* the text block is as wide as the page, so let clicks through to the photo behind it */
+.hero-text { position: relative; z-index: 1; padding-block: clamp(20px, 5vh, 64px); pointer-events: none; }
+.hero-text > * { width: fit-content; pointer-events: auto; }
+.hero h1 { font-size: clamp(32px, min(4.9vw, 9.6vh), 72px); line-height: 1.06; }
+/* copper foil lettering: the light moves across it with the pointer (--shine is set in main.js) */
+.foil { display: block; width: fit-content; margin-bottom: -.14em; padding-bottom: .14em; color: var(--foil); }
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .foil { color: transparent; background: linear-gradient(105deg, #d78f67 0%, #efc0a2 24%, #dc9a74 42%, #ffeade 52%, #dc9a74 62%, #f0c4a7 82%, #d78f67 100%) var(--shine, 38%) 0 / 260% 100%; -webkit-background-clip: text; background-clip: text; transition: background-position .5s ease-out; }
+}
+.hero-text > p { margin-top: clamp(14px, 3vh, 26px); font-size: 19px; color: #d8e6e5; max-width: min(28em, 42vw); }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: clamp(18px, 4vh, 34px); }
+/* What is in the box. Each name lights up its item in the photo, and starts a quote for it. */
+.in-set { display: flex; align-items: center; gap: 22px; width: fit-content; max-width: 44vw; margin-top: clamp(18px, 4.4vh, 40px); padding-top: clamp(6px, 1.6vh, 14px); border-top: 1px solid rgb(230 171 134 / .38); }
+.in-set p { flex: none; color: #b9cccb; font-size: 16px; }
+.in-set ul { display: flex; flex-wrap: wrap; column-gap: 20px; }
+.in-set a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font-size: 16px; font-weight: 500; white-space: nowrap; text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 1.5px; text-underline-offset: 7px; transition: color .25s, text-decoration-color .25s; }
+.in-set a:is(.on, :hover) { color: var(--foil); text-decoration-color: currentColor; }
+/* .hero-art is the space the gift box may use. The photo is scaled so the box itself fits that space;
+   the plain backdrop around it spills out and fades into the hero colour.
+   In the photo the box is 808 x 877 and starts at 820, 335. --s is the size of one photo pixel. */
+.hero-art { --side: 1; container-type: size; position: absolute; top: calc(var(--top-h) + 1px + clamp(8px, 3.5vh, 36px)); bottom: clamp(12px, 4vh, 44px); right: max(3vw, 50vw - 1040px); width: 45vw; }
+.scene { --s: min(1.1px, 100cqw / 808, 100cqh / 877); position: absolute; width: calc(2022 * var(--s)); aspect-ratio: 2022 / 1541; left: calc((100cqw - 808 * var(--s)) * var(--side) - 820 * var(--s)); top: calc((100cqh - 877 * var(--s)) / 2 - 335 * var(--s)); translate: var(--dx, 0) var(--dy, 0); transition: translate .6s ease-out; }
+.scene img { width: 100%; height: 100%; }
+/* one slow pass of light over the box when the page opens */
+.sheen { position: absolute; inset: 0; clip-path: polygon(41.35% 25.70%, 69.54% 21.61%, 71.91% 33.61%, 73.05% 33.74%, 80.61% 70.54%, 79.53% 73.65%, 48.32% 78.78%, 41.84% 38.35%, 40.45% 28.49%); mix-blend-mode: soft-light; pointer-events: none; }
+.sheen::before { content: ""; position: absolute; inset: -10% auto -10% 30%; width: 16%; background: linear-gradient(90deg, transparent, #fff 50%, transparent); rotate: 14deg; opacity: 0; }
+.spot { position: absolute; display: grid; place-items: center; width: 4.6%; min-width: 48px; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; text-decoration: none; }
+.spot::before { content: ""; position: absolute; inset: 0; border: 1.5px solid #ffd9c2; border-radius: 50%; box-shadow: 0 0 22px 2px rgb(255 190 150 / .55), inset 0 0 14px rgb(255 190 150 / .35); opacity: 0; scale: .6; transition: opacity .3s, scale .45s cubic-bezier(.2, .9, .3, 1.3); }
+.spot span { position: absolute; bottom: calc(100% + 8px); display: flex; gap: 8px; padding: 9px 14px; border-radius: 4px; background: var(--white); color: var(--copper); font-size: 15px; font-weight: 600; line-height: 1.2; white-space: nowrap; box-shadow: 0 6px 18px rgb(0 0 0 / .35); opacity: 0; translate: 0 6px; pointer-events: none; transition: opacity .25s, translate .25s; }
+.spot b { color: var(--petrol-deep); }
+.spot.on::before { opacity: 1; scale: 1; }
+.spot.on span { opacity: 1; translate: 0; }
+.spot.on { z-index: 1; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1, .hero-text > p, .actions, .in-set { animation: rise .8s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .hero-text > p { animation-delay: .1s; }
+  .actions { animation-delay: .18s; }
+  .in-set { animation-delay: .26s; }
+  .scene { animation: arrive 1.2s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .foil { animation: shine 1.9s .35s ease-in-out backwards; }
+  .sheen::before { animation: sweep 1.9s .7s ease-in-out; }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } }
+@keyframes arrive { from { opacity: 0; transform: translateX(1.2%) scale(1.015); } }
+@keyframes shine { from { background-position: 100% 0; } }
+@keyframes sweep { 0% { left: 28%; opacity: 0; } 20%, 80% { opacity: .95; } 100% { left: 82%; opacity: 0; } }
 
 /* Two audiences */
 .paths { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 4vw, 56px); align-items: end; padding-block: clamp(64px, 8vw, 116px); }
@@ -180,12 +234,14 @@ footer .wordmark { color: var(--white); font-size: 32px; margin-bottom: 14px; }
 address { font-style: normal; line-height: 2; }
 
 /* WhatsApp button and message */
-.wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 25; display: grid; place-items: center; width: 60px; height: 60px; border: 0; border-radius: 50%; background: #25d366; color: #05270f; cursor: pointer; box-shadow: 0 4px 14px rgb(5 30 30 / .32); }
+.wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 25; display: grid; place-items: center; width: 60px; height: 60px; border: 0; border-radius: 50%; background: #25d366; color: #05270f; cursor: pointer; box-shadow: 0 4px 14px rgb(5 30 30 / .32); transition: opacity .18s, visibility .18s; }
 .wa-float .ico { width: 34px; height: 34px; }
 .wa-float:hover { background: #45e07f; }
+.wa-float.away { visibility: hidden; opacity: 0; }
 .toast { position: fixed; left: 50%; bottom: 96px; translate: -50% 0; z-index: 26; width: max-content; max-width: calc(100% - 36px); padding: 14px 20px; border-radius: 4px; background: var(--ink); color: var(--white); font-size: 16px; }
 
 @media (max-width: 1080px) {
+  .in-set, .in-set ul { column-gap: 12px; }
   .menu-btn { display: block; margin-left: auto; }
   .top nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; gap: 0; background: var(--white); border-bottom: 1px solid var(--line); padding: 8px clamp(18px, 5vw, 72px) 18px; }
   .top nav.open { display: flex; }
@@ -200,21 +256,44 @@ address { font-style: normal; line-height: 2; }
 }
 
 @media (max-width: 860px) {
-  .hero-grid, .paths, .how-grid, .quote-grid { grid-template-columns: minmax(0, 1fr); }
-  .hero-art { width: 106%; margin-left: -2%; }
+  .paths, .how-grid, .quote-grid { grid-template-columns: minmax(0, 1fr); }
   .how img { aspect-ratio: 4 / 3; }
   .foot { grid-template-columns: minmax(0, 1fr); padding-block: 48px 110px; }
 }
 
+/* Upright phones and tablets: text first, gift box below it */
+@media (max-width: 860px) and (orientation: portrait) {
+  .hero { grid-template-rows: auto minmax(170px, 1fr); align-items: stretch; }
+  .hero-text { padding-block: clamp(14px, 4vh, 56px) clamp(16px, 3vh, 40px); }
+  .hero h1 { font-size: clamp(32px, 7.4vw, 62px); }
+  .hero-text > p { max-width: 34em; }
+  .actions { width: auto; }
+  .in-set, .spot span { display: none; }
+  .spot { min-width: 0; pointer-events: none; }
+  .hero-art { --side: .5; position: relative; inset: auto; width: auto; margin: 0 clamp(18px, 6vw, 72px) clamp(16px, 3.5vh, 48px); }
+}
+
+/* Phones on their side */
+@media (max-height: 480px) and (orientation: landscape) {
+  :root { --top-h: 56px; }
+  .hero-text { padding-block: 16px; }
+  .hero h1 { font-size: 32px; }
+  .hero-text > p { font-size: 17px; line-height: 1.45; }
+  .in-set, .extra, .spot span { display: none; }
+  .spot { min-width: 0; pointer-events: none; }
+}
+
 @media (max-width: 560px) {
+  :root { --top-h: 66px; }
   body { font-size: 16px; }
-  .top-row { gap: 12px; min-height: 66px; }
+  .top-row { gap: 12px; }
   .wordmark { font-size: 21px; }
   .top-cta { padding: 0 12px; font-size: 15px; }
   .menu-btn { padding: 0 11px; font-size: 15px; }
-  .hero-text p { font-size: 17px; margin-top: 18px; }
-  .actions { margin-top: 26px; }
-  .actions .btn { flex: 1 1 100%; }
+  .hero h1 { font-size: clamp(28px, 9.6vw, 48px); }
+  .hero-text > p { font-size: 17px; line-height: 1.55; }
+  .actions { gap: 10px; }
+  .actions .btn { flex: 1 1 auto; min-height: 50px; padding: 0 12px; gap: 8px; font-size: 16px; }
   .set-grid { gap: 30px 16px; }
   .set h3 { font-size: 20px; }
   .set p { font-size: 15px; }
@@ -229,7 +308,19 @@ address { font-style: normal; line-height: 2; }
   form { grid-template-columns: minmax(0, 1fr); }
 }
 
+/* Short phone screens: the second sentence gives way to the gift box */
+@media (max-width: 560px) and (max-height: 740px) {
+  .extra { display: none; }
+}
+
+@media (max-width: 350px) {
+  .top-row { gap: 8px; }
+  .wordmark { font-size: 17px; }
+  .top-cta, .menu-btn { padding: 0 8px; }
+  .actions .btn { padding: 0 8px; gap: 6px; font-size: 15px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  * { transition: none !important; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }

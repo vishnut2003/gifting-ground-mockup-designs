@@ -101,7 +101,7 @@ Both are complete options for the client to choose between. Keep each one consis
 |---|---|---|
 | Leads with | Corporate gifting | Personal gifts |
 | Feel | Premium, calm | Bright, playful |
-| Colours | White, petrol `#0e3f45`, copper `#94492a` / `#e6ab86` | Rani pink `#d6116b`, marigold `#ffb81c`, plum `#2b0a2e` |
+| Colours | White, petrol `#0e3f45` / `#092b30`, copper `#94492a` / `#e6ab86`, ivory `#f1e6d4` (main button on petrol) | Rani pink `#d6116b`, marigold `#ffb81c`, plum `#2b0a2e` |
 | Fonts | Marcellus, Hanken Grotesk | Baloo 2, Mukta, Kalam for names (all support Hindi) |
 | Key idea | One logo across a boxed set and four finishes | Type a name and see it on four gifts |
 | Main action | Quote form | WhatsApp message builder |
@@ -129,3 +129,10 @@ Both are complete options for the client to choose between. Keep each one consis
 | 21 Dec 2026 | All | Business model follows thecustomizers.in. This project covers page designs and client approval only. |
 | 21 Dec 2026 | Home | Two versions: v1 company-led and premium, v2 personal-led and playful. The client's choice also tells us which customer matters more. |
 | 21 Dec 2026 | Home | No prices shown. Free stock photos plus drawn products. No existing logo, so each version proposes its own palette. |
+| 21 Dec 2026 | All | Work continues on v1 only. v2 is kept as it is. This is our choice for now, not yet the client's. |
+| 21 Dec 2026 | Home v1 | The hero fills the first screen, on desktop and phone, with nothing cut off. |
+| 21 Dec 2026 | Home v1 | Hero is text only. The gift box drawing in the right column was removed. |
+| 21 Dec 2026 | Home v1 | Header is transparent over the hero. It turns white once content scrolls under it, or when the phone menu is open. |
+| 21 Dec 2026 | Home v1 | Hero now has an AI-generated gift box photo as its background: box on the right on desktop, below the text on phones. Mockup only, to be replaced with a real product photo. |
+| 21 Dec 2026 | Home v1 | Hero made richer: copper foil heading, spotlight and gift-wrap pattern behind the box, and an "In this set" list that lights up each item and starts a quote for it. |
+| 21 Dec 2026 | Home v1 | Main hero button changed from copper to ivory, taken from the box lining. |
