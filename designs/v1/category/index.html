@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom bottles: The Gifting Ground (design v1)</title>
+<meta name="description" content="Category page design v1 for The Gifting Ground. One template for every category; this example shows custom bottles.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top clear">
+  <div class="wrap top-row">
+    <a class="logo" href="../home/index.html">
+      <img class="on-petrol" src="assets/images/logo-on-petrol.svg" width="522" height="96" alt="The Gifting Ground: home">
+      <img class="on-white" src="assets/images/logo.svg" width="522" height="96" alt="The Gifting Ground: home">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"></button>
+    <nav id="menu" aria-label="Main">
+      <a href="../corporate/index.html">Corporate gifting</a>
+      <a href="../home/index.html#personal">Personal gifts</a>
+      <a href="../home/index.html#categories" aria-current="true">Categories</a>
+      <a href="../home/index.html#how">How it works</a>
+      <a href="../contact/index.html">Contact</a>
+      <!-- phones and tablets only -->
+      <div class="menu-more">
+        <a class="btn btn-ivory" href="../quote/index.html">Get a quote</a>
+        <button class="btn btn-line" type="button" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</button>
+        <img src="assets/images/get-a-quote.webp" width="1570" height="690" alt="">
+      </div>
+    </nav>
+    <a class="btn btn-dark top-cta" href="../quote/index.html">Get a quote</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <nav aria-label="Breadcrumb"><ol class="crumbs rise">
+        <li><a href="../home/index.html">Home</a></li>
+        <li><a href="../home/index.html#categories">Drinkware</a></li>
+        <li><span aria-current="page">Bottles</span></li>
+      </ol></nav>
+      <h1 class="rise">Custom bottles</h1>
+      <p class="lead rise">Steel, insulated and kids' bottles with a name, a photo or your logo. Engraved to last, or printed in full colour.</p>
+      <p class="facts-line rise"><span><b>16</b> products</span><span>Engraved or printed</span><span>For companies and individuals</span></p>
+    </div>
+  </section>
+
+  <section class="band list" aria-labelledby="list-h">
+    <div class="wrap">
+      <h2 id="list-h" class="visually-hidden">Bottles</h2>
+      <div class="filters" data-filters="#bottles" data-empty="#none">
+        <div class="chip-group">
+          <span id="f-for">For</span>
+          <div class="chips" data-group="for" role="group" aria-labelledby="f-for">
+            <button class="chip" type="button" aria-pressed="true" data-value="">All</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="company">Companies</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="personal">Individuals</button>
+          </div>
+        </div>
+        <div class="chip-group">
+          <span id="f-finish">Finish</span>
+          <div class="chips" data-group="finish" role="group" aria-labelledby="f-finish">
+            <button class="chip" type="button" aria-pressed="true" data-value="">Any</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="engraved">Engraved</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="printed">Printed</button>
+          </div>
+        </div>
+        <p class="result-count" data-count data-one="product" data-many="products" aria-live="polite">16 products</p>
+      </div>
+
+      <ul class="cards" id="bottles">
+        <li class="card" data-tags="company personal engraved">
+          <a class="card-photo badge-page" href="../product/index.html" tabindex="-1" aria-hidden="true"><img src="assets/images/products/bottle-02.webp" width="1192" height="1200" alt="Three steel bottles in black, blue and grey, each engraved with a different name in script"></a>
+          <div class="card-body">
+            <h3><a href="../product/index.html">Name-engraved steel bottle</a></h3>
+            <p>Laser engraved, 750 ml</p>
+            <ul class="tags"><li>Companies</li><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Name-engraved%20steel%20bottle">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="company personal engraved">
+          <div class="card-photo"><img src="assets/images/products/bottle-21.webp" width="1200" height="900" alt="Black and white insulated flasks, each engraved with a name"></div>
+          <div class="card-body">
+            <h3>Insulated flask with name</h3>
+            <p>Engraved, keeps drinks hot or cold</p>
+            <ul class="tags"><li>Companies</li><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Insulated%20flask%20with%20name">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="company personal engraved">
+          <div class="card-photo"><img src="assets/images/products/bottle-01.webp" width="900" height="1200" alt="Black flask with a temperature display in its lid, lying among petals"></div>
+          <div class="card-body">
+            <h3>Temperature display flask</h3>
+            <p>Engraved, shows the temperature on the lid</p>
+            <ul class="tags"><li>Companies</li><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Temperature%20display%20flask">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="company engraved">
+          <div class="card-photo"><img src="assets/images/products/bottle-07.webp" width="900" height="1200" alt="Gift boxes, each holding a flask and three small cups"></div>
+          <div class="card-body">
+            <h3>Flask and cup gift set</h3>
+            <p>Engraved flask with three cups, boxed</p>
+            <ul class="tags"><li>Companies</li></ul>
+            <a class="more" href="../quote/index.html?product=Flask%20and%20cup%20gift%20set">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="company engraved">
+          <div class="card-photo"><img src="assets/images/products/bottle-12.webp" width="1080" height="1080" alt="Two plain stainless steel bottles on white" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Classic steel bottle</h3>
+            <p>Logo engraved, 1 litre</p>
+            <ul class="tags"><li>Companies</li></ul>
+            <a class="more" href="../quote/index.html?product=Classic%20steel%20bottle">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="personal engraved">
+          <div class="card-photo"><img src="assets/images/products/bottle-32.webp" width="900" height="1200" alt="Copper bottles, shown from the front and the side" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Copper bottle</h3>
+            <p>Name engraved on copper</p>
+            <ul class="tags"><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Copper%20bottle">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="company engraved">
+          <div class="card-photo"><img src="assets/images/products/bottle-15.webp" width="1080" height="1080" alt="Matte black sports bottle with a carry handle" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Sports bottle with handle</h3>
+            <p>Logo engraved, matte finish</p>
+            <ul class="tags"><li>Companies</li></ul>
+            <a class="more" href="../quote/index.html?product=Sports%20bottle%20with%20handle">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="personal engraved">
+          <div class="card-photo"><img src="assets/images/products/bottle-31.webp" width="1007" height="1200" alt="Blue matte bottle engraved with a name in script, beside a green bottle" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Matte bottle with script name</h3>
+            <p>Engraved name in a script font</p>
+            <ul class="tags"><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Matte%20bottle%20with%20script%20name">Get a quote</a>
+          </div>
+        </li>
+
+        <li class="team dark">
+          <div>
+            <h3>Ordering for a team?</h3>
+            <p>Your logo on every bottle, a different name on each if you like, and packing for each person.</p>
+          </div>
+          <a class="btn btn-ivory" href="../corporate/index.html">See corporate gifting</a>
+        </li>
+
+        <li class="card" data-tags="company engraved">
+          <div class="card-photo"><img src="assets/images/products/bottle-40.webp" width="1200" height="900" alt="Small steel flasks in pink, black, silver, green and red" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Mini flask set</h3>
+            <p>Small flasks, engraved with initials</p>
+            <ul class="tags"><li>Companies</li></ul>
+            <a class="more" href="../quote/index.html?product=Mini%20flask%20set">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="company personal printed">
+          <div class="card-photo"><img src="assets/images/products/bottle-34.webp" width="1200" height="998" alt="Five tumblers with handles and straw lids in black, pink, cream, sage and blue" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Tumbler with handle</h3>
+            <p>Name printed, straw lid</p>
+            <ul class="tags"><li>Companies</li><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Tumbler%20with%20handle">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="company personal printed">
+          <div class="card-photo"><img src="assets/images/products/bottle-28.webp" width="1200" height="857" alt="Travel tumblers in purple, blue and green gradients with black lids" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Gradient travel tumbler</h3>
+            <p>Logo or name printed</p>
+            <ul class="tags"><li>Companies</li><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Gradient%20travel%20tumbler">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="personal printed">
+          <div class="card-photo"><img src="assets/images/products/bottle-22.webp" width="1080" height="1080" alt="Pink and blue gradient bottle printed with a name, held up in a street" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Gradient bottle with name</h3>
+            <p>Name printed in full colour</p>
+            <ul class="tags"><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Gradient%20bottle%20with%20name">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="personal printed">
+          <div class="card-photo"><img src="assets/images/products/bottle-30.webp" width="1200" height="960" alt="A black tumbler, and a sipper printed in full colour with a name" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Full-colour printed sipper</h3>
+            <p>Your photo or design, all the way round</p>
+            <ul class="tags"><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Full-colour%20printed%20sipper">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="company personal printed">
+          <div class="card-photo"><img src="assets/images/products/bottle-14.webp" width="753" height="1200" alt="Glass bottle with a wooden lid and a jute sleeve" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Glass bottle with jute sleeve</h3>
+            <p>Name printed on the sleeve</p>
+            <ul class="tags"><li>Companies</li><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Glass%20bottle%20with%20jute%20sleeve">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="personal printed">
+          <div class="card-photo"><img src="assets/images/products/bottle-17.webp" width="1200" height="900" alt="Kids' sippers shaped like cartoon animals in several colours" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Kids' animal sipper</h3>
+            <p>Child's name printed</p>
+            <ul class="tags"><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Kids'%20animal%20sipper">Get a quote</a>
+          </div>
+        </li>
+        <li class="card" data-tags="personal printed">
+          <div class="card-photo"><img src="assets/images/products/bottle-19.webp" width="1200" height="900" alt="Kids' sipper shaped like a bus, beside its box" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Bus sipper for kids</h3>
+            <p>Child's name printed</p>
+            <ul class="tags"><li>Individuals</li></ul>
+            <a class="more" href="../quote/index.html?product=Bus%20sipper%20for%20kids">Get a quote</a>
+          </div>
+        </li>
+      </ul>
+      <div class="empty" id="none" hidden>
+        <p>No bottles match both choices.</p>
+        <button class="btn btn-outline" type="button">Show all bottles</button>
+      </div>
+      <p class="note list-note">Design note: one template serves all 28 categories, and this example shows Bottles. In this design only the first product opens a product page. Product names and details are samples, and product photos are temporary placeholders.</p>
+    </div>
+  </section>
+
+  <section class="band work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="work-h">More finished bottles</h2>
+        <p>Names, logos and photos on bottles of every kind. Tap a photo to see it larger.</p>
+      </div>
+      <ul class="wall">
+        <li><button type="button" data-full="assets/images/products/bottle-04.webp"><img src="assets/images/products/bottle-04.webp" width="1200" height="1200" alt="Black bottle engraved with a name in script" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-09.webp"><img src="assets/images/products/bottle-09.webp" width="900" height="1200" alt="Three metallic bottles in brown, black and silver" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-16.webp"><img src="assets/images/products/bottle-16.webp" width="1200" height="738" alt="Pastel tumblers with straws on grass, with lemons" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-03.webp"><img src="assets/images/products/bottle-03.webp" width="1170" height="1156" alt="Green and black steel bottles with carry loops" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-37.webp"><img src="assets/images/products/bottle-37.webp" width="1200" height="938" alt="Black hip flask printed with a slogan and a name" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-10.webp"><img src="assets/images/products/bottle-10.webp" width="780" height="1040" alt="Red, black and blue sports bottles, one engraved with a name" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-20.webp"><img src="assets/images/products/bottle-20.webp" width="1200" height="900" alt="Lilac and blue gradient bottle with lime slices" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-25.webp"><img src="assets/images/products/bottle-25.webp" width="998" height="1200" alt="White and black sports bottles with handle lids" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-08.webp"><img src="assets/images/products/bottle-08.webp" width="1200" height="900" alt="Black bottle printed with a company logo, hanging from a branch" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-11.webp"><img src="assets/images/products/bottle-11.webp" width="1055" height="1200" alt="Tumblers with handles in grey, purple, black and white on a table" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-24.webp"><img src="assets/images/products/bottle-24.webp" width="799" height="1200" alt="Pink bottle printed with a name" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-05.webp"><img src="assets/images/products/bottle-05.webp" width="1200" height="675" alt="Blue, red, black and white steel bottles on a table" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-27.webp"><img src="assets/images/products/bottle-27.webp" width="1200" height="1200" alt="Kids' sippers shaped like bears" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-13.webp"><img src="assets/images/products/bottle-13.webp" width="632" height="458" alt="Black steel bottles shown with their lids and loops" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-29.webp"><img src="assets/images/products/bottle-29.webp" width="1200" height="900" alt="Tumblers in pink, blue, orange and navy outdoors" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-33.webp"><img src="assets/images/products/bottle-33.webp" width="1200" height="960" alt="A silver bottle and a red bottle side by side" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-18.webp"><img src="assets/images/products/bottle-18.webp" width="1200" height="800" alt="Pink and blue gradient tumbler outdoors" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-35.webp"><img src="assets/images/products/bottle-35.webp" width="1200" height="800" alt="Pastel bottles in peach, pink, blue and green" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-36.webp"><img src="assets/images/products/bottle-36.webp" width="1200" height="960" alt="A green bottle, and a white sipper with an orange lid" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-42.webp"><img src="assets/images/products/bottle-42.webp" width="1200" height="960" alt="A black bottle, and a sipper printed with a photo" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-38.webp"><img src="assets/images/products/bottle-38.webp" width="1200" height="960" alt="A light blue flask and a silver bottle" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-39.webp"><img src="assets/images/products/bottle-39.webp" width="1200" height="600" alt="Tumblers with handles in many colours" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-41.webp"><img src="assets/images/products/bottle-41.webp" width="1200" height="700" alt="Tumblers with handles and straws in pastel colours" loading="lazy"></button></li>
+        <li><button type="button" data-full="assets/images/products/bottle-43.webp"><img src="assets/images/products/bottle-43.webp" width="1200" height="800" alt="Navy, white, black and red flasks" loading="lazy"></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band ask" aria-labelledby="ask-h">
+    <div class="wrap ask-grid">
+      <div class="ask-side">
+        <h2 id="ask-h">Questions about bottles</h2>
+        <p>Can't find the answer? Ask us on WhatsApp and send a photo of what you have in mind.</p>
+        <button class="btn btn-dark" type="button" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</button>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Is there a minimum order?</summary>
+          <div><p>[Minimum order quantity, to confirm.] Single bottles with a name may be possible for personal gifts. Company orders with a logo usually start from a set quantity.</p></div>
+        </details>
+        <details>
+          <summary>Can every bottle have a different name?</summary>
+          <div><p>[To confirm.] For company orders, each bottle can carry your logo and the name of the person it is for. Send us the list of names with your order.</p></div>
+        </details>
+        <details>
+          <summary>Should I choose engraving or printing?</summary>
+          <div><p>Engraving is cut into the surface, so it lasts and does not peel. It shows in one tone. Printing gives full colour, for photos and colourful logos.</p></div>
+        </details>
+        <details>
+          <summary>Will I see the design before you make it?</summary>
+          <div><p>[To confirm.] We send a preview of your name or logo on the bottle, and start once you approve it.</p></div>
+        </details>
+        <details>
+          <summary>How long does it take?</summary>
+          <div><p>[Delivery time, to confirm.] Larger company orders take longer. Tell us your date when you ask for a quote.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band enquire" aria-labelledby="enq-h">
+    <div class="wrap">
+      <div class="enquire-panel dark">
+        <div>
+          <h2 id="enq-h">Not sure which bottle to choose?</h2>
+          <p>Tell us the occasion, the quantity and the date. We will suggest bottles and finishes, and send a quote.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-ivory" href="../quote/index.html?product=Bottles">Get a quote</a>
+          <button class="btn btn-line" type="button" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="lightbox" aria-label="Photo">
+    <img alt="">
+    <p></p>
+    <form method="dialog"><button type="submit" aria-label="Close photo">&times;</button></form>
+  </dialog>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-lead">
+        <img class="foot-logo" src="assets/images/logo-on-petrol.svg" width="522" height="96" alt="The Gifting Ground">
+        <p>Customised gifts for companies and for the people you love.</p>
+        <button class="btn btn-line" type="button" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</button>
+      </div>
+      <nav aria-labelledby="foot-gifts">
+        <h2 id="foot-gifts">Gifts</h2>
+        <a href="../corporate/index.html">Corporate gifting</a>
+        <a href="../home/index.html#personal">Personal gifts</a>
+        <a href="../home/index.html#categories">Categories</a>
+      </nav>
+      <nav aria-labelledby="foot-order">
+        <h2 id="foot-order">Ordering</h2>
+        <a href="../home/index.html#methods">Finishes</a>
+        <a href="../home/index.html#how">How it works</a>
+        <a href="../quote/index.html">Get a quote</a>
+        <a href="../about/index.html">About us</a>
+      </nav>
+      <address>
+        <h2>Contact</h2>
+        <span>[Phone number]</span>
+        <span>[Email address]</span>
+        <span>[Address]</span>
+      </address>
+    </div>
+    <div class="foot-end">
+      <span>© 2026 The Gifting Ground</span>
+      <span>[Social media links]</span>
+      <a href="#main">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<button class="wa-float away" type="button" data-wa aria-label="Ask on WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg></button>
+<p class="toast" role="status" hidden></p>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

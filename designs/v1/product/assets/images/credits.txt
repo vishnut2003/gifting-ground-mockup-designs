@@ -1,0 +1,47 @@
+PHOTO CREDITS
+
+PRODUCT PHOTOS (folder: products/)
+Source: thecustomizers.in, the reference site. Downloaded on 22 Dec 2026 at the user's request.
+Not licensed. Temporary placeholders for layout only. Before anything is published, brand and customer
+names are to be removed from them, or they are to be replaced with the client's own photos.
+Photos showing copyrighted characters were left out.
+
+products/bottle-01.webp
+  https://www.thecustomizers.in/custom-bottle, photo 1 on the page, Wix media 28f855_ee205c9aa1434ee08df9f603d485c86d~mv2.jpeg
+products/bottle-02.webp
+  https://www.thecustomizers.in/custom-bottle, photo 2 on the page, Wix media 28f855_6d3d786aa8514c87b1b63715f008ccd5~mv2.jpeg
+products/bottle-03.webp
+  https://www.thecustomizers.in/custom-bottle, photo 3 on the page, Wix media 28f855_6ebeb98404344baab02049ace95c2ecd~mv2.jpeg
+products/bottle-04.webp
+  https://www.thecustomizers.in/custom-bottle, photo 4 on the page, Wix media 28f855_8924505b2f0d49c1946f9ddc79012c70~mv2.png
+products/bottle-07.webp
+  https://www.thecustomizers.in/custom-bottle, photo 7 on the page, Wix media 28f855_e84fdf0b57284c61aa85d9347de7ca15~mv2.jpeg
+products/bottle-08.webp
+  https://www.thecustomizers.in/custom-bottle, photo 8 on the page, Wix media 28f855_8ad772779968443897e618956e9fb927~mv2.png
+products/bottle-09.webp
+  https://www.thecustomizers.in/custom-bottle, photo 9 on the page, Wix media 28f855_d8b64cdbc3074d5880d37511fc574519~mv2.jpeg
+products/bottle-10.webp
+  https://www.thecustomizers.in/custom-bottle, photo 10 on the page, Wix media 28f855_5c6e0f68ac884660a593ca631d54b709~mv2.jpg
+products/bottle-21.webp
+  https://www.thecustomizers.in/custom-bottle, photo 21 on the page, Wix media 28f855_b36833a53a464880a861c9ad26313858~mv2.png
+products/bottle-22.webp
+  https://www.thecustomizers.in/custom-bottle, photo 22 on the page, Wix media 28f855_2e5b160250a448888a28edce9b3c429c~mv2.jpg
+products/bottle-24.webp
+  https://www.thecustomizers.in/custom-bottle, photo 24 on the page, Wix media 28f855_26a49ff287e548b4a85b2bd057dc23a4~mv2.png
+products/bottle-31.webp
+  https://www.thecustomizers.in/custom-bottle, photo 31 on the page, Wix media 28f855_c0c61aaf413343acb891a2cc0629b36f~mv2.jpeg
+products/bottle-32.webp
+  https://www.thecustomizers.in/custom-bottle, photo 32 on the page, Wix media 28f855_6f01dbb36f8d4172b9c9c1b68d0b0e30~mv2.jpeg
+products/bottle-34.webp
+  https://www.thecustomizers.in/custom-bottle, photo 34 on the page, Wix media 28f855_df02531c3d0246568cddb0cfb3454382~mv2.png
+products/bottle-36.webp
+  https://www.thecustomizers.in/custom-bottle, photo 36 on the page, Wix media 28f855_2a2f4a1e56454be995951157a5c211e7~mv2.jpeg
+products/bottle-38.webp
+  https://www.thecustomizers.in/custom-bottle, photo 38 on the page, Wix media 28f855_25d6ea20f82842178dda03768739b435~mv2.jpeg
+
+SHARED WITH THE HOME PAGE
+get-a-quote.webp (used in the phone menu)
+  AI-generated image, supplied for this project on 21 Dec 2026. Tool and licence: [to be confirmed]
+  It does not show real Gifting Ground products. Replace it with the client's own photo on the live site.
+logo.svg, logo-on-petrol.svg, favicon.svg
+  Drawn for this project. Not yet approved by the client.

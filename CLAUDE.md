@@ -50,12 +50,14 @@ Statuses: Not started → Draft → Sent to client → Changes requested → App
 | # | Page | Purpose | Status |
 |---|---|---|---|
 | 1 | Home | Explain the offer, split companies and individuals, show categories and proof | Approved (v1) |
-| 2 | Category listing | Browse one category; one template serves all categories | Not started |
-| 3 | Product detail | Photos, customisation options, enquire on WhatsApp | Not started |
-| 4 | Corporate gifting | Landing page for companies: combos, process, bulk enquiry | Not started |
-| 5 | Enquiry / get a quote | Product, quantity, logo or photo upload, date needed | Not started |
-| 6 | About | Story, workshop, customisation methods | Not started |
-| 7 | Contact | WhatsApp, phone, map, hours | Not started |
+| 2 | Category listing | Browse one category; one template serves all categories. Example: custom bottles | Draft |
+| 3 | Product detail | Photos, customisation options, enquire on WhatsApp. Example: name-engraved steel bottle | Draft |
+| 4 | Corporate gifting | Landing page for companies: combos, process, bulk enquiry | Draft |
+| 5 | Enquiry / get a quote | Product, quantity, logo or photo upload, date needed | Draft |
+| 6 | About | Story, workshop, customisation methods | Draft |
+| 7 | Contact | WhatsApp, phone, map, hours | Draft |
+
+Pages 2 to 7 are in `designs/v1/{category,product,corporate,quote,about,contact}/`.
 
 Home is approved. Its header, footer, colours, type and components are the standard for every other page.
 
@@ -70,7 +72,9 @@ Home is approved. Its header, footer, colours, type and components are the stand
 
 ## Content rules
 
-- Never use The Customizers' name, logo, photos, text, contact details, client logos or statistics in Gifting Ground designs.
+- Never use The Customizers' name, logo, text, contact details, client logos or statistics in Gifting Ground designs.
+- **Exception for product photos (the user's decision, 22 Dec 2026):** product photos on the v1 pages come from the reference site as temporary placeholders. Each page's `credits.txt` lists their source. The user will remove brand and customer names from them; otherwise they must be replaced before anything is published. Leave out photos with copyrighted characters. Design notes on the pages say "temporary placeholders" and never name the reference site.
+- Photos that are not of products use free stock photos (Unsplash), credited in `credits.txt`.
 - Do not invent facts about Gifting Ground. Mark unknown content clearly, e.g. `[Phone number]`, `[Client logo]`, `[Google rating]`.
 - Sample prices, reviews and product names are fine only when labelled as samples.
 - Avoid copyrighted characters and brands in sample products. The reference site uses some.
@@ -89,6 +93,8 @@ Default until the user says otherwise: static HTML and CSS with no build step, s
 - Pages must work when `index.html` is opened by double-click, so no external SVG `<use>` files and no JavaScript modules
 - Record the source and licence of every photo in `assets/images/credits.txt`
 - Check each page in a browser at both widths before calling it ready
+- Shared parts (tokens, header, footer, buttons, form fields, product card, page head band) are copied into every page's CSS and JS. A change to one belongs in every page of the version.
+- `temp/build/` (git-ignored, on this machine only) holds the sources the v1 inner pages were assembled from (`python temp/build/build.py`). The files in `designs/` are what counts; if you edit them directly, the sources in `temp/build/` go out of date.
 - Do not change an approved page without the user's agreement
 - Record client feedback and decisions in the log below
 
@@ -148,3 +154,9 @@ The client approved v1. Use it for every page.
 | 21 Dec 2026 | All | The full business name is **The Gifting Ground**. In the logo, "The" is set small above the name. The copyright line and browser tab title use the full name too. |
 | 21 Dec 2026 | Home v1 | Logo added to the header, phone menu, footer and browser tab after approval, at our request. Header spacing is slightly tighter on small laptops to make room. Show the client this update. |
 | 21 Dec 2026 | Home v1 | "Get a quote" button removed from the phone header, at our request. Phones show the logo and menu icon only; the button stays in the phone menu, and in the header on tablet and desktop. |
+| 22 Dec 2026 | All | Pages 2 to 7 designed as v1 drafts. Category and product are templates, shown with custom bottles and a name-engraved steel bottle. |
+| 22 Dec 2026 | All | Product photos on the new pages come from the reference site, at the user's request, as temporary placeholders. The user will remove brand and customer names later. Photos with copyrighted characters were left out. Other photos are free Unsplash stock. |
+| 22 Dec 2026 | All | Inner pages open with a petrol band (breadcrumb, heading, intro), with the header transparent over it as on Home. The product page starts with a white header instead, so the photos come first. |
+| 22 Dec 2026 | Product | Main action is "Enquire on WhatsApp", which builds the message from the chosen options; "Get a quote" carries them into the quote form. On phones both stay in a bar at the bottom once the page's own buttons scroll away. No prices. |
+| 22 Dec 2026 | Corporate | Occasion links, set links and "Build your own set" fill in the bulk quote form on the same page. No client logos or rating, following the 21 Dec decision. |
+| 22 Dec 2026 | Home v1 | After approval, with the user's agreement: links now open the new pages (Corporate gifting, Contact, "See corporate sets", Bottles), and the footer gains "About us". Nothing else changed. Show the client this update. |
