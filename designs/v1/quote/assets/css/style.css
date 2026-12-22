@@ -155,6 +155,12 @@ a.card-photo:hover img { scale: 1.04; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .tags li { padding: 3px 8px; border-radius: 3px; background: var(--mist); color: var(--petrol); font-size: 13px; font-weight: 600; line-height: 1.4; }
 .card .more { margin-top: auto; padding-top: 4px; font-size: 16px; }
+/* Card actions: a quote and a WhatsApp chat about this product, side by side */
+.card-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; margin-top: auto; padding-top: 4px; }
+.card-acts .more { margin-top: 0; padding-top: 0; }
+.more-wa { gap: 7px; color: var(--petrol); }
+.more-wa .ico { width: 20px; height: 20px; color: #1a9e4f; }
+.more-wa:hover { color: var(--copper); }
 .badge-page { position: relative; }
 .badge-page::after { content: "Opens a product page"; position: absolute; left: 10px; top: 10px; padding: 4px 9px; border-radius: 3px; background: var(--petrol-deep); color: var(--white); font-size: 13px; font-weight: 600; }
 
@@ -226,18 +232,17 @@ footer::before { content: ""; position: absolute; z-index: -1; inset: 0; backgro
 .foot-lead p { max-width: 15em; color: var(--white); font: 400 clamp(25px, 2.3vw, 32px)/1.28 var(--head); text-wrap: balance; }
 .foot h2 { margin-bottom: 10px; color: var(--foil); font-size: 21px; }
 .foot nav, address { display: grid; align-content: start; justify-items: start; }
-.foot nav a, address span { display: flex; align-items: center; min-height: 42px; text-decoration: none; }
-.foot nav a:hover, .foot-end a:hover { color: var(--foil); text-decoration: underline; text-underline-offset: 6px; }
+.foot nav a, address :is(span, a) { display: flex; align-items: center; min-height: 42px; text-decoration: none; }
+.foot nav a:hover, address a:hover, .foot-end a:hover { color: var(--foil); text-decoration: underline; text-underline-offset: 6px; }
 address { font-style: normal; }
 .foot-end { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 32px; margin-top: clamp(40px, 7vh, 72px); padding-block: 14px 22px; border-top: 1px solid rgb(230 171 134 / .34); color: #b9cccb; font-size: 16px; }
 .foot-end a { display: inline-flex; align-items: center; min-height: 44px; color: var(--white); text-decoration: none; }
 
-/* WhatsApp button and message */
+/* WhatsApp button */
 .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 25; display: grid; place-items: center; width: 60px; height: 60px; border: 0; border-radius: 50%; background: #25d366; color: #05270f; cursor: pointer; box-shadow: 0 4px 14px rgb(5 30 30 / .32); transition: opacity .18s, visibility .18s; }
 .wa-float .ico { width: 34px; height: 34px; }
 .wa-float:hover { background: #45e07f; }
 .wa-float.away { visibility: hidden; opacity: 0; }
-.toast { position: fixed; left: 50%; bottom: 96px; translate: -50% 0; z-index: 26; width: max-content; max-width: min(560px, 100% - 36px); padding: 14px 20px; border-radius: 4px; background: var(--ink); color: var(--white); font-size: 16px; }
 
 @media (max-width: 1140px) {
   .top-row { gap: 20px; }
@@ -259,7 +264,6 @@ address { font-style: normal; }
   /* menu: a full screen behind the header row */
   .menu-open { overflow: hidden; }
   .menu-open :is(.top-cta, .wa-float, .buybar) { opacity: 0; visibility: hidden; }
-  .menu-open .toast { bottom: 18px; }
   .top nav { position: fixed; z-index: -1; inset: 0; flex-direction: column; gap: 0; margin: 0; overflow-y: auto; overscroll-behavior: contain; padding: calc(var(--top-h) + clamp(10px, 2.4vh, 26px)) var(--gutter) 0; background: linear-gradient(235deg, rgb(9 43 48 / .25), var(--petrol-deep) 52%), var(--lattice-foil) right -20px top -20px, var(--petrol-deep); opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; }
   .top nav.open { opacity: 1; visibility: visible; }
   .top nav > a { flex: none; justify-content: space-between; min-height: 48px; padding: clamp(10px, 1.75vh, 18px) 0; border-bottom: 1px solid rgb(230 171 134 / .28); color: var(--white); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='14'%3E%3Cpath d='M1 7h19M14.5 1.5 20 7l-5.5 5.5' fill='none' stroke='%23e6ab86' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 2px center; font: 400 clamp(25px, 3.7vh, 32px)/1.2 var(--head); }
@@ -318,6 +322,11 @@ address { font-style: normal; }
   .card p { font-size: 14px; }
   .tags li { font-size: 12px; padding: 2px 6px; }
   .card .more { font-size: 15px; }
+  /* phones: the WhatsApp link shrinks to its icon so both actions fit on one line */
+  .card-acts { gap: 0 10px; }
+  .more-wa { justify-content: center; width: 44px; border-radius: 50%; background: var(--mist); }
+  .more-wa span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .more-wa .ico { width: 22px; height: 22px; }
   .badge-page::after { left: 6px; top: 6px; font-size: 12px; padding: 3px 7px; }
   .wall { columns: 2; column-gap: 8px; }
   .wall li { margin-bottom: 8px; }
@@ -338,7 +347,7 @@ address { font-style: normal; }
 }
 
 
-/* Page: enquiry / get a quote. The form in four short steps, with what happens next beside it. */
+/* Page: enquiry / get a quote. The form in four short steps, with ways to talk to us beside it. */
 
 .qpage { padding-top: clamp(32px, 5vh, 56px); }
 .qp-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4.2fr); align-items: start; gap: clamp(28px, 4.4vw, 72px); }
@@ -384,20 +393,18 @@ address { font-style: normal; }
 .qp-done dt { color: var(--muted); }
 .qp-done dd { font-weight: 600; }
 
-/* What happens next */
+/* Prefer to talk? */
 .qp-side { position: sticky; top: calc(var(--top-h) + 24px); isolation: isolate; overflow: clip; padding: clamp(26px, 2.8vw, 42px); border-radius: 6px; background: var(--petrol-deep); color: var(--white); }
 .qp-side::before { content: ""; position: absolute; z-index: -1; inset: 0; background: var(--lattice-foil) right -20px bottom -20px; -webkit-mask-image: linear-gradient(315deg, #000, transparent 50%); mask-image: linear-gradient(315deg, #000, transparent 50%); }
 .qp-side h2 { font-size: clamp(26px, 2.4vw, 34px); }
-.next { counter-reset: n; margin-top: 20px; }
-.next li { counter-increment: n; display: grid; grid-template-columns: 44px minmax(0, 1fr); padding-block: 14px; border-top: 1px solid rgb(230 171 134 / .34); color: #c9dad9; }
-.next li::before { content: counter(n); grid-row: span 2; color: var(--foil); font: 400 30px/1 var(--head); }
-.next b { display: block; color: var(--white); font-weight: 600; }
-.qp-talk { display: grid; justify-items: start; gap: 14px; margin-top: 26px; padding-top: 24px; border-top: 1px solid rgb(230 171 134 / .34); }
-.qp-talk h3 { font-size: 22px; }
+.qp-reply { margin-top: 14px; color: #c9dad9; }
+.qp-talk { display: grid; justify-items: start; gap: 14px; margin-top: 24px; }
 .qp-talk dl { display: grid; gap: 6px; margin: 4px 0 0; }
 .qp-talk dl div { display: flex; gap: 12px; }
 .qp-talk dt { min-width: 4em; color: #b9cccb; }
 .qp-talk dd { margin: 0; font-weight: 600; }
+.qp-talk dd a { text-decoration-color: rgb(230 171 134 / .5); text-underline-offset: 4px; }
+.qp-talk dd a:hover { color: var(--foil); }
 
 @media (max-width: 860px) {
   .qp-grid { grid-template-columns: minmax(0, 1fr); }

@@ -1,5 +1,5 @@
 {
-// Shared parts: copied from the approved home page (design v1). Nothing on these pages sends data anywhere.
+// Shared parts: copied from the approved home page (design v1). The forms send nothing; WhatsApp, phone and email links open for real.
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => root.querySelectorAll(s);
 
@@ -34,19 +34,7 @@ document.addEventListener("keydown", (e) => {
 });
 matchMedia("(min-width: 1081px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
 
-// WhatsApp, phone and map buttons show what will happen on the real site
-const toast = $(".toast");
-let toastTimer;
-const showToast = (text, ms = 5000) => {
-  toast.textContent = text;
-  toast.hidden = false;
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => { toast.hidden = true; }, ms);
-};
-$$("[data-wa], [data-preview]").forEach((b) => b.addEventListener("click", () => {
-  const text = b.dataset.preview || "Design preview: this will open a WhatsApp chat with [WhatsApp number].";
-  showToast(text, text.length > 120 ? 9000 : 5000);
-}));
+// WhatsApp, phone and email are plain links (wa.me, tel: and mailto:), so they need no script.
 
 // The floating WhatsApp button steps aside while one of the page's own WhatsApp buttons is on screen
 const float = $(".wa-float");
@@ -238,7 +226,6 @@ setupForm(qForm, () => {
     ["Notes", f.notes.value.trim()],
     ["Needed by", f.date.value ? new Date(f.date.value + "T00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }) : ""],
     ["Delivery to", f.city.value.trim()],
-    ["Budget per piece", f.budget.value],
     ["Phone", f.phone.value.trim() + (f.whatsapp.checked ? " (reply on WhatsApp)" : "")],
     ["Email", f.email.value.trim()],
   ].filter(([, v]) => v);

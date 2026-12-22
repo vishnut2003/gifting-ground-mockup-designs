@@ -1,15 +1,8 @@
 PHOTO CREDITS
 
-STOCK PHOTOS
-Free stock photos from Unsplash, under the Unsplash License (https://unsplash.com/license).
-Resized and converted to WebP. They are not photos of Gifting Ground; replace them with the client's own where possible.
-
-contact-shop.webp
-  Photo by Max Firsov on Unsplash: https://unsplash.com/photos/8eRX42tnb7U
-
 SHARED WITH THE HOME PAGE
 get-a-quote.webp (used in the phone menu)
   AI-generated image, supplied for this project on 21 Dec 2026. Tool and licence: [to be confirmed]
   It does not show real Gifting Ground products. Replace it with the client's own photo on the live site.
 logo.svg, logo-on-petrol.svg, favicon.svg
-  Drawn for this project. Not yet approved by the client.
+  Drawn for this project. Approved by the client on 22 Dec 2026.

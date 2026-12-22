@@ -93,31 +93,9 @@ products/sleek-combo-22.webp
 products/trophy-30.webp
   https://www.thecustomizers.in/trophy, photo 30 on the page, Wix media 28f855_359bf5ddef864f28a7e17f6f401ab1a5~mv2.jpeg
 
-STOCK PHOTOS
-Free stock photos from Unsplash, under the Unsplash License (https://unsplash.com/license).
-Resized and converted to WebP. They are not photos of Gifting Ground; replace them with the client's own where possible.
-
-occasion-anniversary.webp
-  Photo by Skytech Aviation on Unsplash: https://unsplash.com/photos/tar0sc-SIRY
-
-occasion-diwali.webp
-  Photo by Udayaditya Barua on Unsplash: https://unsplash.com/photos/xisPXJqwQkA
-
-occasion-events.webp
-  Photo by Stem List on Unsplash: https://unsplash.com/photos/EVgsAbL51Rk
-
-occasion-thank-you.webp
-  Photo by Towfiqu barbhuiya on Unsplash: https://unsplash.com/photos/36qMj6lrbk0
-
-occasion-welcome.webp
-  Photo by Smartworks Coworking on Unsplash: https://unsplash.com/photos/Uz8THWPXwhI
-
-process-packing.webp
-  Photo by Bench Accounting on Unsplash: https://unsplash.com/photos/MGaFENpDCsw
-
 SHARED WITH THE HOME PAGE
 get-a-quote.webp (used in the phone menu and the quote panel)
   AI-generated image, supplied for this project on 21 Dec 2026. Tool and licence: [to be confirmed]
   It does not show real Gifting Ground products. Replace it with the client's own photo on the live site.
 logo.svg, logo-on-petrol.svg, favicon.svg
-  Drawn for this project. Not yet approved by the client.
+  Drawn for this project. Approved by the client on 22 Dec 2026.

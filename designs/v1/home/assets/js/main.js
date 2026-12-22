@@ -1,4 +1,4 @@
-// Gifting Ground, home page design v1. Nothing on this page sends data anywhere.
+// The Gifting Ground, home page design v1. The quote form sends nothing; WhatsApp, phone and email links open for real.
 {
   const $ = (s) => document.querySelector(s);
   const $$ = (s) => document.querySelectorAll(s);
@@ -33,15 +33,7 @@
   });
   matchMedia("(min-width: 1081px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
 
-  // WhatsApp buttons show what will happen on the real site
-  const toast = $(".toast");
-  let timer;
-  $$("[data-wa]").forEach((b) => b.addEventListener("click", () => {
-    toast.textContent = "Design preview: this will open a WhatsApp chat with [WhatsApp number].";
-    toast.hidden = false;
-    clearTimeout(timer);
-    timer = setTimeout(() => { toast.hidden = true; }, 5000);
-  }));
+  // WhatsApp, phone and email are plain links (wa.me, tel: and mailto:), so they need no script.
 
   // The floating WhatsApp button steps aside while one of the page's own WhatsApp buttons is on screen
   const float = $(".wa-float");

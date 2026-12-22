@@ -9,21 +9,12 @@ hero-gift-box.webp
 
 for-your-company.webp
 for-someone-special.webp
-set-desk.webp
-set-welcome.webp
-set-coffee.webp
-set-slim.webp
 group-corporate.webp
 group-office.webp
 group-drinkware.webp
 group-clothing.webp
 group-home.webp
 group-kids.webp
-finish-printed.webp
-finish-uv-dtf.webp
-finish-engraved.webp
-finish-wood-led.webp
-enquiry-to-delivery.webp
 get-a-quote.webp (edges faded into the panel colour for the page layout)
   AI-generated images, supplied for this project on 21 Dec 2026. The people, names and emblem are samples.
   Tool and licence: [to be confirmed]

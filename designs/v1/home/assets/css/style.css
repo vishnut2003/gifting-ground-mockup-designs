@@ -1,4 +1,4 @@
-/* Gifting Ground, home page design v1: company-led, premium */
+/* The Gifting Ground, home page design v1: premium, for companies and individuals alike */
 
 @font-face { font-family: "Marcellus"; src: url("../fonts/Marcellus-400-latin.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Hanken Grotesk"; src: url("../fonts/HankenGrotesk-400_700-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
@@ -42,7 +42,7 @@ a { color: inherit; }
 .note { color: var(--muted); font-size: 14px; }
 
 :focus-visible, input:focus-within { outline: 3px solid var(--copper); outline-offset: 3px; border-radius: 2px; }
-.hero :focus-visible, footer :focus-visible, .methods :focus-visible { outline-color: var(--foil); }
+.hero :focus-visible, footer :focus-visible { outline-color: var(--foil); }
 
 .skip { position: absolute; left: 12px; top: -80px; z-index: 30; background: var(--white); padding: 12px 18px; }
 .skip:focus { top: 12px; }
@@ -170,19 +170,8 @@ a { color: inherit; }
   .uses li { display: grid; align-content: start; gap: 3px; padding-block: 13px; white-space: normal; }
 }
 
-.more, .set a { display: inline-flex; align-items: center; min-height: 44px; color: var(--copper); font-weight: 600; text-underline-offset: 6px; text-decoration-thickness: 1.5px; }
-.more:hover, .set a:hover { color: var(--petrol); }
-
-/* Gift sets */
-.sets { background: var(--mist); padding-block: clamp(56px, 9vh, 116px); }
-.sets .head { margin-bottom: clamp(28px, 4.6vh, 48px); }
-.set-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(18px, 2vw, 28px); }
-.set { display: flex; flex-direction: column; border-radius: 6px; overflow: hidden; background: var(--white); }
-.set img { width: 100%; }
-.set div { flex: 1; display: grid; grid-template-rows: auto auto 1fr; justify-items: start; gap: 6px; padding: 22px clamp(18px, 1.7vw, 26px) 16px; }
-.set p { color: var(--muted); font-size: 16px; line-height: 1.45; }
-.set a { align-self: end; margin-top: 6px; }
-.sets .note { margin-top: 28px; }
+.more { display: inline-flex; align-items: center; min-height: 44px; color: var(--copper); font-weight: 600; text-underline-offset: 6px; text-decoration-thickness: 1.5px; }
+.more:hover { color: var(--petrol); }
 
 /* Categories */
 .cats { padding-block: clamp(56px, 9vh, 116px); }
@@ -195,28 +184,6 @@ a { color: inherit; }
 .group a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; font-size: 16px; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 6px; }
 .group a:hover { color: var(--copper); text-decoration-color: currentColor; }
 @media (hover: hover) and (pointer: fine) { .group a { min-height: 38px; } }
-
-/* Finishes */
-.methods { padding-block: clamp(56px, 9vh, 116px); background: var(--petrol); color: var(--white); }
-.methods .head { max-width: 860px; margin-bottom: clamp(28px, 4.6vh, 48px); }
-.methods .head p { color: #d8e6e5; }
-/* one joined strip, like a book of samples */
-.swatches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-radius: 6px; overflow: hidden; background: var(--petrol-deep); }
-.swatches img { width: 100%; }
-.swatches div { padding: 24px clamp(18px, 1.9vw, 28px) 28px; }
-.swatches p { margin-top: 8px; color: #c9dad9; font-size: 16px; }
-
-/* Steps */
-.how { padding-block: clamp(56px, 9vh, 116px); }
-.how-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); border-radius: 6px; overflow: hidden; background: var(--ivory); }
-.how img { width: 100%; height: 100%; object-fit: cover; }
-.how-text { position: relative; isolation: isolate; align-self: stretch; display: grid; align-content: center; padding: clamp(28px, 3vw, 44px) clamp(28px, 4.2vw, 64px); }
-.how-text::before { content: ""; position: absolute; z-index: -1; inset: 0; background: var(--lattice-copper) right -20px bottom -20px; -webkit-mask-image: linear-gradient(300deg, #000, transparent 55%); mask-image: linear-gradient(300deg, #000, transparent 55%); }
-.steps { counter-reset: s; margin-block: clamp(20px, 3.6vh, 32px) clamp(14px, 2.4vh, 22px); }
-.steps li { counter-increment: s; display: grid; grid-template-columns: 58px minmax(0, 1fr); padding-block: 17px; border-top: 1px solid rgb(148 73 42 / .3); }
-.steps li::before { content: counter(s); grid-row: span 2; font: 400 38px/1 var(--head); color: var(--copper); }
-.steps p, .how .note { color: #4d5a57; }
-.steps p { margin-top: 3px; }
 
 /* Quote form */
 /* links to #quote stop with the panel, not the space above it, just under the header */
@@ -263,18 +230,17 @@ footer::before { content: ""; position: absolute; z-index: -1; inset: 0; backgro
 .foot-lead p { max-width: 15em; color: var(--white); font: 400 clamp(25px, 2.3vw, 32px)/1.28 var(--head); text-wrap: balance; }
 .foot h2 { margin-bottom: 10px; color: var(--foil); font-size: 21px; }
 .foot nav, address { display: grid; align-content: start; justify-items: start; }
-.foot nav a, address span { display: flex; align-items: center; min-height: 42px; text-decoration: none; }
-.foot nav a:hover, .foot-end a:hover { color: var(--foil); text-decoration: underline; text-underline-offset: 6px; }
+.foot nav a, address :is(span, a) { display: flex; align-items: center; min-height: 42px; text-decoration: none; }
+.foot nav a:hover, address a:hover, .foot-end a:hover { color: var(--foil); text-decoration: underline; text-underline-offset: 6px; }
 address { font-style: normal; }
 .foot-end { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 32px; margin-top: clamp(40px, 7vh, 72px); padding-block: 14px 22px; border-top: 1px solid rgb(230 171 134 / .34); color: #b9cccb; font-size: 16px; }
 .foot-end a { display: inline-flex; align-items: center; min-height: 44px; color: var(--white); text-decoration: none; }
 
-/* WhatsApp button and message */
+/* WhatsApp button */
 .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 25; display: grid; place-items: center; width: 60px; height: 60px; border: 0; border-radius: 50%; background: #25d366; color: #05270f; cursor: pointer; box-shadow: 0 4px 14px rgb(5 30 30 / .32); transition: opacity .18s, visibility .18s; }
 .wa-float .ico { width: 34px; height: 34px; }
 .wa-float:hover { background: #45e07f; }
 .wa-float.away { visibility: hidden; opacity: 0; }
-.toast { position: fixed; left: 50%; bottom: 96px; translate: -50% 0; z-index: 26; width: max-content; max-width: calc(100% - 36px); padding: 14px 20px; border-radius: 4px; background: var(--ink); color: var(--white); font-size: 16px; }
 
 @media (max-width: 1140px) {
   .top-row { gap: 20px; }
@@ -298,7 +264,6 @@ address { font-style: normal; }
   /* menu: a full screen behind the header row */
   .menu-open { overflow: hidden; }
   .menu-open :is(.top-cta, .wa-float) { opacity: 0; visibility: hidden; }
-  .menu-open .toast { bottom: 18px; }
   .top nav { position: fixed; z-index: -1; inset: 0; flex-direction: column; gap: 0; margin: 0; overflow-y: auto; overscroll-behavior: contain; padding: calc(var(--top-h) + clamp(10px, 2.4vh, 26px)) clamp(18px, 5vw, 72px) 0; background: linear-gradient(235deg, rgb(9 43 48 / .25), var(--petrol-deep) 52%), var(--lattice-foil) right -20px top -20px, var(--petrol-deep); opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; }
   .top nav.open { opacity: 1; visibility: visible; }
   .top nav > a { flex: none; justify-content: space-between; min-height: 48px; padding: clamp(10px, 1.75vh, 18px) 0; border-bottom: 1px solid rgb(230 171 134 / .28); color: var(--white); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='14'%3E%3Cpath d='M1 7h19M14.5 1.5 20 7l-5.5 5.5' fill='none' stroke='%23e6ab86' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 2px center; font: 400 clamp(25px, 3.7vh, 32px)/1.2 var(--head); }
@@ -306,7 +271,6 @@ address { font-style: normal; }
   .menu-more { isolation: isolate; flex: 1 0 auto; overflow: clip; margin-inline: calc(-1 * clamp(18px, 5vw, 72px)); padding-inline: clamp(18px, 5vw, 72px); display: grid; grid-template-columns: auto auto minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 12px; padding-top: clamp(18px, 3.2vh, 32px); }
   .menu-more .btn { min-height: 52px; }
   .menu-more img { --s: min(.42px, (60svh - 200px) / 685); display: none; }
-  .set-grid { gap: 16px; }
 }
 
 /* Tall enough for the notebook photo under the menu buttons. It is sized to the height left below them (60svh - 200px).
@@ -316,8 +280,8 @@ address { font-style: normal; }
 }
 
 @media (max-width: 860px) {
-  .set-grid, .groups, .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .how-grid, .quote-grid { grid-template-columns: minmax(0, 1fr); }
+  .groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quote-grid { grid-template-columns: minmax(0, 1fr); }
   /* heading, then the form, then contact details over the photo */
   .quote-grid { background: var(--petrol-deep); }
   .quote-side { display: contents; }
@@ -325,7 +289,6 @@ address { font-style: normal; }
   .quote form { order: 1; }
   .quote-contact { order: 2; scroll-margin-top: 0; }
   .quote-art { order: 3; --s: .42px; min-height: calc(685 * var(--s) + 28px); }
-  .how img { height: auto; aspect-ratio: 4 / 3; }
   .foot { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .foot-lead { grid-column: 1 / -1; }
 }
@@ -378,19 +341,12 @@ address { font-style: normal; }
   .path-photo { aspect-ratio: 11 / 10; object-position: 56% 50%; }
   .path-personal .path-photo { object-position: 88% 50%; }
   .path-personal { scroll-margin-top: 0; }
-  .set-grid { gap: 14px; }
-  .set div { padding: 14px 14px 8px; }
-  .set h3 { font-size: 19px; }
-  .set p { font-size: 15px; }
-  .set a { font-size: 15px; }
   /* phones: photo and name side by side, links below */
   .groups { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .group { grid-template: "photo name" auto "links links" auto / 42% minmax(0, 1fr); align-items: center; }
   .group img { grid-area: photo; }
   .group h3 { grid-area: name; padding: 0 16px; font-size: 22px; }
   .group ul { grid-area: links; padding: 8px 16px 10px; }
-  .swatches div { padding: 16px 14px 24px; }
-  .swatches p { font-size: 15px; }
   form { grid-template-columns: minmax(0, 1fr); }
   .quote-art { --s: .0787vw; }
 }

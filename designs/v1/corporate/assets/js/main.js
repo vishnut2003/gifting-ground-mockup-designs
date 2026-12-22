@@ -1,5 +1,5 @@
 {
-// Shared parts: copied from the approved home page (design v1). Nothing on these pages sends data anywhere.
+// Shared parts: copied from the approved home page (design v1). The forms send nothing; WhatsApp, phone and email links open for real.
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => root.querySelectorAll(s);
 
@@ -34,19 +34,7 @@ document.addEventListener("keydown", (e) => {
 });
 matchMedia("(min-width: 1081px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
 
-// WhatsApp, phone and map buttons show what will happen on the real site
-const toast = $(".toast");
-let toastTimer;
-const showToast = (text, ms = 5000) => {
-  toast.textContent = text;
-  toast.hidden = false;
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => { toast.hidden = true; }, ms);
-};
-$$("[data-wa], [data-preview]").forEach((b) => b.addEventListener("click", () => {
-  const text = b.dataset.preview || "Design preview: this will open a WhatsApp chat with [WhatsApp number].";
-  showToast(text, text.length > 120 ? 9000 : 5000);
-}));
+// WhatsApp, phone and email are plain links (wa.me, tel: and mailto:), so they need no script.
 
 // The floating WhatsApp button steps aside while one of the page's own WhatsApp buttons is on screen
 const float = $(".wa-float");
@@ -144,25 +132,23 @@ if (box) {
 
 // Page: corporate gifting
 
-const occasion = $("#b-occasion");
 const items = $("#b-items");
 
-// Occasion and set links fill in the bulk quote form
-$$("[data-occasion]").forEach((a) => a.addEventListener("click", () => { occasion.value = a.dataset.occasion; }));
+// Combo links fill in the bulk quote form
 $$("[data-set]").forEach((a) => a.addEventListener("click", () => { items.value = a.dataset.set; }));
 
-// Ready-made sets: show the rest
+// Corporate combos: show the rest
 const setGrid = $("#set-grid");
 const moreSets = $("#more-sets");
 moreSets.addEventListener("click", () => {
   const all = !setGrid.classList.contains("all");
   setGrid.classList.toggle("all", all);
   moreSets.setAttribute("aria-expanded", all);
-  moreSets.textContent = all ? "Show fewer sets" : "Show all 38 sets";
+  moreSets.textContent = all ? "Show fewer combos" : "Show all 38 combos";
   if (!all) setGrid.scrollIntoView({ block: "start" });
 });
 
-// Build your own set: the chosen pieces go into the bulk quote form
+// Build your own combo: the chosen pieces go into the bulk quote form
 const pieces = [...$$(".piece input")];
 const buildCount = $("#build-count");
 const buildErr = $("#build-err");
@@ -175,7 +161,7 @@ pieces.forEach((p) => p.addEventListener("change", () => {
 $("#build-go").addEventListener("click", () => {
   const c = chosen();
   if (!c.length) { buildErr.hidden = false; return; }
-  items.value = `My own set: ${c.join(", ").toLowerCase()}`;
+  items.value = `My own combo: ${c.join(", ").toLowerCase()}`;
   $("#bulk").scrollIntoView();
   setTimeout(() => $("#b-qty").focus({ preventScroll: true }), 400);
 });

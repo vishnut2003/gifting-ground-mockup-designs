@@ -28,6 +28,33 @@ The grouping is ours, for navigation. The 28 categories are theirs.
 - **Home and decor:** House Plate, Wooden Frames, LED Frames, Engraving, Custom Cutout, Cushion, Magnets, Show Piece
 - **Other:** Kids Products, Boxes (gift packaging)
 
+## Client details (the client's answers, 22 Dec 2026)
+
+From `temp/gifting-ground-client-details.xlsx` (58 questions; the Status column tracks what has arrived). Every page uses these.
+
+| | |
+|---|---|
+| Name | The Gifting Ground |
+| Based in | Noida. No street address and no visits: show "Noida" only |
+| WhatsApp and phone | +91 93409 32713, one number. Links: `https://wa.me/919340932713?text=…` and `tel:+919340932713` |
+| Email | info@giftingground.com |
+| Hours | 24 hours, every day, including Sundays and festivals |
+| Reply time | Within 1 to 2 days |
+| Started | 2026. 1,000+ orders delivered, 40 cities |
+| Audience | Companies and individuals equally (50/50) |
+| Minimum order | None, for companies or individuals |
+| Prices | None shown: enquiry only. Larger orders get a better price (no quantity given) |
+| Delivery | All over India |
+| Returns | "No returns unless the item is damaged or we made a mistake. Tell us within 48 hours." |
+| GST invoice / design preview / a different name on each piece | Yes / Yes / Yes |
+| Samples | For 100 or more pieces. The sample is charged and adjusted in the order |
+| Categories and products | All 28 categories. Products as on the reference site; the client will rebrand the same photos later |
+| Platform | WordPress, for the final site |
+
+**Do not show** (the client's answers): the founder's name, a story, making or delivery times, urgent orders, delivery charges, delivery to many addresses, payment terms, prices or budget ranges, gift packing per piece, ordering steps, a section on customisation methods or finishes, named ready-made sets, company occasions, social media links, reviews, a Google rating, client logos. A product's own description may still say how it is finished (for example "Laser engraved").
+
+**No photos from the client** of the workshop, shop, team or gifts being handed out. Stock photos stay where a page needs one.
+
 ## Reference site review (checked 21 Dec 2026)
 
 **Keep:** the wide range, real photos of finished branded work, the always-visible WhatsApp button, Google rating, client logos, and stats.
@@ -52,9 +79,9 @@ Statuses: Not started → Draft → Sent to client → Changes requested → App
 | 1 | Home | Explain the offer, split companies and individuals, show categories and proof | Approved (v1) |
 | 2 | Category listing | Browse one category; one template serves all categories. Example: custom bottles | Draft |
 | 3 | Product detail | Photos, details, enquire on WhatsApp. Example: name-engraved steel bottle | Draft |
-| 4 | Corporate gifting | Landing page for companies: combos, process, bulk enquiry | Draft |
+| 4 | Corporate gifting | Landing page for companies: combos, build your own, bulk enquiry | Draft |
 | 5 | Enquiry / get a quote | Product, quantity, logo or photo upload, date needed | Draft |
-| 6 | About | Story, workshop, customisation methods | Draft |
+| 6 | About | What we do, what to expect, numbers | Draft |
 | 7 | Contact | WhatsApp, phone, map, hours | Draft |
 
 Pages 2 to 7 are in `designs/v1/{category,product,corporate,quote,about,contact}/`.
@@ -63,20 +90,20 @@ Home is approved. Its header, footer, colours, type and components are the stand
 
 ## Design rules
 
-- **Enquiry first.** Every page has one clear main action: WhatsApp or request a quote. Do not add a cart, checkout or login unless the client asks.
+- **Enquiry first.** Every page has one clear main action: WhatsApp or request a quote. Every product card offers both, "Get a quote" and WhatsApp. Do not add a cart, checkout or login unless the client asks.
 - **Mobile first.** Design at 390px and 1440px, and show the client both.
 - **Photos lead.** Show products with visible customisation (a name, photo or logo), not blank stock items.
 - **Consistent.** Header, footer, product card, buttons, colours and type are shared across all pages.
 - **Accessible.** Readable contrast, tap targets of at least 44px, alt text on images.
-- **Local.** Prices in ₹, Indian names and occasions (Diwali, Rakhi, weddings, work anniversaries) in sample content.
+- **Local.** Indian names and occasions (Diwali, Rakhi, weddings, work anniversaries) in sample content. No prices: the client shows none.
 
 ## Content rules
 
 - Never use The Customizers' name, logo, text, contact details, client logos or statistics in Gifting Ground designs.
 - **Exception for product photos (the user's decision, 22 Dec 2026):** product photos on the v1 pages come from the reference site as temporary placeholders. Each page's `credits.txt` lists their source. The user will remove brand and customer names from them; otherwise they must be replaced before anything is published. Leave out photos with copyrighted characters. Design notes on the pages say "temporary placeholders" and never name the reference site.
 - Photos that are not of products use free stock photos (Unsplash), credited in `credits.txt`.
-- Do not invent facts about Gifting Ground. Mark unknown content clearly, e.g. `[Phone number]`, `[Client logo]`, `[Google rating]`.
-- Sample prices, reviews and product names are fine only when labelled as samples.
+- Do not invent facts about Gifting Ground. Use the client details above; mark anything still unknown clearly, e.g. `[To confirm]`.
+- Sample product names are fine only when labelled as samples. No prices or reviews, sample or real.
 - Avoid copyrighted characters and brands in sample products. The reference site uses some.
 
 ## Working method
@@ -90,11 +117,13 @@ Default until the user says otherwise: static HTML and CSS with no build step, s
   designs/v1/home/assets/{css,js,images,fonts}/
   ```
 - Every page folder is self-contained: relative paths, fonts stored locally, nothing loaded from other folders or websites. Copy shared parts (header, footer, tokens) into each new page of the same version.
+  - **Exception:** the Contact page embeds a live Google map of Noida, at the client's request (22 Dec 2026). It needs an internet connection.
+- WhatsApp, Call and Email are real links (`wa.me` with a ready-written message, `tel:`, `mailto:`). The forms still send nothing.
 - Pages must work when `index.html` is opened by double-click, so no external SVG `<use>` files and no JavaScript modules
 - Record the source and licence of every photo in `assets/images/credits.txt`
 - Check each page in a browser at both widths before calling it ready
 - Shared parts (tokens, header, footer, buttons, form fields, product card, page head band) are copied into every page's CSS and JS. A change to one belongs in every page of the version.
-- `temp/build/` (git-ignored, on this machine only) holds the sources the v1 inner pages were assembled from (`python temp/build/build.py`). The files in `designs/` are what counts; if you edit them directly, the sources in `temp/build/` go out of date.
+- `temp/build/` (git-ignored, on this machine only) holds the sources the v1 inner pages were assembled from (`python temp/build/build.py`, then `python temp/build/credits.py`). `build.py` holds the client's number and email once, and fills `@@WAHREF(message)@@`, `@@PHONE@@`, `@@PHONE_HREF@@` and `@@EMAIL@@`. The files in `designs/` are what counts; if you edit them directly, the sources in `temp/build/` go out of date. Home is not built: edit it directly.
 - Do not change an approved page without the user's agreement
 - Record client feedback and decisions in the log below
 
@@ -104,27 +133,24 @@ The client approved v1. Use it for every page.
 
 | | |
 |---|---|
-| Leads with | Corporate gifting |
+| Leads with | Companies and individuals equally (the client's answer, 22 Dec 2026). The client approved v1 when it led with corporate gifting |
 | Feel | Premium, calm |
 | Colours | White, petrol `#0e3f45` / `#092b30`, copper `#94492a` / `#e6ab86`, ivory `#f1e6d4` (main button on petrol) |
 | Fonts | Marcellus, Hanken Grotesk |
-| Key idea | One logo across a boxed set and four finishes |
+| Key idea | One logo across a boxed set |
 | Main action | Quote form |
 
 - All photos are AI-generated. They set the mood only and should be replaced with the client's own.
-- Logo: a four-petal flower inside a G, with "The" set small above "Gifting Ground". Use `logo.svg` on white and `logo-on-petrol.svg` on petrol, both in `designs/v1/home/assets/images/`. We made it and the client has not approved it yet.
+- Logo: a four-petal flower inside a G, with "The" set small above "Gifting Ground". Use `logo.svg` on white and `logo-on-petrol.svg` on petrol, both in `designs/v1/home/assets/images/`. We made it, and the client approved it with the colours on 22 Dec 2026.
 
 ## Open questions for the client
 
-1. Logo, brand colours and fonts: do they exist, or are they part of this work?
-2. Which categories will Gifting Ground sell at launch? Same as the list above?
-3. Show prices, "starting from" prices, or enquiry only?
-4. Is there a minimum order quantity, for companies or individuals?
-5. Which matters more, corporate or individual customers?
-6. WhatsApp number, phone, address, hours and delivery area?
-7. Delivery times, and the policy on returns of customised items?
-8. Real product photos, client logos and reviews we can use?
-9. What platform will the final site be built on?
+The client answered the first list on 22 Dec 2026 (see Client details). Still open, all "later" in the client's words:
+
+1. Domain name.
+2. Where quote and contact form enquiries go: email, WhatsApp, or both.
+3. Who adds products and photos once the site is live.
+4. Real product photos, after the WordPress build.
 
 ## Decision log
 
@@ -163,3 +189,11 @@ The client approved v1. Use it for every page.
 | 22 Dec 2026 | Home v1 | After approval, with the user's agreement: links now open the new pages (Corporate gifting, Contact, "See corporate sets", Bottles), and the footer gains "About us". Nothing else changed. Show the client this update. |
 | 22 Dec 2026 | All | Links open pages, not sections, at the user's request. Personal gifts opens the Category page with Individuals selected. Categories and every category name open the Category page. How it works and Finishes open About. Every "Get a quote" opens the Quote page. Home's set and "In this set" links open the Quote page with the product filled in. The "Drinkware" breadcrumb is plain text, since groups have no page. The Corporate page keeps its links to its own bulk form, by the user's choice. |
 | 22 Dec 2026 | Home v1 | Following the relink, one line changed: the categories intro now reads "Choose a category to see what we can make." (it said products went into the quote request). Show the client this update. |
+| 22 Dec 2026 | All | The client's answers (`temp/gifting-ground-client-details.xlsx`) applied to every page: real WhatsApp, phone, email, Noida, 24-hour availability, reply time, returns, GST invoice, samples and no minimum order. All contact placeholders are gone. Logo and colours approved by the client. |
+| 22 Dec 2026 | All | Sections the client does not want shown were removed, by the user's choice: Home's gift sets, "One logo, four finishes" and "From enquiry to delivery"; Corporate's occasions and "From brief to delivery"; About's workshop and "How we customise"; Quote's "What happens next". The "How it works" menu item is now "About us". The footer's Ordering links are Get a quote, About us and Contact; the social media slot is gone. |
+| 22 Dec 2026 | Home v1 | After approval, with the user's agreement: the hero speaks to companies and individuals equally ("Gifts worth keeping at work and home"), since the client says both matter 50/50. Layout, photo and buttons unchanged. Together with the removed sections above and the contact details, show the client this update. |
+| 22 Dec 2026 | All | WhatsApp, Call and Email open for real (`wa.me` with a ready-written message, `tel:`, `mailto:`), at the user's choice. The "Design preview" pop-up for them is gone. Forms still send nothing. |
+| 22 Dec 2026 | All | Every product card (Category, Product, Corporate combos and "More for companies") has a WhatsApp link beside "Get a quote", with a message naming the product, at the user's request. On phones the link shrinks to the WhatsApp icon. Combo cards now say "Get a quote" instead of "Ask about this combo". |
+| 22 Dec 2026 | Contact | No visits, so the Visit card and shop photo are gone. A live Google map of Noida is embedded, at the client's request: the one exception to "nothing loaded from other websites". |
+| 22 Dec 2026 | Corporate | "Ready-made sets" renamed "Corporate combos" (Combo 01 to 38); "Build your own combo". The bulk form loses Occasion and Budget, and quantities start at "Under 25". |
+| 22 Dec 2026 | Quote, About, Product, Category | No budget field. About's "Our story" becomes "What we do", written from the client's answers (no founder, no story), and its numbers are since 2026, 1,000+ orders and 40 cities, with no Google rating. Invented product details (sizes, hot and cold hours, "packed in its own box") removed. |

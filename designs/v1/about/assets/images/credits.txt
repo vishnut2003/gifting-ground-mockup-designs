@@ -1,43 +1,15 @@
 PHOTO CREDITS
 
-PRODUCT PHOTOS (folder: products/)
-Source: thecustomizers.in, the reference site. Downloaded on 22 Dec 2026 at the user's request.
-Not licensed. Temporary placeholders for layout only. Before anything is published, brand and customer
-names are to be removed from them, or they are to be replaced with the client's own photos.
-Photos showing copyrighted characters were left out.
-
-products/bottle-22.webp
-  https://www.thecustomizers.in/custom-bottle, photo 22 on the page, Wix media 28f855_2e5b160250a448888a28edce9b3c429c~mv2.jpg
-products/box-08.webp
-  https://www.thecustomizers.in/boxes, photo 8 on the page, Wix media 28f855_856e12c42c144bdea8fde5b1fc3dc6f9~mv2.png
-products/engraving-05.webp
-  https://www.thecustomizers.in/engraving, photo 5 on the page, Wix media 28f855_a6561eaf76e5474d97c48df565fb1e5e~mv2.png
-products/house-plate-05.webp
-  https://www.thecustomizers.in/house-plate, photo 5 on the page, Wix media 28f855_b7b6ecbc1d9543b486ecd0d7adc94396~mv2.png
-products/mug-11.webp
-  https://www.thecustomizers.in/mugs, photo 11 on the page, Wix media 28f855_14657f9c993d41a1acd0db0b36019a99~mv2.png
-products/t-shirt-25.webp
-  https://www.thecustomizers.in/custom-t-shirt, photo 25 on the page, Wix media 28f855_df8ef9aae8144903b1554a42b984e8ed~mv2.jpg
-
 STOCK PHOTOS
 Free stock photos from Unsplash, under the Unsplash License (https://unsplash.com/license).
 Resized and converted to WebP. They are not photos of Gifting Ground; replace them with the client's own where possible.
 
-workshop-laser.webp
-  Photo by Colin Mitchell on Unsplash: https://unsplash.com/photos/17ShGVXwmA4
-
 workshop-packing.webp
   Photo by Alexey Demidov on Unsplash: https://unsplash.com/photos/PvwMMD5k6Rs
-
-workshop-printing.webp
-  Photo by Anthony Roberts on Unsplash: https://unsplash.com/photos/6H2Ti474w_w
-
-workshop-wood.webp
-  Photo by Minh Đức on Unsplash: https://unsplash.com/photos/RpJIm5Lojyw
 
 SHARED WITH THE HOME PAGE
 get-a-quote.webp (used in the phone menu)
   AI-generated image, supplied for this project on 21 Dec 2026. Tool and licence: [to be confirmed]
   It does not show real Gifting Ground products. Replace it with the client's own photo on the live site.
 logo.svg, logo-on-petrol.svg, favicon.svg
-  Drawn for this project. Not yet approved by the client.
+  Drawn for this project. Approved by the client on 22 Dec 2026.
