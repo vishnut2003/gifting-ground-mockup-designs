@@ -27,12 +27,12 @@
       <a href="../contact/index.html">Contact</a>
       <!-- phones and tablets only -->
       <div class="menu-more">
-        <a class="btn btn-ivory" href="../quote/index.html">Get a quote</a>
+        <button class="btn btn-ivory" type="button" data-quote="" aria-haspopup="dialog">Get a quote</button>
         <a class="btn btn-line" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</a>
         <img src="assets/images/get-a-quote.webp" width="1570" height="690" alt="">
       </div>
     </nav>
-    <a class="btn btn-dark top-cta" href="../quote/index.html">Get a quote</a>
+    <button class="btn btn-dark top-cta" type="button" data-quote="" aria-haspopup="dialog">Get a quote</button>
   </div>
 </header>
 
@@ -93,7 +93,7 @@
           <p>Tell us the occasion and the quantity. We will suggest options and send a quote.</p>
         </div>
         <div class="actions">
-          <a class="btn btn-ivory" href="../quote/index.html">Get a quote</a>
+          <button class="btn btn-ivory" type="button" data-quote="" aria-haspopup="dialog">Get a quote</button>
           <a class="btn btn-line" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</a>
         </div>
       </div>
@@ -117,7 +117,7 @@
       </nav>
       <nav aria-labelledby="foot-order">
         <h2 id="foot-order">Ordering</h2>
-        <a href="../quote/index.html">Get a quote</a>
+        <button type="button" data-quote="" aria-haspopup="dialog">Get a quote</button>
         <a href="../about/index.html">About us</a>
         <a href="../contact/index.html">Contact</a>
       </nav>
@@ -136,6 +136,81 @@
 </footer>
 
 <a class="wa-float away" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener" data-wa aria-label="Ask on WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg></a>
+
+<!-- Quote popup: every "Get a quote" button opens it. A split panel on large screens, a bottom sheet on phones and tablets. -->
+<dialog class="qsheet" id="quote" aria-labelledby="qs-title" data-wa="919340932713">
+  <div class="qs-panel" tabindex="-1">
+    <div class="qs-side dark">
+      <div class="qs-photo"><img src="assets/images/get-a-quote.webp" width="1570" height="690" alt=""></div>
+      <p class="qs-caption"><small>You are asking about</small><span>Customised gifts for companies and for the people you love.</span></p>
+      <ul class="qs-promises">
+        <li>Reply within 1 to 2 days</li>
+        <li>No minimum order</li>
+        <li>Delivery all over India</li>
+      </ul>
+      <div class="qs-talk">
+        <a class="btn btn-line qs-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</a>
+        <p><a href="tel:+919340932713">+91 93409 32713</a> <span>24 hours, every day</span></p>
+      </div>
+    </div>
+    <div class="qs-main">
+      <header class="qs-head">
+        <span class="qs-grip" aria-hidden="true"></span>
+        <img class="qs-thumb" alt="" hidden>
+        <div class="qs-titles">
+          <h2 id="qs-title"><span>Get a </span><span class="foil">quote</span></h2>
+          <p class="qs-sub"><span class="qs-lede">A rough idea is enough. We reply within 1 to 2 days.</span><span class="qs-for"></span></p>
+        </div>
+        <button class="qs-close" type="button" aria-label="Close" data-qs-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      </header>
+      <form class="qs-form" id="qs-form" novalidate>
+        <div class="field qs-f-product">
+          <label for="qs-product">Product</label>
+          <select id="qs-product" name="product" required>
+            <option value="">Choose a product</option>
+            <optgroup label="Corporate sets and awards"><option>Corporate combo</option><option>Diary and pen combo</option><option>Pen and keychain</option><option>Sleek combo</option><option>Trophies</option><option>Badges</option></optgroup>
+            <optgroup label="Office and desk"><option>Diaries and notebooks</option><option>Pens</option><option>Card holders</option><option>Desk organisers</option><option>Leather gifts</option><option>Gadgets</option></optgroup>
+            <optgroup label="Drinkware"><option>Bottles</option><option>Mugs</option></optgroup>
+            <optgroup label="Clothing and carry"><option>T-shirts, uniforms and caps</option><option>Bags</option><option>Keychains</option><option>Accessories</option></optgroup>
+            <optgroup label="Home and decor"><option>House plates</option><option>Wooden frames</option><option>LED frames</option><option>Engraving</option><option>Cutouts</option><option>Cushions</option><option>Magnets</option><option>Show pieces</option></optgroup>
+            <optgroup label="Kids and packaging"><option>Kids products</option><option>Gift boxes</option></optgroup>
+            <option>Not sure yet</option>
+          </select>
+          <p class="err" id="qs-product-err" hidden>Choose one, or pick "Not sure yet".</p>
+        </div>
+        <div class="field qs-f-qty"><label for="qs-qty">How many?</label><input id="qs-qty" name="quantity" type="number" min="1" inputmode="numeric" placeholder="For example, 50"></div>
+        <div class="field qs-f-date"><label for="qs-date">Needed by</label><input id="qs-date" name="date" type="date"></div>
+        <div class="field qs-f-name"><label for="qs-name">Your name</label><input id="qs-name" name="name" type="text" autocomplete="name" required><p class="err" id="qs-name-err" hidden>Enter your name.</p></div>
+        <div class="field qs-f-phone"><label for="qs-phone">Phone</label><input id="qs-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91" required><p class="err" id="qs-phone-err" hidden>Enter a phone number.</p></div>
+        <div class="field qs-f-company"><label for="qs-company">Company <span>(optional)</span></label><input id="qs-company" name="company" type="text" autocomplete="organization"><p class="err" id="qs-company-err" hidden>Enter your company name.</p></div>
+        <div class="field qs-f-email"><label for="qs-email">Email <span>(optional)</span></label><input id="qs-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field qs-f-notes">
+          <div class="qs-notes-head">
+            <label for="qs-notes">Notes <span>(optional)</span></label>
+            <label class="qs-attach"><input id="qs-file" name="file" type="file" accept="image/*,.pdf,.ai,.eps,.svg"><span>Add logo or photo</span></label>
+          </div>
+          <textarea id="qs-notes" name="notes" rows="2" placeholder="More products, colours, the occasion, names for each piece"></textarea>
+        </div>
+        <div class="qs-send">
+          <button class="btn btn-dark" type="submit">Send my request</button>
+          <a class="qs-wa-icon qs-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener" aria-label="Ask on WhatsApp instead"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg></a>
+        </div>
+        <p class="note qs-preview">Design preview: this form does not send anything.</p>
+      </form>
+      <div class="qs-done" tabindex="-1" hidden>
+        <svg class="qs-tick" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33"/><path d="M23 37.5 32 46l17.5-19"/></svg>
+        <h3>Thank you<span class="qs-done-name"></span></h3>
+        <p>We will reply within 1 to 2 days, on WhatsApp or by phone.</p>
+        <dl class="qs-sum"></dl>
+        <div class="qs-done-acts">
+          <a class="btn btn-dark qs-wa-send" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Send on WhatsApp too</a>
+          <button class="btn btn-outline" type="button" data-qs-close>Done</button>
+        </div>
+        <p class="note">Design preview: nothing was sent.</p>
+      </div>
+    </div>
+  </div>
+</dialog>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

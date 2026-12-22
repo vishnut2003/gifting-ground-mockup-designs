@@ -62,6 +62,8 @@ a { color: inherit; }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .more { display: inline-flex; align-items: center; min-height: 44px; color: var(--copper); font-weight: 600; text-underline-offset: 6px; text-decoration-thickness: 1.5px; }
 .more:hover { color: var(--petrol); }
+/* Buttons that open the quote popup look like the links they replaced */
+button.more { padding: 0; border: 0; background: none; font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1.5px; cursor: pointer; }
 
 /* Header */
 .top { position: sticky; top: 0; z-index: 20; margin-bottom: calc(-1 * var(--top-h) - 1px); background: var(--white); border-bottom: 1px solid var(--line); transition: background-color .2s, border-color .2s; }
@@ -232,8 +234,9 @@ footer::before { content: ""; position: absolute; z-index: -1; inset: 0; backgro
 .foot-lead p { max-width: 15em; color: var(--white); font: 400 clamp(25px, 2.3vw, 32px)/1.28 var(--head); text-wrap: balance; }
 .foot h2 { margin-bottom: 10px; color: var(--foil); font-size: 21px; }
 .foot nav, address { display: grid; align-content: start; justify-items: start; }
-.foot nav a, address :is(span, a) { display: flex; align-items: center; min-height: 42px; text-decoration: none; }
-.foot nav a:hover, address a:hover, .foot-end a:hover { color: var(--foil); text-decoration: underline; text-underline-offset: 6px; }
+.foot nav :is(a, button), address :is(span, a) { display: flex; align-items: center; min-height: 42px; text-decoration: none; }
+.foot nav button { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.foot nav :is(a, button):hover, address a:hover, .foot-end a:hover { color: var(--foil); text-decoration: underline; text-underline-offset: 6px; }
 address { font-style: normal; }
 .foot-end { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 32px; margin-top: clamp(40px, 7vh, 72px); padding-block: 14px 22px; border-top: 1px solid rgb(230 171 134 / .34); color: #b9cccb; font-size: 16px; }
 .foot-end a { display: inline-flex; align-items: center; min-height: 44px; color: var(--white); text-decoration: none; }
@@ -303,7 +306,7 @@ address { font-style: normal; }
 @media (max-width: 560px) {
   .foot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 16px; }
   .foot address { grid-column: 1 / -1; }
-  .foot nav a { min-height: 44px; }
+  .foot nav :is(a, button) { min-height: 44px; }
   .foot-end { display: grid; padding-bottom: 28px; }
   :root { --top-h: 66px; }
   body { font-size: 16px; }
@@ -345,6 +348,159 @@ address { font-style: normal; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* ==========================================================================
+   Quote popup. Every "Get a quote" button opens it: a split panel on large screens,
+   a bottom sheet on phones and tablets. Fields are compact so the whole form fits on one screen.
+   ========================================================================== */
+.qsheet { --qs-x: 34px; width: min(980px, 100% - 48px); max-width: none; max-height: none; padding: 0; border: 0; background: transparent; color: var(--ink); overflow: visible; }
+.qsheet:focus, .qs-panel:focus, .qs-done:focus { outline: none; }
+.qsheet::backdrop { background: rgb(9 43 48 / .62); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.quote-open { overflow: hidden; }
+.quote-open body { padding-right: var(--sb, 0px); }   /* no jump when the page's scrollbar goes */
+.qs-panel { display: grid; grid-template-columns: minmax(0, 37fr) minmax(0, 63fr); max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); overflow-y: auto; overscroll-behavior: contain; border-radius: 8px; background: var(--white); box-shadow: 0 30px 80px rgb(4 24 27 / .45); }
+
+/* Side panel: the product's photo, three promises and the quick ways to talk */
+.qs-side { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; gap: 18px; padding: 30px 30px 28px; background: var(--petrol-deep); color: #d8e6e5; }
+.qs-side::before { content: ""; position: absolute; z-index: -1; inset: 0; background: var(--lattice-foil) right -20px top -20px; -webkit-mask-image: linear-gradient(225deg, rgb(0 0 0 / .75), transparent 42%); mask-image: linear-gradient(225deg, rgb(0 0 0 / .75), transparent 42%); }
+.qs-photo { flex: 1 1 0; min-height: 150px; border-radius: 6px; overflow: hidden; background: #061f23; box-shadow: 0 0 0 1px rgb(230 171 134 / .3); }
+.qs-photo img { width: 100%; height: 100%; object-fit: cover; }
+.qs-caption { display: grid; gap: 6px; color: var(--white); font: 400 24px/1.22 var(--head); text-wrap: balance; }
+.qs-caption small { color: var(--foil); font: 600 13px/1.3 var(--body); letter-spacing: .08em; text-transform: uppercase; }
+.qs-promises { display: grid; gap: 7px; font-size: 16px; line-height: 1.4; }
+.qs-promises li { display: flex; align-items: center; gap: 11px; }
+.qs-promises li::before { content: ""; flex: none; width: 22px; height: 22px; border-radius: 50%; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M1.2 5.2 4.4 8.4 10.8 1.6' fill='none' stroke='%23e6ab86' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center no-repeat, rgb(230 171 134 / .16); }
+.qs-talk { display: grid; justify-items: start; gap: 12px; padding-top: 18px; border-top: 1px solid rgb(230 171 134 / .3); }
+.qs-talk .btn { min-height: 48px; padding: 0 20px; font-size: 16px; }
+.qs-talk p { color: #b9cccb; font-size: 15px; }
+.qs-talk p a { color: var(--white); font-weight: 600; text-decoration-color: rgb(230 171 134 / .5); text-underline-offset: 4px; }
+.qs-talk p a:hover { color: var(--foil); }
+/* A general quote: the footer's line as the caption, and the notebook photo faded into the foot of the panel */
+.qs-side.is-generic .qs-caption small { display: none; }
+.qs-side.is-generic .qs-photo { order: 9; margin: -4px -30px -28px; border-radius: 0; background: none; box-shadow: none; -webkit-mask-image: linear-gradient(transparent, #000 38%); mask-image: linear-gradient(transparent, #000 38%); }
+.qs-side.is-generic .qs-photo img { object-position: center 72%; }
+
+/* Form column */
+.qs-main { display: flex; flex-direction: column; padding: 28px var(--qs-x) 22px; }
+.qs-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 4px 16px; margin-bottom: 18px; }
+.qs-grip, .qs-thumb, .qs-for { display: none; }
+.qs-head h2 { font-size: 34px; line-height: 1.12; }
+.qs-head .foil { display: inline; width: auto; margin: 0; padding: 0; color: var(--copper); background: none; -webkit-background-clip: border-box; background-clip: border-box; }
+.qs-sub { margin-top: 6px; color: var(--muted); font-size: 16px; }
+.qs-close { display: grid; place-items: center; width: 44px; height: 44px; margin: -6px -12px 0 0; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--ink); cursor: pointer; transition: background-color .18s; }
+.qs-close svg { width: 24px; height: 24px; }
+.qs-close:hover { background: var(--mist); }
+
+.qs-form { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+.qs-form[hidden] { display: none; }
+.qs-f-product { grid-column: span 4; }
+.qs-f-qty, .qs-f-date, .qs-f-name, .qs-f-phone { grid-column: span 2; }
+.qs-f-company, .qs-f-email { grid-column: span 3; }
+.qs-f-notes, .qs-send, .qs-preview { grid-column: 1 / -1; }
+.qsheet .field { gap: 5px; }
+.qsheet label { font-size: 15px; line-height: 1.3; }
+.qsheet :is(input, select, textarea):not([type="checkbox"], [type="radio"], [type="file"]) { min-height: 48px; padding: 0 14px; font-size: 16px; }
+.qsheet select { padding-right: 38px !important; background-position: right 14px center !important; }
+.qsheet textarea { height: 72px; min-height: 0 !important; padding: 11px 14px !important; resize: none; }
+.qsheet .err { font-size: 14px; line-height: 1.3; }
+.qs-notes-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.qs-attach { position: relative; display: inline-flex; align-items: center; gap: 7px; min-width: 0; min-height: 44px; margin-block: -12px; color: var(--copper); font-weight: 600; cursor: pointer; }
+.qs-attach::before { content: "+"; display: grid; place-items: center; flex: none; width: 22px; height: 22px; border: 1.5px solid currentColor; border-radius: 50%; font-size: 16px; line-height: 1; }
+.qs-attach.has-file::before { content: "\2713"; font-size: 12px; }
+.qs-attach span { overflow: hidden; max-width: 14em; color: inherit; font-weight: inherit; text-overflow: ellipsis; white-space: nowrap; }
+.qs-attach:hover { color: var(--petrol); }
+.qs-attach input { position: absolute; width: 1px; height: 1px; opacity: 0; outline: none !important; }
+.qs-attach:has(:focus-visible) { outline: 3px solid var(--copper); outline-offset: 2px; border-radius: 2px; }
+.qs-send { display: flex; gap: 10px; margin-top: 4px; }
+.qs-send .btn { flex: 1; min-height: 54px; }
+.qs-wa-icon { display: none; flex: none; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--mist); color: #1a9e4f; }   /* phones only */
+.qs-wa-icon .ico { width: 26px; height: 26px; }
+.qs-wa-icon:hover { background: #d6e6e4; }
+.qs-preview { margin-top: -4px; font-size: 13px; text-align: center; }
+
+/* Sent: a thank-you in place of the form */
+.qs-done { display: grid; justify-items: start; align-content: start; gap: 12px; }
+.qs-done[hidden] { display: none; }
+.qs-tick { width: 64px; height: 64px; margin-bottom: 2px; }
+.qs-tick circle { fill: var(--ivory); stroke: var(--copper); stroke-width: 1.5; }
+.qs-tick path { fill: none; stroke: var(--petrol); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 40; }
+.qs-done h3 { font-size: 30px; }
+.qs-done > p { color: var(--muted); }
+.qs-sum { display: grid; grid-template-columns: max-content minmax(0, 1fr); width: 100%; margin: 4px 0; border-bottom: 1px solid var(--line); }
+.qs-sum:empty { display: none; }
+.qs-sum dt, .qs-sum dd { margin: 0; padding-block: 9px; border-top: 1px solid var(--line); }
+.qs-sum dt { padding-right: 20px; color: var(--muted); }
+.qs-sum dd { font-weight: 600; }
+.qs-done-acts { display: flex; flex-wrap: wrap; gap: 10px; width: 100%; margin-top: 6px; }
+.qs-done-acts .btn { flex: 1 1 auto; }
+.qs-done .note { width: 100%; font-size: 13px; text-align: center; }
+
+/* Laptops with a short screen */
+@media (min-width: 900px) and (max-height: 700px) {
+  .qs-main { padding-block: 22px 18px; }
+  .qs-head { margin-bottom: 14px; }
+  .qs-head h2 { font-size: 30px; }
+  .qs-form { gap: 12px 14px; }
+  .qs-side { gap: 16px; padding-block: 26px 24px; }
+  .qs-side.is-generic .qs-photo { margin-bottom: -24px; }
+}
+
+/* Phones and tablets: a bottom sheet with a petrol strip at the top, dragged down to close */
+@media (max-width: 899px) {
+  .qsheet { --qs-x: clamp(18px, 5vw, 28px); inset: auto 0 0; width: 100%; max-width: 640px; margin: 0 auto; }
+  .qs-panel { display: block; max-height: calc(100vh - 10px); max-height: calc(100dvh - 10px); border-radius: 18px 18px 0 0; box-shadow: 0 -12px 40px rgb(4 24 27 / .3); }
+  .qs-side { display: none; }
+  .qs-main { padding: 0 0 max(12px, env(safe-area-inset-bottom)); }
+  .qs-head { position: sticky; top: 0; z-index: 2; isolation: isolate; overflow: hidden; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px; margin: 0; padding: 22px var(--qs-x) 12px; background: var(--petrol-deep); color: var(--white); cursor: grab; touch-action: none; -webkit-user-select: none; user-select: none; }
+  .qs-head::before { content: ""; position: absolute; z-index: -1; inset: 0; background: var(--lattice-foil) right -20px top -20px; -webkit-mask-image: linear-gradient(250deg, rgb(0 0 0 / .7), transparent 50%); mask-image: linear-gradient(250deg, rgb(0 0 0 / .7), transparent 50%); }
+  .qs-grip { display: block; position: absolute; top: 9px; left: 50%; width: 40px; height: 4px; translate: -50%; border-radius: 2px; background: rgb(230 171 134 / .75); }
+  .qs-thumb:not([hidden]) { display: block; width: 50px; height: 50px; border-radius: 6px; object-fit: cover; box-shadow: 0 0 0 1.5px rgb(230 171 134 / .55); }
+  .qs-head h2 { font-size: 26px; }
+  .qs-head .foil { color: transparent; background: linear-gradient(105deg, #d78f67 0%, #efc0a2 24%, #dc9a74 42%, #ffeade 52%, #dc9a74 62%, #f0c4a7 82%, #d78f67 100%) 38% 0 / 260% 100%; -webkit-background-clip: text; background-clip: text; }
+  .qs-sub { margin-top: 2px; color: #c9dad9; font-size: 15px; line-height: 1.35; }
+  .has-product .qs-lede { display: none; }
+  .has-product .qs-for { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .qs-close { align-self: center; margin: 0 -8px 0 0; color: var(--white); }
+  .qs-close:hover { background: rgb(255 255 255 / .12); }
+  .qs-head :focus-visible { outline-color: var(--foil); }
+  .qs-form, .qs-done { padding: 14px var(--qs-x) 0; }
+  .qs-form { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .qs-f-product { grid-column: 1 / -1; }
+  .qs-f-qty, .qs-f-date, .qs-f-name, .qs-f-phone, .qs-f-company, .qs-f-email { grid-column: span 1; }
+  .qsheet textarea { height: 66px; padding-block: 9px !important; }
+  .qs-send { margin-top: 2px; }
+  .qs-send .btn { min-height: 52px; }
+  .qs-wa-icon { display: grid; width: 52px; height: 52px; }
+  .qs-done { padding-bottom: 4px; }
+  .qs-done h3 { font-size: 26px; }
+}
+
+@media (max-width: 380px) {
+  .qs-attach span { max-width: 9em; }
+  .qsheet label span { font-size: 14px; }
+}
+
+/* Opening and closing */
+@media (prefers-reduced-motion: no-preference) {
+  .qsheet.qs-in .qs-panel { animation: qs-pop-in .42s cubic-bezier(.2, .8, .2, 1); }
+  .qsheet.qs-in::backdrop { animation: qs-fade-in .3s ease-out; }
+  .qsheet.qs-out .qs-panel { animation: qs-pop-out .22s ease-in forwards; }
+  .qsheet.qs-out::backdrop { animation: qs-fade-out .24s ease-in forwards; }
+  .qs-done:not([hidden]) .qs-tick { animation: qs-tick .5s cubic-bezier(.2, .9, .3, 1.3) backwards; }
+  .qs-done:not([hidden]) .qs-tick path { stroke-dashoffset: 40; animation: qs-draw .45s .2s cubic-bezier(.6, 0, .2, 1) forwards; }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 899px) {
+  .qsheet.qs-in .qs-panel { animation: qs-up .42s cubic-bezier(.2, .8, .2, 1); }
+  .qsheet.qs-out .qs-panel { animation: qs-down .26s cubic-bezier(.4, 0, 1, 1) forwards; }
+}
+@keyframes qs-pop-in { from { opacity: 0; transform: translateY(16px) scale(.98); } }
+@keyframes qs-pop-out { to { opacity: 0; transform: translateY(10px) scale(.98); } }
+@keyframes qs-up { from { transform: translateY(100%); } }
+@keyframes qs-down { to { transform: translateY(100%); } }
+@keyframes qs-fade-in { from { opacity: 0; } }
+@keyframes qs-fade-out { to { opacity: 0; } }
+@keyframes qs-tick { from { opacity: 0; scale: .6; } }
+@keyframes qs-draw { to { stroke-dashoffset: 0; } }
 
 
 /* Page: contact. WhatsApp first, then phone and email; hours, delivery, a live map of Noida and a short message form. */

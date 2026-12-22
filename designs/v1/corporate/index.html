@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Corporate gifting: The Gifting Ground (design v1)</title>
-<meta name="description" content="Corporate gifting page design v1 for The Gifting Ground: corporate combos, build your own combo, good to know and a bulk quote form.">
+<meta name="description" content="Corporate gifting page design v1 for The Gifting Ground: corporate combos, build your own combo and good to know. Every quote button opens the quote popup.">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -27,12 +27,12 @@
       <a href="../contact/index.html">Contact</a>
       <!-- phones and tablets only -->
       <div class="menu-more">
-        <a class="btn btn-ivory" href="../quote/index.html">Get a quote</a>
+        <button class="btn btn-ivory" type="button" data-quote="" aria-haspopup="dialog">Get a quote</button>
         <a class="btn btn-line" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</a>
         <img src="assets/images/get-a-quote.webp" width="1570" height="690" alt="">
       </div>
     </nav>
-    <a class="btn btn-dark top-cta" href="../quote/index.html">Get a quote</a>
+    <button class="btn btn-dark top-cta" type="button" data-quote="" aria-haspopup="dialog">Get a quote</button>
   </div>
 </header>
 
@@ -47,7 +47,7 @@
         <h1 class="rise">Branded gifts for <span class="foil">every moment</span> at work</h1>
         <p class="lead rise">Combos, diaries, bottles, awards and more, with your logo on every piece. Tell us what you need and how many, and we will send options and a quote.</p>
         <div class="actions rise">
-          <a class="btn btn-ivory" href="#bulk">Get a bulk quote</a>
+          <button class="btn btn-ivory" type="button" data-quote="" data-quote-for="company" aria-haspopup="dialog">Get a bulk quote</button>
           <a class="btn btn-line" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20corporate%20gifts." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</a>
         </div>
         <nav class="jump rise" aria-label="On this page">
@@ -86,7 +86,7 @@
             <span class="set-no">Combo 01</span>
             <h3>Diary, card holder, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 01: diary, card holder, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 01: diary, card holder, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2001%3A%20diary%2C%20card%20holder%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -97,7 +97,7 @@
             <span class="set-no">Combo 02</span>
             <h3>Diary, pen and tumbler</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 02: diary, pen and tumbler">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 02: diary, pen and tumbler" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2002%3A%20diary%2C%20pen%20and%20tumbler." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -108,7 +108,7 @@
             <span class="set-no">Combo 03</span>
             <h3>Diary, bottle, card holder, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 03: diary, bottle, card holder, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 03: diary, bottle, card holder, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2003%3A%20diary%2C%20bottle%2C%20card%20holder%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -119,7 +119,7 @@
             <span class="set-no">Combo 04</span>
             <h3>Bottle, mug, diary, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 04: bottle, mug, diary, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 04: bottle, mug, diary, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2004%3A%20bottle%2C%20mug%2C%20diary%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -130,7 +130,7 @@
             <span class="set-no">Combo 05</span>
             <h3>Bottle, diary, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 05: bottle, diary, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 05: bottle, diary, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2005%3A%20bottle%2C%20diary%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -141,7 +141,7 @@
             <span class="set-no">Combo 06</span>
             <h3>Bottle, mug, diary, pen and phone stand</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 06: bottle, mug, diary, pen and phone stand">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 06: bottle, mug, diary, pen and phone stand" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2006%3A%20bottle%2C%20mug%2C%20diary%2C%20pen%20and%20phone%20stand." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -152,7 +152,7 @@
             <span class="set-no">Combo 07</span>
             <h3>Diary, pen and bottle</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 07: diary, pen and bottle">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 07: diary, pen and bottle" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2007%3A%20diary%2C%20pen%20and%20bottle." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -163,7 +163,7 @@
             <span class="set-no">Combo 08</span>
             <h3>Cork diary, mug, card holder, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 08: cork diary, mug, card holder, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 08: cork diary, mug, card holder, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2008%3A%20cork%20diary%2C%20mug%2C%20card%20holder%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -174,7 +174,7 @@
             <span class="set-no">Combo 09</span>
             <h3>Diary, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 09: diary, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 09: diary, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2009%3A%20diary%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -185,7 +185,7 @@
             <span class="set-no">Combo 10</span>
             <h3>Diary, bottle, mug, pen and phone stand</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 10: diary, bottle, mug, pen and phone stand">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 10: diary, bottle, mug, pen and phone stand" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2010%3A%20diary%2C%20bottle%2C%20mug%2C%20pen%20and%20phone%20stand." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -196,7 +196,7 @@
             <span class="set-no">Combo 11</span>
             <h3>Green diary, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 11: green diary, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 11: green diary, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2011%3A%20green%20diary%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -207,7 +207,7 @@
             <span class="set-no">Combo 12</span>
             <h3>Checked diary, card holder, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 12: checked diary, card holder, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 12: checked diary, card holder, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2012%3A%20checked%20diary%2C%20card%20holder%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -218,7 +218,7 @@
             <span class="set-no">Combo 13</span>
             <h3>Diary, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 13: diary, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 13: diary, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2013%3A%20diary%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -229,7 +229,7 @@
             <span class="set-no">Combo 14</span>
             <h3>Diary, card holder, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 14: diary, card holder, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 14: diary, card holder, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2014%3A%20diary%2C%20card%20holder%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -240,7 +240,7 @@
             <span class="set-no">Combo 15</span>
             <h3>Tumbler, diary and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 15: tumbler, diary and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 15: tumbler, diary and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2015%3A%20tumbler%2C%20diary%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -251,7 +251,7 @@
             <span class="set-no">Combo 16</span>
             <h3>Diary, tumbler, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 16: diary, tumbler, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 16: diary, tumbler, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2016%3A%20diary%2C%20tumbler%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -262,7 +262,7 @@
             <span class="set-no">Combo 17</span>
             <h3>Tumbler, diary and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 17: tumbler, diary and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 17: tumbler, diary and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2017%3A%20tumbler%2C%20diary%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -273,7 +273,7 @@
             <span class="set-no">Combo 18</span>
             <h3>White diary, card holder, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 18: white diary, card holder, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 18: white diary, card holder, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2018%3A%20white%20diary%2C%20card%20holder%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -284,7 +284,7 @@
             <span class="set-no">Combo 19</span>
             <h3>Tumbler, diary and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 19: tumbler, diary and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 19: tumbler, diary and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2019%3A%20tumbler%2C%20diary%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -295,7 +295,7 @@
             <span class="set-no">Combo 20</span>
             <h3>Diary and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 20: diary and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 20: diary and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2020%3A%20diary%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -306,7 +306,7 @@
             <span class="set-no">Combo 21</span>
             <h3>Diary, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 21: diary, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 21: diary, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2021%3A%20diary%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -317,7 +317,7 @@
             <span class="set-no">Combo 22</span>
             <h3>Diary, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 22: diary, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 22: diary, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2022%3A%20diary%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -328,7 +328,7 @@
             <span class="set-no">Combo 23</span>
             <h3>Diary, tumbler and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 23: diary, tumbler and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 23: diary, tumbler and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2023%3A%20diary%2C%20tumbler%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -339,7 +339,7 @@
             <span class="set-no">Combo 24</span>
             <h3>Diary, tumbler and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 24: diary, tumbler and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 24: diary, tumbler and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2024%3A%20diary%2C%20tumbler%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -350,7 +350,7 @@
             <span class="set-no">Combo 25</span>
             <h3>Diary, bottle, tumbler, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 25: diary, bottle, tumbler, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 25: diary, bottle, tumbler, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2025%3A%20diary%2C%20bottle%2C%20tumbler%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -361,7 +361,7 @@
             <span class="set-no">Combo 26</span>
             <h3>Diary, bottle, tumbler, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 26: diary, bottle, tumbler, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 26: diary, bottle, tumbler, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2026%3A%20diary%2C%20bottle%2C%20tumbler%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -372,7 +372,7 @@
             <span class="set-no">Combo 27</span>
             <h3>Diary, bottle, tumbler, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 27: diary, bottle, tumbler, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 27: diary, bottle, tumbler, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2027%3A%20diary%2C%20bottle%2C%20tumbler%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -383,7 +383,7 @@
             <span class="set-no">Combo 28</span>
             <h3>Diary, bottle, tumbler, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 28: diary, bottle, tumbler, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 28: diary, bottle, tumbler, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2028%3A%20diary%2C%20bottle%2C%20tumbler%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -394,7 +394,7 @@
             <span class="set-no">Combo 29</span>
             <h3>Diary, bottle, tumbler, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 29: diary, bottle, tumbler, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 29: diary, bottle, tumbler, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2029%3A%20diary%2C%20bottle%2C%20tumbler%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -405,7 +405,7 @@
             <span class="set-no">Combo 30</span>
             <h3>Diary, bottle, tumbler, pen and keychain</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 30: diary, bottle, tumbler, pen and keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 30: diary, bottle, tumbler, pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2030%3A%20diary%2C%20bottle%2C%20tumbler%2C%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -416,7 +416,7 @@
             <span class="set-no">Combo 31</span>
             <h3>Bottle, coffee cup, card holder and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 31: bottle, coffee cup, card holder and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 31: bottle, coffee cup, card holder and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2031%3A%20bottle%2C%20coffee%20cup%2C%20card%20holder%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -427,7 +427,7 @@
             <span class="set-no">Combo 32</span>
             <h3>Glass bottle, coffee cup, card holder and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 32: glass bottle, coffee cup, card holder and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 32: glass bottle, coffee cup, card holder and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2032%3A%20glass%20bottle%2C%20coffee%20cup%2C%20card%20holder%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -438,7 +438,7 @@
             <span class="set-no">Combo 33</span>
             <h3>Bottle, coffee cup, card holder and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 33: bottle, coffee cup, card holder and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 33: bottle, coffee cup, card holder and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2033%3A%20bottle%2C%20coffee%20cup%2C%20card%20holder%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -449,7 +449,7 @@
             <span class="set-no">Combo 34</span>
             <h3>Bottle, coffee cup, card holder and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 34: bottle, coffee cup, card holder and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 34: bottle, coffee cup, card holder and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2034%3A%20bottle%2C%20coffee%20cup%2C%20card%20holder%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -460,7 +460,7 @@
             <span class="set-no">Combo 35</span>
             <h3>Bottle, coffee cup, card holder and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 35: bottle, coffee cup, card holder and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 35: bottle, coffee cup, card holder and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2035%3A%20bottle%2C%20coffee%20cup%2C%20card%20holder%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -471,7 +471,7 @@
             <span class="set-no">Combo 36</span>
             <h3>Bottle, coffee cup, card holder and pen</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 36: bottle, coffee cup, card holder and pen">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 36: bottle, coffee cup, card holder and pen" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2036%3A%20bottle%2C%20coffee%20cup%2C%20card%20holder%20and%20pen." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -482,7 +482,7 @@
             <span class="set-no">Combo 37</span>
             <h3>Bottle, mug, diary, pen and phone stand</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 37: bottle, mug, diary, pen and phone stand">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 37: bottle, mug, diary, pen and phone stand" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2037%3A%20bottle%2C%20mug%2C%20diary%2C%20pen%20and%20phone%20stand." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -493,7 +493,7 @@
             <span class="set-no">Combo 38</span>
             <h3>Bottle, mug, diary, pen and phone stand</h3>
             <div class="card-acts">
-              <a class="more" href="#bulk" data-set="Combo 38: bottle, mug, diary, pen and phone stand">Get a quote</a>
+              <button class="more" type="button" data-quote="Combo 38: bottle, mug, diary, pen and phone stand" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Combo%2038%3A%20bottle%2C%20mug%2C%20diary%2C%20pen%20and%20phone%20stand." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -515,7 +515,7 @@
           <h2 id="build-h">Build your own combo</h2>
           <p>Pick the pieces. We will suggest a box and finishes, and price it for your quantity.</p>
           <p class="build-count" id="build-count" aria-live="polite">Nothing chosen yet</p>
-          <button class="btn btn-dark" type="button" id="build-go">Add to my enquiry</button>
+          <button class="btn btn-dark" type="button" id="build-go" aria-haspopup="dialog">Add to my enquiry</button>
           <p class="err" id="build-err" hidden>Choose at least one piece.</p>
         </div>
         <fieldset class="pieces">
@@ -546,7 +546,7 @@
             <h3>Diary and pen combo</h3>
             <p>Logo on the diary, name on the pen</p>
             <div class="card-acts">
-              <a class="more" href="../quote/index.html?product=Diary%20and%20pen%20combo">Get a quote</a>
+              <button class="more" type="button" data-quote="Diary and pen combo" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20diary%20and%20pen%20combo." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -557,7 +557,7 @@
             <h3>Pen and keychain</h3>
             <p>A small gift for large numbers</p>
             <div class="card-acts">
-              <a class="more" href="../quote/index.html?product=Pen%20and%20keychain">Get a quote</a>
+              <button class="more" type="button" data-quote="Pen and keychain" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20pen%20and%20keychain." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -568,7 +568,7 @@
             <h3>Sleek combo</h3>
             <p>Bottle, pen and keychain in a slim box</p>
             <div class="card-acts">
-              <a class="more" href="../quote/index.html?product=Sleek%20combo">Get a quote</a>
+              <button class="more" type="button" data-quote="Sleek combo" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20sleek%20combo." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -579,7 +579,7 @@
             <h3>Trophies and plaques</h3>
             <p>Engraved glass, metal and wood</p>
             <div class="card-acts">
-              <a class="more" href="../quote/index.html?product=Trophies">Get a quote</a>
+              <button class="more" type="button" data-quote="Trophies" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20trophies%20and%20plaques." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -590,7 +590,7 @@
             <h3>Badges</h3>
             <p>Name badges and event pins</p>
             <div class="card-acts">
-              <a class="more" href="../quote/index.html?product=Badges">Get a quote</a>
+              <button class="more" type="button" data-quote="Badges" data-quote-for="company" aria-haspopup="dialog">Get a quote</button>
               <a class="more more-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20badges." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg><span>WhatsApp</span></a>
             </div>
           </div>
@@ -624,44 +624,19 @@
     </div>
   </section>
 
-  <section class="band quote" id="bulk" aria-labelledby="bulk-h">
-    <div class="wrap"><div class="quote-grid">
-      <div class="quote-side dark">
-        <div class="quote-head">
-          <h2 id="bulk-h">Get a bulk quote</h2>
-          <p>Share what you know so far. We reply with options, a mockup and a price.</p>
+  <section class="band enquire" aria-labelledby="enq-h">
+    <div class="wrap">
+      <div class="enquire-panel dark">
+        <div>
+          <h2 id="enq-h">Ready to brief us?</h2>
+          <p>Tell us the pieces and how many. We will send options, a mockup and a price.</p>
         </div>
-        <dl class="quote-contact">
-          <div><dt>WhatsApp and phone</dt><dd><a href="tel:+919340932713">+91 93409 32713</a></dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:info@giftingground.com">info@giftingground.com</a></dd></div>
-          <div><dt>Hours</dt><dd>24 hours, every day</dd></div>
-          <div><dt>Based in</dt><dd>Noida, delivering all over India</dd></div>
-        </dl>
-        <div class="quote-art"><img src="assets/images/get-a-quote.webp" width="1570" height="690" alt="An open notebook with a copper pen, a small gift box, and leather, metal, wood and cotton samples marked with a sample emblem" loading="lazy"></div>
+        <div class="actions">
+          <button class="btn btn-ivory" type="button" data-quote="" data-quote-for="company" aria-haspopup="dialog">Get a bulk quote</button>
+          <a class="btn btn-line" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20corporate%20gifts." target="_blank" rel="noopener" data-wa><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</a>
+        </div>
       </div>
-      <form class="qform" id="bulk-form" novalidate>
-        <div class="field"><label for="b-company">Company name</label><input id="b-company" name="company" type="text" autocomplete="organization" required><p class="err" id="b-company-err" hidden>Enter your company name.</p></div>
-        <div class="field"><label for="b-name">Your name</label><input id="b-name" name="name" type="text" autocomplete="name" required><p class="err" id="b-name-err" hidden>Enter your name.</p></div>
-        <div class="field"><label for="b-contact">Work email or phone</label><input id="b-contact" name="contact" type="text" autocomplete="email" required><p class="err" id="b-contact-err" hidden>Enter an email or a phone number.</p></div>
-        <div class="field">
-          <label for="b-qty">How many?</label>
-          <select id="b-qty" name="quantity">
-            <option value="">Choose a range</option>
-            <option>Under 25</option>
-            <option>25 to 50</option>
-            <option>50 to 100</option>
-            <option>100 to 250</option>
-            <option>250 or more</option>
-          </select>
-        </div>
-        <div class="field wide"><label for="b-items">Combo or pieces <span>(optional)</span></label><input id="b-items" name="items" type="text" placeholder="For example, Combo 04, or a diary, pen and bottle"></div>
-        <div class="field"><label for="b-date">Needed by</label><input id="b-date" name="date" type="date"></div>
-        <div class="field"><label for="b-logo">Your logo <span>(optional)</span></label><input id="b-logo" name="logo" type="file" accept="image/*,.pdf,.ai,.eps,.svg"></div>
-        <div class="field wide"><label for="b-notes">Anything else <span>(optional)</span></label><textarea id="b-notes" name="notes" rows="3" placeholder="The occasion, brand colours, names for each piece"></textarea></div>
-        <div class="wide submit"><button class="btn btn-dark" type="submit">Request a bulk quote</button><p class="note">Design preview: this form does not send anything.</p></div>
-        <p class="done wide" id="bulk-done" role="status"></p>
-      </form>
-    </div></div>
+    </div>
   </section>
 </main>
 
@@ -681,7 +656,7 @@
       </nav>
       <nav aria-labelledby="foot-order">
         <h2 id="foot-order">Ordering</h2>
-        <a href="../quote/index.html">Get a quote</a>
+        <button type="button" data-quote="" aria-haspopup="dialog">Get a quote</button>
         <a href="../about/index.html">About us</a>
         <a href="../contact/index.html">Contact</a>
       </nav>
@@ -700,6 +675,81 @@
 </footer>
 
 <a class="wa-float away" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener" data-wa aria-label="Ask on WhatsApp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg></a>
+
+<!-- Quote popup: every "Get a quote" button opens it. A split panel on large screens, a bottom sheet on phones and tablets. -->
+<dialog class="qsheet" id="quote" aria-labelledby="qs-title" data-wa="919340932713">
+  <div class="qs-panel" tabindex="-1">
+    <div class="qs-side dark">
+      <div class="qs-photo"><img src="assets/images/get-a-quote.webp" width="1570" height="690" alt=""></div>
+      <p class="qs-caption"><small>You are asking about</small><span>Customised gifts for companies and for the people you love.</span></p>
+      <ul class="qs-promises">
+        <li>Reply within 1 to 2 days</li>
+        <li>No minimum order</li>
+        <li>Delivery all over India</li>
+      </ul>
+      <div class="qs-talk">
+        <a class="btn btn-line qs-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Ask on WhatsApp</a>
+        <p><a href="tel:+919340932713">+91 93409 32713</a> <span>24 hours, every day</span></p>
+      </div>
+    </div>
+    <div class="qs-main">
+      <header class="qs-head">
+        <span class="qs-grip" aria-hidden="true"></span>
+        <img class="qs-thumb" alt="" hidden>
+        <div class="qs-titles">
+          <h2 id="qs-title"><span>Get a </span><span class="foil">quote</span></h2>
+          <p class="qs-sub"><span class="qs-lede">A rough idea is enough. We reply within 1 to 2 days.</span><span class="qs-for"></span></p>
+        </div>
+        <button class="qs-close" type="button" aria-label="Close" data-qs-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      </header>
+      <form class="qs-form" id="qs-form" novalidate>
+        <div class="field qs-f-product">
+          <label for="qs-product">Product</label>
+          <select id="qs-product" name="product" required>
+            <option value="">Choose a product</option>
+            <optgroup label="Corporate sets and awards"><option>Corporate combo</option><option>Diary and pen combo</option><option>Pen and keychain</option><option>Sleek combo</option><option>Trophies</option><option>Badges</option></optgroup>
+            <optgroup label="Office and desk"><option>Diaries and notebooks</option><option>Pens</option><option>Card holders</option><option>Desk organisers</option><option>Leather gifts</option><option>Gadgets</option></optgroup>
+            <optgroup label="Drinkware"><option>Bottles</option><option>Mugs</option></optgroup>
+            <optgroup label="Clothing and carry"><option>T-shirts, uniforms and caps</option><option>Bags</option><option>Keychains</option><option>Accessories</option></optgroup>
+            <optgroup label="Home and decor"><option>House plates</option><option>Wooden frames</option><option>LED frames</option><option>Engraving</option><option>Cutouts</option><option>Cushions</option><option>Magnets</option><option>Show pieces</option></optgroup>
+            <optgroup label="Kids and packaging"><option>Kids products</option><option>Gift boxes</option></optgroup>
+            <option>Not sure yet</option>
+          </select>
+          <p class="err" id="qs-product-err" hidden>Choose one, or pick "Not sure yet".</p>
+        </div>
+        <div class="field qs-f-qty"><label for="qs-qty">How many?</label><input id="qs-qty" name="quantity" type="number" min="1" inputmode="numeric" placeholder="For example, 50"></div>
+        <div class="field qs-f-date"><label for="qs-date">Needed by</label><input id="qs-date" name="date" type="date"></div>
+        <div class="field qs-f-name"><label for="qs-name">Your name</label><input id="qs-name" name="name" type="text" autocomplete="name" required><p class="err" id="qs-name-err" hidden>Enter your name.</p></div>
+        <div class="field qs-f-phone"><label for="qs-phone">Phone</label><input id="qs-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91" required><p class="err" id="qs-phone-err" hidden>Enter a phone number.</p></div>
+        <div class="field qs-f-company"><label for="qs-company">Company <span>(optional)</span></label><input id="qs-company" name="company" type="text" autocomplete="organization"><p class="err" id="qs-company-err" hidden>Enter your company name.</p></div>
+        <div class="field qs-f-email"><label for="qs-email">Email <span>(optional)</span></label><input id="qs-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field qs-f-notes">
+          <div class="qs-notes-head">
+            <label for="qs-notes">Notes <span>(optional)</span></label>
+            <label class="qs-attach"><input id="qs-file" name="file" type="file" accept="image/*,.pdf,.ai,.eps,.svg"><span>Add logo or photo</span></label>
+          </div>
+          <textarea id="qs-notes" name="notes" rows="2" placeholder="More products, colours, the occasion, names for each piece"></textarea>
+        </div>
+        <div class="qs-send">
+          <button class="btn btn-dark" type="submit">Send my request</button>
+          <a class="qs-wa-icon qs-wa" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener" aria-label="Ask on WhatsApp instead"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg></a>
+        </div>
+        <p class="note qs-preview">Design preview: this form does not send anything.</p>
+      </form>
+      <div class="qs-done" tabindex="-1" hidden>
+        <svg class="qs-tick" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33"/><path d="M23 37.5 32 46l17.5-19"/></svg>
+        <h3>Thank you<span class="qs-done-name"></span></h3>
+        <p>We will reply within 1 to 2 days, on WhatsApp or by phone.</p>
+        <dl class="qs-sum"></dl>
+        <div class="qs-done-acts">
+          <a class="btn btn-dark qs-wa-send" href="https://wa.me/919340932713?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20gift." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Send on WhatsApp too</a>
+          <button class="btn btn-outline" type="button" data-qs-close>Done</button>
+        </div>
+        <p class="note">Design preview: nothing was sent.</p>
+      </div>
+    </div>
+  </div>
+</dialog>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

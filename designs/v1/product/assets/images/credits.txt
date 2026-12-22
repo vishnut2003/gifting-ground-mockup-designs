@@ -40,7 +40,7 @@ products/bottle-38.webp
   https://www.thecustomizers.in/custom-bottle, photo 38 on the page, Wix media 28f855_25d6ea20f82842178dda03768739b435~mv2.jpeg
 
 SHARED WITH THE HOME PAGE
-get-a-quote.webp (used in the phone menu)
+get-a-quote.webp (used in the phone menu and the quote popup)
   AI-generated image, supplied for this project on 21 Dec 2026. Tool and licence: [to be confirmed]
   It does not show real Gifting Ground products. Replace it with the client's own photo on the live site.
 logo.svg, logo-on-petrol.svg, favicon.svg

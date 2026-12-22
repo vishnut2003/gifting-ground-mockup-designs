@@ -80,11 +80,13 @@ Statuses: Not started → Draft → Sent to client → Changes requested → App
 | 2 | Category listing | Browse one category; one template serves all categories. Example: custom bottles | Draft |
 | 3 | Product detail | Photos, details, enquire on WhatsApp. Example: name-engraved steel bottle | Draft |
 | 4 | Corporate gifting | Landing page for companies: combos, build your own, bulk enquiry | Draft |
-| 5 | Enquiry / get a quote | Product, quantity, logo or photo upload, date needed | Draft |
+| 5 | Enquiry / get a quote | Retired on 22 Dec 2026: the quote popup on every page replaces it | Retired |
 | 6 | About | What we do, what to expect, numbers | Draft |
 | 7 | Contact | WhatsApp, phone, map, hours | Draft |
 
-Pages 2 to 7 are in `designs/v1/{category,product,corporate,quote,about,contact}/`.
+Pages 2, 3, 4, 6 and 7 are in `designs/v1/{category,product,corporate,about,contact}/`. The Quote page (5) is still in git at commit `8389c78`.
+
+**Quote popup.** Every "Get a quote" button on every page opens one popup: a split panel on screens 900px and wider (a petrol side with the product's photo, three promises and WhatsApp; the form on the right), and a bottom sheet below that (a petrol strip with a grab handle, dragged down to close). The whole form fits without scrolling at 390×664, 390×844, 1366×768 and 1440×900. Fields: product (filled in from the button), how many, needed by, name, phone, company, email, notes with an optional logo or photo. After sending it shows a thank-you with "Send on WhatsApp too", a real `wa.me` link carrying the details. WhatsApp buttons stay WhatsApp links.
 
 Home is approved. Its header, footer, colours, type and components are the standard for every other page.
 
@@ -123,7 +125,7 @@ Default until the user says otherwise: static HTML and CSS with no build step, s
 - Record the source and licence of every photo in `assets/images/credits.txt`
 - Check each page in a browser at both widths before calling it ready
 - Shared parts (tokens, header, footer, buttons, form fields, product card, page head band) are copied into every page's CSS and JS. A change to one belongs in every page of the version.
-- `temp/build/` (git-ignored, on this machine only) holds the sources the v1 inner pages were assembled from (`python temp/build/build.py`, then `python temp/build/credits.py`). `build.py` holds the client's number and email once, and fills `@@WAHREF(message)@@`, `@@PHONE@@`, `@@PHONE_HREF@@` and `@@EMAIL@@`. The files in `designs/` are what counts; if you edit them directly, the sources in `temp/build/` go out of date. Home is not built: edit it directly.
+- `temp/build/` (git-ignored, on this machine only) holds the sources the v1 inner pages were assembled from (`python temp/build/build.py`, then `python temp/build/credits.py`). `build.py` holds the client's number and email once, and fills `@@WAHREF(message)@@`, `@@PHONE@@`, `@@PHONE_HREF@@` and `@@EMAIL@@`. `@@QUOTE(product|company|image)@@` makes a button open the quote popup: an empty product is a general quote, `company` makes it a bulk quote that needs the company name, and an image replaces the card's own photo. `footer()` adds the popup to every page; its styles and script are the "Quote popup" blocks at the end of `shared.css` and `shared.js`. A link ending in `#quote` opens the popup on arrival. The retired Quote page's sources are in `temp/build/retired/`. The files in `designs/` are what counts; if you edit them directly, the sources in `temp/build/` go out of date. Home is not built: edit it directly. Its copy of the popup's styles and script must match the shared blocks.
 - Do not change an approved page without the user's agreement
 - Record client feedback and decisions in the log below
 
@@ -138,7 +140,7 @@ The client approved v1. Use it for every page.
 | Colours | White, petrol `#0e3f45` / `#092b30`, copper `#94492a` / `#e6ab86`, ivory `#f1e6d4` (main button on petrol) |
 | Fonts | Marcellus, Hanken Grotesk |
 | Key idea | One logo across a boxed set |
-| Main action | Quote form |
+| Main action | Quote popup (every "Get a quote" opens it) |
 
 - All photos are AI-generated. They set the mood only and should be replaced with the client's own.
 - Logo: a four-petal flower inside a G, with "The" set small above "Gifting Ground". Use `logo.svg` on white and `logo-on-petrol.svg` on petrol, both in `designs/v1/home/assets/images/`. We made it, and the client approved it with the colours on 22 Dec 2026.
@@ -197,3 +199,7 @@ The client answered the first list on 22 Dec 2026 (see Client details). Still op
 | 22 Dec 2026 | Contact | No visits, so the Visit card and shop photo are gone. A live Google map of Noida is embedded, at the client's request: the one exception to "nothing loaded from other websites". |
 | 22 Dec 2026 | Corporate | "Ready-made sets" renamed "Corporate combos" (Combo 01 to 38); "Build your own combo". The bulk form loses Occasion and Budget, and quantities start at "Under 25". |
 | 22 Dec 2026 | Quote, About, Product, Category | No budget field. About's "Our story" becomes "What we do", written from the client's answers (no founder, no story), and its numbers are since 2026, 1,000+ orders and 40 cities, with no Google rating. Invented product details (sizes, hot and cold hours, "packed in its own box") removed. |
+| 22 Dec 2026 | All | A quote popup replaces every "Get a quote" link, at the user's request: a split panel on desktop, a bottom sheet on phones and tablets, with the whole form visible without scrolling. Every product card, combo, closing panel, the header, the phone menu and the footer open it, with the product filled in. WhatsApp buttons are unchanged. |
+| 22 Dec 2026 | Quote | The Quote page is retired, by the user's choice ("popup only"). The popup is the only quote form. |
+| 22 Dec 2026 | Corporate | The bulk quote form section is removed, by the user's choice. Combos, "More for companies" and "Build your own combo" open the popup as a bulk quote that needs the company name. The page now ends with the shared closing panel ("Ready to brief us?"). This replaces the earlier choice that the Corporate page keeps links to its own bulk form. |
+| 22 Dec 2026 | Home v1 | After approval, at the user's request: the "Get a quote" section is removed and the shared closing panel ("Have something in mind?") takes its place. Every quote button, including "In this set" and the photo hotspots, opens the popup. The hero looks and behaves as before. Show the client this update. |
