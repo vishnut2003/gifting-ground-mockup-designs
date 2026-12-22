@@ -21,9 +21,9 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"></button>
     <nav id="menu" aria-label="Main">
       <a href="../corporate/index.html">Corporate gifting</a>
-      <a href="../home/index.html#personal">Personal gifts</a>
-      <a href="../home/index.html#categories" aria-current="true">Categories</a>
-      <a href="../home/index.html#how">How it works</a>
+      <a href="../category/index.html?for=personal">Personal gifts</a>
+      <a href="../category/index.html" aria-current="true">Categories</a>
+      <a href="../about/index.html">How it works</a>
       <a href="../contact/index.html">Contact</a>
       <!-- phones and tablets only -->
       <div class="menu-more">
@@ -41,7 +41,7 @@
     <div class="wrap">
       <nav aria-label="Breadcrumb"><ol class="crumbs crumbs-light">
         <li><a href="../home/index.html">Home</a></li>
-        <li><a href="../home/index.html#categories">Drinkware</a></li>
+        <li><span>Drinkware</span></li>
         <li><a href="../category/index.html">Bottles</a></li>
         <li><span aria-current="page">Name-engraved steel bottle</span></li>
       </ol></nav>
@@ -79,55 +79,11 @@
           </dl>
           <p class="note">Design note: sample details, for the client to confirm.</p>
 
-          <form class="pd-form" id="pd-form" novalidate>
-            <fieldset>
-              <legend class="label">What should we engrave?</legend>
-              <div class="opts">
-                <label class="opt"><input type="radio" name="add" value="name" checked><span>A name</span></label>
-                <label class="opt"><input type="radio" name="add" value="logo"><span>A logo</span></label>
-                <label class="opt"><input type="radio" name="add" value="both"><span>Name and logo</span></label>
-              </div>
-            </fieldset>
-            <div class="field" id="text-field">
-              <label for="pd-text">Text to engrave <span>(up to 20 letters)</span></label>
-              <input id="pd-text" name="text" type="text" maxlength="20" placeholder="For example, Riya" autocomplete="off" aria-describedby="pd-count">
-              <p class="hint" id="pd-count">0 of 20 letters</p>
-            </div>
-            <p class="hint logo-hint" id="logo-hint" hidden>Send your logo on WhatsApp, or upload it with your quote request.</p>
-
-            <fieldset>
-              <legend class="label">Colour: <span id="pd-colour">Black</span></legend>
-              <div class="sw-row">
-                <label class="swatch"><input type="radio" name="colour" value="Black" checked><span style="--c:#1d2122"></span><b class="visually-hidden">Black</b></label>
-                <label class="swatch"><input type="radio" name="colour" value="Navy"><span style="--c:#24395a"></span><b class="visually-hidden">Navy</b></label>
-                <label class="swatch"><input type="radio" name="colour" value="Sage"><span style="--c:#8b9a84"></span><b class="visually-hidden">Sage</b></label>
-                <label class="swatch"><input type="radio" name="colour" value="Steel"><span style="--c:linear-gradient(135deg,#dfe3e4,#9ea5a7)"></span><b class="visually-hidden">Steel</b></label>
-                <label class="swatch"><input type="radio" name="colour" value="White"><span style="--c:#f6f5f1"></span><b class="visually-hidden">White</b></label>
-              </div>
-            </fieldset>
-
-            <div class="pd-row">
-              <div class="field">
-                <label for="pd-qty">Quantity</label>
-                <div class="stepper">
-                  <button type="button" data-step="-1" aria-label="One fewer">&minus;</button>
-                  <input id="pd-qty" name="quantity" type="number" min="1" max="9999" value="1" inputmode="numeric">
-                  <button type="button" data-step="1" aria-label="One more">+</button>
-                </div>
-              </div>
-              <div class="field">
-                <label for="pd-date">Needed by <span>(optional)</span></label>
-                <input id="pd-date" name="date" type="date">
-              </div>
-            </div>
-            <p class="hint">Ordering 25 or more for a team? Ask about company prices. [To confirm]</p>
-
-            <div class="pd-actions" id="pd-actions">
-              <button class="btn btn-dark" type="button" data-wa id="pd-wa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Enquire on WhatsApp</button>
-              <a class="btn btn-outline" id="pd-quote" href="../quote/index.html?product=Name-engraved%20steel%20bottle">Get a quote</a>
-            </div>
-            <p class="pd-price">Price depends on the quantity and the finish. We reply with a quote within [reply time].</p>
-          </form>
+          <div class="pd-cta" id="pd-actions">
+            <button class="btn btn-dark" type="button" data-wa data-preview="Design preview: this will open WhatsApp with [WhatsApp number] and this message: “Hi, I'd like to know more about the name-engraved steel bottle.”"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>Enquire on WhatsApp</button>
+            <a class="btn btn-outline" href="../quote/index.html?product=Name-engraved%20steel%20bottle">Get a quote</a>
+            <p class="pd-price">Tell us the name or logo, the colour and how many you need. Price depends on the quantity and the finish. [To confirm]</p>
+          </div>
 
           <ul class="pd-promise">
             <li>See a preview of the engraving before we make it [to confirm]</li>
@@ -255,8 +211,8 @@
 
 <!-- phones: the two main actions stay in reach once the ones on the page scroll away -->
 <div class="buybar away">
-  <button class="btn btn-dark" type="button" data-wa id="bar-wa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>WhatsApp</button>
-  <a class="btn btn-outline" id="bar-quote" href="../quote/index.html?product=Name-engraved%20steel%20bottle">Get a quote</a>
+  <button class="btn btn-dark" type="button" data-wa data-preview="Design preview: this will open WhatsApp with [WhatsApp number] and this message: “Hi, I'd like to know more about the name-engraved steel bottle.”"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 7.4c-.4 0-1.4.6-1.4 2 0 3.3 4 7 7 7 1.500 0 2.300-1 2.300-1.700 0-.3-.1-.4-.3-.5l-1.900-.9c-.2-.1-.4 0-.6.2l-.7.9c-1.500-.6-2.700-1.700-3.400-3.200l.7-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.2-.4-.5-.5-1-.5Z" fill="currentColor"/></svg>WhatsApp</button>
+  <a class="btn btn-outline" href="../quote/index.html?product=Name-engraved%20steel%20bottle">Get a quote</a>
 </div>
 
 <footer>
@@ -270,13 +226,13 @@
       <nav aria-labelledby="foot-gifts">
         <h2 id="foot-gifts">Gifts</h2>
         <a href="../corporate/index.html">Corporate gifting</a>
-        <a href="../home/index.html#personal">Personal gifts</a>
-        <a href="../home/index.html#categories">Categories</a>
+        <a href="../category/index.html?for=personal">Personal gifts</a>
+        <a href="../category/index.html">Categories</a>
       </nav>
       <nav aria-labelledby="foot-order">
         <h2 id="foot-order">Ordering</h2>
-        <a href="../home/index.html#methods">Finishes</a>
-        <a href="../home/index.html#how">How it works</a>
+        <a href="../about/index.html">Finishes</a>
+        <a href="../about/index.html">How it works</a>
         <a href="../quote/index.html">Get a quote</a>
         <a href="../about/index.html">About us</a>
       </nav>

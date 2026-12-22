@@ -51,7 +51,7 @@ Statuses: Not started → Draft → Sent to client → Changes requested → App
 |---|---|---|---|
 | 1 | Home | Explain the offer, split companies and individuals, show categories and proof | Approved (v1) |
 | 2 | Category listing | Browse one category; one template serves all categories. Example: custom bottles | Draft |
-| 3 | Product detail | Photos, customisation options, enquire on WhatsApp. Example: name-engraved steel bottle | Draft |
+| 3 | Product detail | Photos, details, enquire on WhatsApp. Example: name-engraved steel bottle | Draft |
 | 4 | Corporate gifting | Landing page for companies: combos, process, bulk enquiry | Draft |
 | 5 | Enquiry / get a quote | Product, quantity, logo or photo upload, date needed | Draft |
 | 6 | About | Story, workshop, customisation methods | Draft |
@@ -159,4 +159,7 @@ The client approved v1. Use it for every page.
 | 22 Dec 2026 | All | Inner pages open with a petrol band (breadcrumb, heading, intro), with the header transparent over it as on Home. The product page starts with a white header instead, so the photos come first. |
 | 22 Dec 2026 | Product | Main action is "Enquire on WhatsApp", which builds the message from the chosen options; "Get a quote" carries them into the quote form. On phones both stay in a bar at the bottom once the page's own buttons scroll away. No prices. |
 | 22 Dec 2026 | Corporate | Occasion links, set links and "Build your own set" fill in the bulk quote form on the same page. No client logos or rating, following the 21 Dec decision. |
+| 22 Dec 2026 | Product | The customisation options (what to engrave, colour, quantity, date) are removed at the user's request: no complex options, just a WhatsApp enquiry button. "Get a quote" stays as the second button, and the phone bar is unchanged. This replaces the options in the Product row above. |
 | 22 Dec 2026 | Home v1 | After approval, with the user's agreement: links now open the new pages (Corporate gifting, Contact, "See corporate sets", Bottles), and the footer gains "About us". Nothing else changed. Show the client this update. |
+| 22 Dec 2026 | All | Links open pages, not sections, at the user's request. Personal gifts opens the Category page with Individuals selected. Categories and every category name open the Category page. How it works and Finishes open About. Every "Get a quote" opens the Quote page. Home's set and "In this set" links open the Quote page with the product filled in. The "Drinkware" breadcrumb is plain text, since groups have no page. The Corporate page keeps its links to its own bulk form, by the user's choice. |
+| 22 Dec 2026 | Home v1 | Following the relink, one line changed: the categories intro now reads "Choose a category to see what we can make." (it said products went into the quote request). Show the client this update. |

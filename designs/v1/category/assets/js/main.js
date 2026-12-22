@@ -112,6 +112,14 @@ function setupFilters(bar) {
     chosen[group.dataset.group] = chip.dataset.value;
     apply();
   }));
+  // A link can choose a filter, for example ?for=personal
+  const wanted = new URLSearchParams(location.search);
+  $$(".chips", bar).forEach((g) => {
+    const chip = [...$$(".chip", g)].find((c) => c.dataset.value && c.dataset.value === wanted.get(g.dataset.group));
+    if (!chip) return;
+    $$(".chip", g).forEach((c) => c.setAttribute("aria-pressed", c === chip));
+    chosen[g.dataset.group] = chip.dataset.value;
+  });
   if (empty) $("button", empty)?.addEventListener("click", () => {
     $$(".chips", bar).forEach((g) => $$(".chip", g).forEach((c, i) => c.setAttribute("aria-pressed", i === 0)));
     Object.keys(chosen).forEach((k) => { chosen[k] = ""; });
@@ -135,4 +143,10 @@ if (box) {
 }
 
 // Page: category listing. The filter chips and the larger photos use the shared code above.
+
+// Opened from "Personal gifts": that menu item, not "Categories", is the current one
+if (new URLSearchParams(location.search).get("for") === "personal") {
+  $$("#menu > a[aria-current]").forEach((a) => a.removeAttribute("aria-current"));
+  $('#menu > a[href$="?for=personal"]').setAttribute("aria-current", "page");
+}
 }

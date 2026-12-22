@@ -112,6 +112,14 @@ function setupFilters(bar) {
     chosen[group.dataset.group] = chip.dataset.value;
     apply();
   }));
+  // A link can choose a filter, for example ?for=personal
+  const wanted = new URLSearchParams(location.search);
+  $$(".chips", bar).forEach((g) => {
+    const chip = [...$$(".chip", g)].find((c) => c.dataset.value && c.dataset.value === wanted.get(g.dataset.group));
+    if (!chip) return;
+    $$(".chip", g).forEach((c) => c.setAttribute("aria-pressed", c === chip));
+    chosen[g.dataset.group] = chip.dataset.value;
+  });
   if (empty) $("button", empty)?.addEventListener("click", () => {
     $$(".chips", bar).forEach((g) => $$(".chip", g).forEach((c, i) => c.setAttribute("aria-pressed", i === 0)));
     Object.keys(chosen).forEach((k) => { chosen[k] = ""; });
@@ -150,56 +158,6 @@ track.addEventListener("scroll", () => {
   clearTimeout(slideTimer);
   slideTimer = setTimeout(() => showSlide(Math.round(track.scrollLeft / track.clientWidth)), 60);
 }, { passive: true });
-
-// Choices
-const form = $("#pd-form");
-const text = $("#pd-text");
-const textField = $("#text-field");
-const logoHint = $("#logo-hint");
-const count = $("#pd-count");
-const qty = $("#pd-qty");
-const date = $("#pd-date");
-const product = "Name-engraved steel bottle";
-
-$$("[data-step]").forEach((b) => b.addEventListener("click", () => {
-  qty.value = Math.max(1, Math.min(9999, (parseInt(qty.value, 10) || 1) + Number(b.dataset.step)));
-  update();
-}));
-
-const niceDate = (v) => new Date(v + "T00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
-
-// The WhatsApp buttons carry the message the real site would send, built from the choices.
-// The quote buttons carry the same choices into the quote form.
-function update() {
-  const add = form.elements.add.value;
-  const colour = form.elements.colour.value;
-  const n = Math.max(1, parseInt(qty.value, 10) || 1);
-  const words = text.value.trim();
-  textField.hidden = add === "logo";
-  logoHint.hidden = add === "name";
-  count.textContent = `${text.value.length} of 20 letters`;
-  $("#pd-colour").textContent = colour;
-
-  let what = `${n} × ${product.toLowerCase()} in ${colour.toLowerCase()}`;
-  if (add === "logo") what += ", with our logo";
-  else if (add === "both") what += words ? `, with "${words}" and our logo` : ", with a name and our logo";
-  else if (words) what += `, engraved with "${words}"`;
-  else what += ", engraved with a name";
-  if (date.value) what += `, needed by ${niceDate(date.value)}`;
-  const message = `Design preview: this will open WhatsApp with [WhatsApp number] and this message: “Hi, I'd like ${what}.”`;
-  $("#pd-wa").dataset.preview = message;
-  $("#bar-wa").dataset.preview = message;
-
-  const q = new URLSearchParams({ product, qty: n, colour });
-  if (add !== "logo" && words) q.set("text", words);
-  if (add !== "name") q.set("logo", "yes");
-  if (date.value) q.set("date", date.value);
-  $("#pd-quote").href = $("#bar-quote").href = `../quote/index.html?${q}`;
-}
-form.addEventListener("input", update);
-form.addEventListener("change", update);
-form.addEventListener("submit", (e) => e.preventDefault());
-update();
 
 // Phones: the bottom bar appears once the page's own buttons are out of sight, and not over the footer
 const bar = $(".buybar");
