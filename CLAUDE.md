@@ -71,24 +71,24 @@ The site is JavaScript-rendered, so plain fetching returns almost nothing. Use a
 
 ## Pages to design
 
-Proposed list, not yet confirmed by the client. Update the status as work moves.
+The client approved all six v1 pages on 22 Dec 2026. Update the status as work moves.
 Statuses: Not started → Draft → Sent to client → Changes requested → Approved
 
 | # | Page | Purpose | Status |
 |---|---|---|---|
 | 1 | Home | Explain the offer, split companies and individuals, show categories and proof | Approved (v1) |
-| 2 | Category listing | Browse one category; one template serves all categories. Example: custom bottles | Draft |
-| 3 | Product detail | Photos, details, enquire on WhatsApp. Example: name-engraved steel bottle | Draft |
-| 4 | Corporate gifting | Landing page for companies: combos, build your own, bulk enquiry | Draft |
+| 2 | Category listing | Browse one category; one template serves all categories. Example: custom bottles | Approved (v1) |
+| 3 | Product detail | Photos, details, enquire on WhatsApp. Example: name-engraved steel bottle | Approved (v1) |
+| 4 | Corporate gifting | Landing page for companies: combos, build your own, bulk enquiry | Approved (v1) |
 | 5 | Enquiry / get a quote | Retired on 22 Dec 2026: the quote popup on every page replaces it | Retired |
-| 6 | About | What we do, what to expect, numbers | Draft |
-| 7 | Contact | WhatsApp, phone, map, hours | Draft |
+| 6 | About | What we do, what to expect, numbers | Approved (v1) |
+| 7 | Contact | WhatsApp, phone, map, hours | Approved (v1) |
 
 Pages 2, 3, 4, 6 and 7 are in `designs/v1/{category,product,corporate,about,contact}/`. The Quote page (5) is still in git at commit `8389c78`.
 
 **Quote popup.** Every "Get a quote" button on every page opens one popup: a split panel on screens 900px and wider (a petrol side with the product's photo, three promises and WhatsApp; the form on the right), and a bottom sheet below that (a petrol strip with a grab handle, dragged down to close). The whole form fits without scrolling at 390×664, 390×844, 1366×768 and 1440×900. Fields: product (filled in from the button), how many, needed by, name, phone, company, email, notes with an optional logo or photo. After sending it shows a thank-you with "Send on WhatsApp too", a real `wa.me` link carrying the details. WhatsApp buttons stay WhatsApp links.
 
-Home is approved. Its header, footer, colours, type and components are the standard for every other page.
+All v1 pages are approved. Home's header, footer, colours, type and components are the standard for every page.
 
 ## Design rules
 
@@ -203,3 +203,4 @@ The client answered the first list on 22 Dec 2026 (see Client details). Still op
 | 22 Dec 2026 | Quote | The Quote page is retired, by the user's choice ("popup only"). The popup is the only quote form. |
 | 22 Dec 2026 | Corporate | The bulk quote form section is removed, by the user's choice. Combos, "More for companies" and "Build your own combo" open the popup as a bulk quote that needs the company name. The page now ends with the shared closing panel ("Ready to brief us?"). This replaces the earlier choice that the Corporate page keeps links to its own bulk form. |
 | 22 Dec 2026 | Home v1 | After approval, at the user's request: the "Get a quote" section is removed and the shared closing panel ("Have something in mind?") takes its place. Every quote button, including "In this set" and the photo hotspots, opens the popup. The hero looks and behaves as before. Show the client this update. |
+| 22 Dec 2026 | All | **Client approved all v1 pages** as they stand today: Home, Category, Product, Corporate, About and Contact. |
